@@ -1,9 +1,10 @@
-import { Component, lazy, Suspense, useMemo, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useMemo, useState } from 'react'
 import { useNavigate } from 'react-router'
 import { useCatalog } from '../catalog/CatalogContext.tsx'
 import type { Guide } from '../catalog/guide.ts'
 import type { Route } from '../route/planRoute.ts'
 import { Icon, type IconName } from '../ui/Icon.tsx'
+import { hasWebGL, SceneBoundary } from '../ui/scene3d.tsx'
 import { groundTheme, planTones } from '../ui/theme.ts'
 import type { Progress, Visit } from '../visit/visit.ts'
 import { FlatPlan } from './FlatPlan.tsx'
@@ -26,7 +27,7 @@ export function Plan({ guide, floorId, onFloorChange, visit, route, progress }: 
   const { museum } = guide
   const navigate = useNavigate()
   const catalog = useCatalog()
-  const [can3D] = useState(hasWebGL)
+  const can3D = hasWebGL()
   const [wants3D, setWants3D] = useState(true)
   const [failed, setFailed] = useState(false)
   const shows3D = can3D && wants3D && !failed
@@ -39,7 +40,7 @@ export function Plan({ guide, floorId, onFloorChange, visit, route, progress }: 
     <section className="plan" id="plan" aria-label="Plan">
       <div className="plan-view">
         {shows3D ? (
-          <PlanBoundary fallback={flat} onFail={() => setFailed(true)}>
+          <SceneBoundary fallback={flat} onFail={() => setFailed(true)}>
             <Suspense fallback={flat}>
               <Plan3D
                 key={museum.id}
@@ -51,7 +52,7 @@ export function Plan({ guide, floorId, onFloorChange, visit, route, progress }: 
                 onOpenArtwork={(artworkId) => void navigate(`/${museum.id}/work/${artworkId}`)}
               />
             </Suspense>
-          </PlanBoundary>
+          </SceneBoundary>
         ) : (
           flat
         )}
@@ -123,30 +124,4 @@ function Legend({ scene: { rooms, routeLines } }: { scene: PlanScene }) {
       ))}
     </ul>
   )
-}
-
-function hasWebGL(): boolean {
-  try {
-    return document.createElement('canvas').getContext('webgl2') !== null
-  } catch {
-    return false
-  }
-}
-
-/** The plan code can fail to download or to start. The flat plan takes its place. */
-class PlanBoundary extends Component<{ fallback: ReactNode; onFail: () => void; children: ReactNode }> {
-  override state = { failed: false }
-
-  static getDerivedStateFromError() {
-    return { failed: true }
-  }
-
-  override componentDidCatch(error: Error) {
-    console.error('The 3D plan failed', error)
-    this.props.onFail()
-  }
-
-  override render() {
-    return this.state.failed ? this.props.fallback : this.props.children
-  }
 }
