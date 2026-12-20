@@ -41,6 +41,11 @@ describe('search', () => {
     expect(find('harvest painter').artworks).toEqual([])
   })
 
+  it('shows every artwork of an artist', () => {
+    const artworks = Array.from({ length: 30 }, (_, i) => ({ ...museum.artworks[0], id: `V${i}` }))
+    expect(searchMuseum({ ...museum, artworks }, 'velez').artworks).toHaveLength(30)
+  })
+
   it('finds nothing for an empty query', () => {
     expect(find('  ')).toEqual({ rooms: [], artworks: [], artists: [] })
   })

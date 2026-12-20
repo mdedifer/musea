@@ -6,8 +6,6 @@ export interface SearchResults {
   artists: Artist[]
 }
 
-const LIMIT = 12
-
 /** Every word of the query must start a word of the result. Accents and case do not count. */
 export function searchMuseum(museum: Museum, query: string): SearchResults {
   const wanted = wordsOf(query)
@@ -22,13 +20,11 @@ export function searchMuseum(museum: Museum, query: string): SearchResults {
   return {
     rooms: museum.rooms
       .filter((room) => matches('room', room.number, room.title))
-      .sort((a, b) => Number(isExactNumber(b)) - Number(isExactNumber(a)))
-      .slice(0, LIMIT),
+      .sort((a, b) => Number(isExactNumber(b)) - Number(isExactNumber(a))),
     artworks: museum.artworks
       .filter((artwork) => matches(artwork.title, artwork.originalTitle, artwork.id, artistNames.get(artwork.artistId) ?? ''))
-      .sort((a, b) => a.priority - b.priority)
-      .slice(0, LIMIT),
-    artists: museum.artists.filter((artist) => matches(artist.name)).slice(0, LIMIT),
+      .sort((a, b) => a.priority - b.priority),
+    artists: museum.artists.filter((artist) => matches(artist.name)),
   }
 }
 
