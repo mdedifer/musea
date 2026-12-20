@@ -34,6 +34,8 @@ The web app that a visitor uses in the museum. It covers FR-01 to FR-11.
 
 `planRoute(museum, startRoomId, minutes)` gives an ordered walk from the start room.
 
+The route walks through passages but only stops in galleries.
+
 1. `WalkingGraph` finds the fastest way between two rooms along the connections.
 2. The artworks with priority 1 go in first, then 2, then 3. Each step adds the artwork that costs the fewest minutes, with its walk, and skips what does not fit.
 3. After each new room, 2-opt reverses parts of the walk while that makes it shorter.
@@ -47,7 +49,7 @@ Assumptions, not measurements: 50 metres per minute, and 1 minute more for stair
 - `localStorage` keeps one entry for each museum, `musea:visit:<museumId>`: the current room, the visited rooms, and the minutes and start of the route. The route is calculated again from that. Nothing leaves the device.
 - A room is visited when the visitor enters another one.
 - "I am here" sets the current room. So does a room URL that opens the app from outside, which is what a QR code does. A link inside the app, a reload and the back button do not.
-- The next stop is the first pending one ahead of the current room. The stops that the visitor jumped over come at the end.
+- The next stop is the first pending one ahead of the last stop that the visitor reached, also from a room between two stops. The stops that the visitor jumped over come at the end.
 
 ## Audio
 
@@ -62,4 +64,4 @@ Assumptions, not measurements: 50 metres per minute, and 1 minute more for stair
 
 ## Tests
 
-`npm test`: route (time, order, rooms without a connection), visit, storage, audio, search, geometry, contrast of the theme and image zoom. The end-to-end tests are a separate task.
+`npm test`: route (time, order, rooms without a connection), visit, storage, arrival from a QR code, audio, catalogue, search, geometry, contrast of the theme and image zoom. The end-to-end tests are a separate task.
