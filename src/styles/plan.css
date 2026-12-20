@@ -10,7 +10,7 @@
 
 .plan-view {
   position: relative;
-  height: min(56svh, 34rem);
+  height: min(52svh, 34rem);
   background: var(--wall-deep);
 }
 

@@ -194,6 +194,6 @@
     padding-inline: 0;
   }
   .plan-view {
-    height: min(66svh, 44rem);
+    height: min(54svh, 44rem);
   }
 }
