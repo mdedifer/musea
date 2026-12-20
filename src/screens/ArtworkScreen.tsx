@@ -3,6 +3,8 @@ import { Link, useParams } from 'react-router'
 import { ListenButton } from '../audio/ListenButton.tsx'
 import { useCatalog } from '../catalog/CatalogContext.tsx'
 import type { Artwork } from '../catalog/schema.ts'
+import { textFor } from '../interest/interest.ts'
+import { InterestChoice } from '../route/TripChoice.tsx'
 import { Icon } from '../ui/Icon.tsx'
 import { licenseUrl } from '../ui/license.ts'
 import { fullRoomName, lifeOf } from '../ui/roomText.ts'
@@ -23,8 +25,11 @@ export function ArtworkScreen() {
 
 function ArtworkPage({ artwork }: { artwork: Artwork }) {
   const catalog = useCatalog()
-  const { guide } = useMuseumScreen()
+  const { guide, visit } = useMuseumScreen()
   const [zooming, setZooming] = useState(false)
+  // The visitor can read the other stories here. The interest of the visit stays the same.
+  const [chosen, setChosen] = useState(visit.interest)
+  const interest = artwork.stories ? chosen : 'general'
   const { museum } = guide
   const { image } = artwork
   const room = guide.room(artwork.roomId)!
@@ -32,6 +37,8 @@ function ArtworkPage({ artwork }: { artwork: Artwork }) {
   const life = lifeOf(artist)
   const others = guide.artworksIn(room.id).filter(({ id }) => id !== artwork.id)
   const license = licenseUrl(image.license)
+  const story = textFor(artwork, interest)
+  const clip = guide.clipOf('artwork', artwork.id, interest)
   const src = catalog.imageUrl(museum.id, image.file)
   const facts = [
     ['Date', artwork.date],
@@ -69,12 +76,16 @@ function ArtworkPage({ artwork }: { artwork: Artwork }) {
           <SizeFigure dimensions={artwork.dimensions} />
         </div>
 
-        <ListenButton
-          textId={`work:${artwork.id}`}
-          text={`${artwork.title}, by ${artist.name}. ${artwork.summary} ${artwork.description}`}
-        />
         <p className="lead">{artwork.summary}</p>
-        <p className="prose">{artwork.description}</p>
+        <div className="story">
+          {artwork.stories && <InterestChoice title="Tell me about" value={interest} onChoose={setChosen} />}
+          <ListenButton
+            textId={`work:${artwork.id}:${interest}`}
+            text={`${artwork.title}, by ${artist.name}. ${interest === 'general' ? `${artwork.summary} ` : ''}${story}`}
+            clip={clip && { url: catalog.audioUrl(museum.id, clip.file), seconds: clip.seconds }}
+          />
+          <p className="prose">{story}</p>
+        </div>
 
         <Link className="room-link" to={`/${museum.id}/room/${room.id}`}>
           <Icon name="door" />

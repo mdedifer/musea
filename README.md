@@ -27,11 +27,13 @@ These URLs are printed in QR codes. Do not change them.
 
 | URL | Screen |
 |---|---|
-| `/` | Museums |
-| `/:museum` | Museum: plan and route |
+| `/` | Goes to the museum. With more than one, it asks for the QR code |
+| `/:museum` | Welcome of the museum, with the plan and the route |
 | `/:museum/room/:roomId` | Room, e.g. `/prado/room/12` |
 | `/:museum/work/:artworkId` | Artwork, e.g. `/prado/work/P001174` |
 
 ## Images
+
+Each image has a second version in `images/small/`, with the same name and 480 px on its long side. The build stops if one is missing.
 
 Each artwork stores the source and the licence of its image in `artworks.json`.

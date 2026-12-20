@@ -1,5 +1,5 @@
 import type { Guide } from '../catalog/guide.ts'
-import { boundsOf, contains, distanceToEdge, middleOf, type Point } from '../catalog/geometry.ts'
+import { boundsOf, contains, distanceToEdge, meetingPoint, middleOf, type Point } from '../catalog/geometry.ts'
 import type { Artwork, Collection, Room } from '../catalog/schema.ts'
 import { priorityFor } from '../interest/interest.ts'
 import type { Route } from '../route/planRoute.ts'
@@ -79,13 +79,15 @@ function mostImportant(artworks: Artwork[], { interest }: Visit): Artwork | unde
 
 /** Rooms closer than this are the same group. Two walls and a narrow corridor, in metres. */
 const SAME_GROUP = 4
+/** Two names of the same collection closer than this look like a mistake. Only the one with more rooms stays. */
+const SAME_NAME = 60
 const CLEARANCE = 5
 /** A name further than this from its rooms would look like the name of others. */
 const FURTHEST = 25
 
 /** One name for each group of rooms of the same collection that are together. A group in the middle of others has none. */
 export function namesOf(rooms: PlanRoom[]): PlanName[] {
-  const names: PlanName[] = []
+  const names: (PlanName & { size: number })[] = []
   const pending = new Set(rooms.filter(({ collection }) => collection))
   for (const first of pending) {
     const group = [first]
@@ -99,9 +101,15 @@ export function namesOf(rooms: PlanRoom[]): PlanName[] {
     }
     const outlines = rooms.map(({ room }) => room.polygon)
     const place = placeOutside(group.map(({ room }) => room.polygon), outlines)
-    if (place) names.push({ collection: first.collection!, ...place })
+    if (place) names.push({ collection: first.collection!, ...place, size: group.length })
   }
-  return names
+  return names.filter(({ collection, position: [x, y], size }, index) =>
+    names.every((other, place) => {
+      if (place === index || other.collection !== collection) return true
+      const isFar = Math.hypot(other.position[0] - x, other.position[1] - y) > SAME_NAME
+      return isFar || size > other.size || (size === other.size && index < place)
+    }),
+  )
 }
 
 function gapBetween(a: Room, b: Room): number {
@@ -134,17 +142,20 @@ function wholePath(route: Route): string[] {
   return route.stops.flatMap((stop, index) => (index === 0 ? stop.path : stop.path.slice(1)))
 }
 
-/** Cuts a path where it leaves the floor. */
+/** Cuts a path where it leaves the floor. The line goes through the doors, not across the walls. */
 export function linesOnFloor(path: Room[], floorId: string): Point[][] {
   const lines: Point[][] = []
   let line: Point[] = []
+  let before: Room | undefined
   for (const room of path) {
     if (room.floorId === floorId) {
+      if (before && line.length > 0) line.push(meetingPoint(before.polygon, room.polygon))
       line.push(middleOfRoom(room))
     } else {
       lines.push(line)
       line = []
     }
+    before = room
   }
   return [...lines, line].filter(({ length }) => length > 1)
 }

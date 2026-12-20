@@ -19,9 +19,9 @@ export function TimeChoice({ value, onChoose }: ChoiceProps<number>) {
   )
 }
 
-export function InterestChoice({ value, onChoose }: ChoiceProps<Interest>) {
+export function InterestChoice({ title = 'Your interest', value, onChoose }: ChoiceProps<Interest> & { title?: string }) {
   return (
-    <Choice title="Your interest" options={INTERESTS} value={value} onChoose={onChoose}>
+    <Choice title={title} options={INTERESTS} value={value} onChoose={onChoose}>
       {(interest) => interestNames[interest]}
     </Choice>
   )

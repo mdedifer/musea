@@ -1,6 +1,6 @@
 import { useCallback, useMemo, type Ref, type RefObject } from 'react'
 import { Vector3, type PerspectiveCamera } from 'three'
-import { distanceToEdge, type Point } from '../catalog/geometry.ts'
+import { contains, distanceToEdge, type Point } from '../catalog/geometry.ts'
 import { Icon } from '../ui/Icon.tsx'
 import { planTones } from '../ui/theme.ts'
 import { placeLabels, type LabelBox } from './placeLabels.ts'
@@ -124,6 +124,19 @@ export function useLabelLayout(scene: PlanScene, container: RefObject<HTMLDivEle
         return { x: ((x + 1) / 2) * screen.width, y: ((1 - y) / 2) * screen.height }
       }
 
+      const toPlan = (x: number, y: number): Point => {
+        const ray = new Vector3((x / screen.width) * 2 - 1, 1 - (y / screen.height) * 2, 0.5).unproject(camera).sub(camera.position)
+        const floor = ray.multiplyScalar(-camera.position.y / ray.y).add(camera.position)
+        return [floor.x, -floor.z]
+      }
+      const isOutside = ({ x, y, width, height }: LabelBox) =>
+        [0, 0.5, 1].every((right) =>
+          [0, 0.5, 1].every((down) => {
+            const point = toPlan(x + right * width, y + down * height)
+            return scene.rooms.every(({ room }) => !contains(room.polygon, point))
+          }),
+        )
+
       const labels = items.flatMap((item) => {
         const element = elements.get(item.key)
         if (!element) return []
@@ -135,7 +148,8 @@ export function useLabelLayout(scene: PlanScene, container: RefObject<HTMLDivEle
         let boxes: LabelBox[] = []
         let hasPicture = false
         if (!isOut && item.from) {
-          boxes = nudged(besides(toScreen(item.from), { x, y }, element, screen))
+          // A name over a room would look like the name of that room.
+          boxes = nudged(besides(toScreen(item.from), { x, y }, element, screen)).filter(isOutside)
         } else if (!isOut && scale >= item.minScale) {
           const caption = { x: x - width / 2, y: y - CAPTION_HEIGHT / 2, width, height: CAPTION_HEIGHT }
           const pictureHeight = Math.min(PICTURE.max, Math.max(PICTURE.min, scale * PICTURE.metres))
@@ -160,7 +174,7 @@ export function useLabelLayout(scene: PlanScene, container: RefObject<HTMLDivEle
         element.style.transform = `translate(${x + width / 2}px, ${y + height}px) translate(-50%, -100%)`
       })
     },
-    [items, container],
+    [items, scene, container],
   )
 }
 

@@ -63,4 +63,9 @@ describe('build catalogue', () => {
     change('artworks', (rows) => (rows[0].image.file = 'missing.svg'))
     expect(() => buildCatalog(data, out)).toThrow(/no image file missing.svg/)
   })
+
+  it('rejects an artwork without its small image', () => {
+    rmSync(join(out, 'demo', 'images', 'small'), { recursive: true })
+    expect(() => buildCatalog(data, out)).toThrow(/no image file small\/demo.svg/)
+  })
 })

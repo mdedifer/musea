@@ -1,6 +1,6 @@
 import { WalkingGraph } from '../route/graph.ts'
 import { priorityFor, type Interest } from '../interest/interest.ts'
-import type { Artist, Artwork, Collection, Museum, Room } from './schema.ts'
+import type { Artist, Artwork, AudioClip, Collection, Museum, Room } from './schema.ts'
 
 /** A museum with the lookups that the screens share. */
 export class Guide {
@@ -38,6 +38,12 @@ export class Guide {
 
   collectionOf(room: Room): Collection | undefined {
     return room.collectionId ? this.collections.get(room.collectionId) : undefined
+  }
+
+  /** The recording of a text. The text of a room is the same for every interest. */
+  clipOf(ownerType: AudioClip['ownerType'], ownerId: string, interest: Interest): AudioClip | undefined {
+    const wanted = ownerType === 'room' ? 'general' : interest
+    return this.museum.audio.find((clip) => clip.ownerType === ownerType && clip.ownerId === ownerId && clip.interest === wanted)
   }
 
   /** How the visitor can change floor from this room. */

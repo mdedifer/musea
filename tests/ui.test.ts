@@ -1,3 +1,4 @@
+import { splitLead } from '../src/ui/roomText.ts'
 import { describe, expect, it } from 'vitest'
 import { parseDimensions } from '../src/ui/dimensions.ts'
 import { licenseUrl } from '../src/ui/license.ts'
@@ -76,5 +77,15 @@ describe('license', () => {
 
   it('has no link for other texts', () => {
     expect(licenseUrl('Public domain')).toBeUndefined()
+  })
+})
+
+describe('first sentence of a room', () => {
+  it('goes first, and the rest is for who wants more', () => {
+    expect(splitLead('Goya lived here. He painted at night.\nThen he left.')).toEqual({
+      lead: 'Goya lived here.',
+      rest: 'He painted at night.\nThen he left.',
+    })
+    expect(splitLead('')).toEqual({ lead: '', rest: '' })
   })
 })

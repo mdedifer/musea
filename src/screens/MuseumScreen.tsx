@@ -44,9 +44,10 @@ export function MuseumScreen() {
   if (route && progress) {
     return (
       <main className="museum-main">
-        <header className="museum-title">
-          <h1 tabIndex={-1}>{museum.name}</h1>
-        </header>
+        {/* The plan needs the space. */}
+        <h1 className="sr-only" tabIndex={-1}>
+          {museum.name}
+        </h1>
         {plan}
         <ActiveRoute
           guide={guide}

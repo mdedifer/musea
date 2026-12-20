@@ -6,7 +6,7 @@ import { SearchDialog } from '../search/SearchDialog.tsx'
 import { Icon } from '../ui/Icon.tsx'
 import { LoadError } from '../ui/Message.tsx'
 import { doorName } from '../ui/roomText.ts'
-import { groundTheme, paintedTheme } from '../ui/theme.ts'
+import { groundTheme, paintedTheme, type Theme } from '../ui/theme.ts'
 import { themeStyle } from '../ui/themeStyle.ts'
 import { useVisit, type VisitControls } from '../visit/useVisit.ts'
 import { VisitBar } from '../visit/VisitBar.tsx'
@@ -15,6 +15,8 @@ import { WelcomeFrame } from './Welcome.tsx'
 
 interface MuseumScreenContext extends VisitControls {
   guide: Guide
+  /** The colours of the walls on this screen. */
+  theme: Theme
   openSearch: () => void
 }
 
@@ -58,9 +60,9 @@ function MuseumFrame({ guide }: { guide: Guide }) {
   const { museum } = guide
   const [searching, setSearching] = useState(false)
   const visit = useVisit(guide)
-  const context = useMemo(() => ({ ...visit, guide, openSearch: () => setSearching(true) }), [visit, guide])
   const back = useWayBack(guide, visit.route !== undefined)
   const theme = useWalls(guide)
+  const context = useMemo(() => ({ ...visit, guide, theme, openSearch: () => setSearching(true) }), [visit, guide, theme])
   useBrowserColour(theme.wall)
 
   return (

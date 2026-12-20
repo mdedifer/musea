@@ -1,7 +1,7 @@
 import { Link, useLocation } from 'react-router'
 import type { Guide } from '../catalog/guide.ts'
 import { Icon } from '../ui/Icon.tsx'
-import { doorName, minutesText, roomTitle } from '../ui/roomText.ts'
+import { doorName, minutesText } from '../ui/roomText.ts'
 import type { Progress, Visit } from './visit.ts'
 
 interface Props {
@@ -28,16 +28,17 @@ export function VisitBar({ guide, visit, progress }: Props) {
           <Link className="visit-here" to={`/${museum.id}/room/${current.id}`}>
             <Icon name="pin" />
             <span>
-              <small>You are in</small> {doorName(current)}
+              <span className="sr-only">You are in </span>
+              {doorName(current)}
             </span>
           </Link>
         )}
         {nextRoom && next && (
           <Link className="visit-next" to={nextPath!} aria-current={pathname === nextPath ? 'page' : undefined}>
             <span>
-              <small>Next stop, {minutesText(next.walkMinutes)} walk</small>
-              {doorName(nextRoom)}
-              {roomTitle(nextRoom) && `, ${roomTitle(nextRoom)}`}
+              <small>Next stop</small>
+              {doorName(nextRoom)} · {minutesText(next.walkMinutes)}
+              <span className="sr-only"> walk</span>
             </span>
             <Icon name="forward" />
           </Link>

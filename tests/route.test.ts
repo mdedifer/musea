@@ -55,6 +55,18 @@ describe('route', () => {
     expect(seen(planRoute(data, 'd', 30))).toEqual(['D'])
   })
 
+  it('follows the interest of the visitor', () => {
+    const story = (priority: 1 | 2 | 3) => ({ text: 'Text', priority })
+    const told = (history: 1 | 2 | 3) => ({ stories: { history: story(history), technique: story(3), curiosities: story(3) } })
+    const works = [
+      { ...work('B', 'b', 1, 5), ...told(3) },
+      { ...work('D', 'd', 3, 5), ...told(1) },
+    ] as Artwork[]
+    const data = museum(row, rowDoors, works)
+    expect(seen(planRoute(data, 'a', 6, 'general'))).toEqual(['B'])
+    expect(seen(planRoute(data, 'a', 6, 'history'))).toEqual(['D'])
+  })
+
   it('takes a far must-see before near artworks of less priority', () => {
     const works = [work('A', 'a', 3, 5), work('B', 'b', 2, 5), work('D', 'd', 1, 5)]
     expect(seen(planRoute(museum(row, rowDoors, works), 'a', 6))).toEqual(['D'])

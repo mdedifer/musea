@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { contains, distanceToEdge, middleOf, type Point } from '../src/catalog/geometry.ts'
+import { contains, distanceToEdge, meetingPoint, middleOf, type Point } from '../src/catalog/geometry.ts'
 
 describe('room geometry', () => {
   it('uses the centroid when it is inside the room', () => {
@@ -23,5 +23,20 @@ describe('room geometry', () => {
     const square: Point[] = [[0, 0], [2, 0], [2, 2], [0, 2]]
     expect(contains(square, [1, 1])).toBe(true)
     expect(contains(square, [3, 1])).toBe(false)
+  })
+})
+
+describe('where two rooms touch', () => {
+  it('is the middle of the wall that they share', () => {
+    const hall: Point[] = [[0, 0], [10, 0], [10, 20], [0, 20]]
+    const cabinet: Point[] = [[10, 10], [16, 10], [16, 16], [10, 16]]
+    const [x, y] = meetingPoint(hall, cabinet)
+    expect(x).toBeCloseTo(10)
+    expect(Math.abs(y - 13)).toBeLessThan(1)
+  })
+
+  it('also works when there is a thick wall between them', () => {
+    const [x] = meetingPoint([[0, 0], [10, 0], [10, 10], [0, 10]], [[12, 0], [20, 0], [20, 10], [12, 10]])
+    expect(x).toBeCloseTo(10)
   })
 })

@@ -109,3 +109,18 @@ function centroid(outline: Outline): Point {
   }
   return area === 0 ? outline[0] : [x / (3 * area), y / (3 * area)]
 }
+
+/** Where two rooms touch: the middle of the wall that they share. The data does not say where the door is. */
+export function meetingPoint(a: Point[], b: Point[]): Point {
+  const along = a.flatMap(([x1, y1], index) => {
+    const [x2, y2] = a[(index + 1) % a.length]
+    const steps = Math.max(1, Math.ceil(Math.hypot(x2 - x1, y2 - y1)))
+    return Array.from({ length: steps }, (_, step): Point => [x1 + ((x2 - x1) * step) / steps, y1 + ((y2 - y1) * step) / steps])
+  })
+  const distances = along.map((point) => distanceToEdge(b, point))
+  const closest = Math.min(...distances)
+  const shared = along.filter((_, index) => distances[index] <= closest + 0.5)
+  const middle = [0, 1].map((axis) => shared.reduce((sum, point) => sum + point[axis], 0) / shared.length)
+  const fromMiddle = ([x, y]: Point) => Math.hypot(x - middle[0], y - middle[1])
+  return shared.reduce((best, point) => (fromMiddle(point) < fromMiddle(best) ? point : best))
+}

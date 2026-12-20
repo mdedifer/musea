@@ -4,18 +4,20 @@ estado: vivo
 
 # Visitor app
 
-The web app that a visitor uses in the museum. It covers FR-01 to FR-11.
+The web app that a visitor uses in the museum. It covers FR-01 to FR-11, FR-13 and FR-14.
 
 ## Modules
 
 | Folder | What it does |
 |---|---|
 | `src/catalog/` | The contract, `CatalogRepository` and `Guide`, which holds a museum with its lookups |
-| `src/screens/` | Home, museum, room, artwork and the screens for errors |
-| `src/plan/` | The plan in 3D and flat, and the list of rooms |
+| `src/screens/` | Welcome and museum, room, artwork and the screens for errors |
+| `src/plan/` | The plan in 3D and flat, its labels, and the list of rooms |
+| `src/room/` | The room in 3D. `hang.ts` gives each artwork its place and is a pure function |
+| `src/interest/` | What changes with the interest of the visitor: text and priority |
 | `src/route/` | Walking times (`graph.ts`) and the route (`planRoute.ts`). Pure functions |
 | `src/visit/` | Current room, visited rooms and progress, with the storage |
-| `src/audio/` | The voice of the browser |
+| `src/audio/` | The recordings of the museum and the voice of the browser |
 | `src/search/` | Search in the browser. Pure function |
 | `src/ui/` | Shared parts: theme, dialogs, icons, image zoom |
 
@@ -25,14 +27,29 @@ The web app that a visitor uses in the museum. It covers FR-01 to FR-11.
 
 - `planScene.ts` prepares one floor: rooms with their state and the lines of the route. The 3D plan and the flat plan draw the same scene.
 - The 3D plan is a separate download. The flat plan (SVG) is on the screen while it loads, when the device has no WebGL 2 and when the 3D code fails.
-- A room is current, next, visited or open, and a gallery or a passage. Each case has its own colour and height. The current room also has a pin, and a visited one has a check mark.
+- The plan is a model without a roof. A room has the colour of its collection, a room without a guide is darker, and passages are grey. The current room also has a pin, and a visited one has a check mark.
+- The labels are HTML over the drawing, so they keep their size with any zoom. `placeLabels.ts` places them by importance and hides the ones that do not fit.
+- The main artworks have a small picture over their room. It opens the artwork.
 - The tools have their own row under the drawing, so they never cover a room.
 - One finger turns the plan sideways. Up and down still scroll the page. Each gesture has a button.
 - The list under the plan has the same rooms. It is the way in for the keyboard and for screen readers.
 
+## Room in 3D
+
+- The artworks have the size of the data, to scale with each other. An artwork without a size is 1 m high.
+- Their place on the wall is not real, because the sources do not give it. `hang.ts` spreads them in order, and the screen says that the place is approximate.
+- One finger turns the view. The arrows walk to each artwork, and a tap opens it.
+- "On the walls" lists the same artworks in 2D. It is always there: for the keyboard, for screen readers and for a device without WebGL 2.
+
+## Interest
+
+- The visitor chooses highlights, history, technique or curiosities. The choice stays in the visit.
+- It changes the priority of the artworks for the route and the text of each one. Highlights uses the general text and priority.
+- On an artwork, the visitor can read the other texts. This does not change the route.
+
 ## Route
 
-`planRoute(museum, startRoomId, minutes)` gives an ordered walk from the start room.
+`planRoute(museum, startRoomId, minutes, interest)` gives an ordered walk from the start room.
 
 The route walks through passages but only stops in galleries.
 
@@ -46,13 +63,15 @@ Assumptions, not measurements: 50 metres per minute, and 1 minute more for stair
 
 ## Visit
 
-- `localStorage` keeps one entry for each museum, `musea:visit:<museumId>`: the current room, the visited rooms, and the minutes and start of the route. The route is calculated again from that. Nothing leaves the device.
+- `localStorage` keeps one entry for each museum, `musea:visit:<museumId>`: the current room, the visited rooms, the interest, and the minutes and start of the route. The route is calculated again from that. Nothing leaves the device.
 - A room is visited when the visitor enters another one.
 - "I am here" sets the current room. So does a room URL that opens the app from outside, which is what a QR code does. A link inside the app, a reload and the back button do not.
 - The next stop is the first pending one ahead of the last stop that the visitor reached, also from a room between two stops. The stops that the visitor jumped over come at the end.
 
 ## Audio
 
+- A text with a recording in `museum.audio` plays its file from `public/museums/<museum>/audio/`. The text of a room has one recording for all the interests.
+- Without a recording, or when it does not load, the voice of the browser reads the text.
 - It uses only English voices that are on the device. An online voice would send the text to a third party and need a connection.
 - Without such a voice there is no button. The text is always on the screen.
 - It reads sentence by sentence. Pause cancels and remembers the sentence, because the native pause does not work on Android. "Continue" repeats the sentence from its start.
@@ -64,4 +83,4 @@ Assumptions, not measurements: 50 metres per minute, and 1 minute more for stair
 
 ## Tests
 
-`npm test`: route (time, order, rooms without a connection), visit, storage, arrival from a QR code, audio, catalogue, search, geometry, contrast of the theme and image zoom. The end-to-end tests are a separate task.
+`npm test`: route (time, order, rooms without a connection), visit, storage, arrival from a QR code, audio, interest, labels of the plan, artworks on the walls, catalogue, search, geometry, contrast of the theme and image zoom. The end-to-end tests are a separate task.

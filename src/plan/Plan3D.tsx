@@ -22,6 +22,8 @@ const FIRST_DIRECTIONS = [9, -81].map((turn) =>
   new Vector3().setFromSphericalCoords(1, MathUtils.degToRad(33), MathUtils.degToRad(turn)),
 )
 /** Free pixels at the sides and at the top and bottom, for the names outside the building. */
+/** Metres around the two ends of the walk to the next stop. */
+const AROUND_STOP = 14
 const MARGIN = { tall: { x: 72, y: 26 }, wide: { x: 20, y: 34 } }
 /** A finger moves a little during a tap. More than this is a turn of the plan. */
 const TAP_PIXELS = 8
@@ -226,7 +228,7 @@ function RoomModel({ planRoom, theme, size, onOpen }: RoomModelProps) {
     const tones = planTones(collection?.color)
     const ink = new Color(theme.ink)
     const fill = new Color(artwork ? tones.lit : tones.dim)
-    if (state === 'current') fill.lerp(ink, 0.35)
+    if (state === 'current') fill.lerp(ink, collection ? 0.35 : 0.12)
     if (state === 'visited') fill.lerp(new Color(tones.dim), 0.6)
     if (isHovered) fill.lerp(ink, 0.25)
     return { floor: fill, walls: fill.clone().lerp(ink, state === 'next' || state === 'current' ? 1 : 0.28) }
@@ -280,8 +282,8 @@ function CameraControls({ scene, outline, bounds, size: planSize, ref, labels }:
   const layOutLabels = useLabelLayout(scene, labels, at)
   const here = scene.rooms.find(({ state }) => state === 'current')?.middle
 
-  const wholeView = useCallback(
-    (direction: Vector3): CameraView => {
+  const viewOf = useCallback(
+    (outline: Point[], direction: Vector3): CameraView => {
       const points = outline.flatMap((point) =>
         [0, WALL_HEIGHT.guide * planSize].map((height) => new Vector3(...at(point, height))),
       )
@@ -291,16 +293,30 @@ function CameraControls({ scene, outline, bounds, size: planSize, ref, labels }:
       const angle = 2 * Math.atan(Math.tan(MathUtils.degToRad(FIELD_OF_VIEW / 2)) * (height / size.height))
       return frameView(points, direction, MathUtils.radToDeg(angle), width / height)
     },
-    [outline, planSize, size.width, size.height],
+    [planSize, size.width, size.height],
   )
+  const wholeView = useCallback((direction: Vector3) => viewOf(outline, direction), [viewOf, outline])
+
+  // With a route, the visitor needs three things: where they are, the next stop and the way between them.
+  const walk = useMemo(() => {
+    const next = scene.rooms.find(({ state }) => state === 'next')
+    const ends = [here, next?.middle].filter((point) => point !== undefined)
+    if (scene.nextLines.length === 0 && !next) return undefined
+    const around = ends.flatMap(([x, y]): Point[] => {
+      const reach = AROUND_STOP * planSize
+      return [[x - reach, y - reach], [x + reach, y - reach], [x + reach, y + reach], [x - reach, y + reach]]
+    })
+    return [...scene.nextLines.flat(), ...around]
+  }, [scene, planSize])
+  const walkKey = walk?.join(' ')
 
   const firstDirection = useMemo(() => {
     const distance = (direction: Vector3) => {
-      const { position, target } = wholeView(direction)
+      const { position, target } = viewOf(walk ?? outline, direction)
       return position.distanceTo(target)
     }
     return FIRST_DIRECTIONS.toSorted((a, b) => distance(a) - distance(b))[0]
-  }, [wholeView])
+  }, [viewOf, outline, walkKey])
 
   const roomView = useCallback(
     (direction: Vector3, [x, y]: Point): CameraView => {
@@ -345,11 +361,11 @@ function CameraControls({ scene, outline, bounds, size: planSize, ref, labels }:
     showRoom: (middle) => moveTo(roomView(directionNow(), middle)),
   }))
 
-  // A new floor, or a new size of the screen: show it from the start, on the visitor if they are there.
+  // A new floor, a new stop or a new size of the screen: show it from the start.
   useEffect(() => {
     goal.current = undefined
-    apply(here ? roomView(firstDirection, here) : wholeView(firstDirection))
-  }, [wholeView, roomView, firstDirection, here?.[0], here?.[1]])
+    apply(walk ? viewOf(walk, firstDirection) : wholeView(firstDirection))
+  }, [viewOf, wholeView, firstDirection, walkKey])
 
   useFrame((_, delta) => {
     layOutLabels(camera, size)

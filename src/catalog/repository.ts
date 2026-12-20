@@ -9,6 +9,7 @@ export interface CatalogRepository {
   getMuseum(museumId: string): Promise<Museum | null>
   /** "small" is for thumbnails and for the walls of a room: 480 px on the long side. */
   imageUrl(museumId: string, file: string, size?: 'full' | 'small'): string
+  audioUrl(museumId: string, file: string): string
 }
 
 export class JsonCatalogRepository implements CatalogRepository {
@@ -32,6 +33,10 @@ export class JsonCatalogRepository implements CatalogRepository {
 
   imageUrl(museumId: string, file: string, size: 'full' | 'small' = 'full'): string {
     return `${this.baseUrl}/${museumId}/images/${size === 'small' ? 'small/' : ''}${file}`
+  }
+
+  audioUrl(museumId: string, file: string): string {
+    return `${this.baseUrl}/${museumId}/audio/${file}`
   }
 
   /** Every screen needs the index, so it loads once. A failure is not kept: the visitor can try again. */

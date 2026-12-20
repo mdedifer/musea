@@ -23,6 +23,8 @@ interface Props {
   onOpen: (artworkId: string) => void
 }
 
+const ceilingOver = (hung: Hung[]) => Math.max(LOWEST_CEILING, ...hung.map(({ middle, height }) => middle + height / 2 + 1))
+
 /** The plan has x to the right and y up, seen from above. In the scene, up is the height. */
 const at = ([x, y]: Point, height: number) => new Vector3(x, height, -y)
 
@@ -37,7 +39,7 @@ export default function Room3D(props: Props) {
 }
 
 function Room({ outline, hung, focus, theme, imageUrl, onOpen }: Props) {
-  const ceiling = Math.max(LOWEST_CEILING, ...hung.map(({ middle, height }) => middle + height / 2 + 1))
+  const ceiling = ceilingOver(hung)
   const floor = useMemo(() => new Shape().setFromPoints(outline.map(([x, y]) => ({ x, y }) as never)), [outline])
   const glow = useMemo(glowTexture, [])
   useEffect(() => () => glow.dispose(), [glow])
@@ -163,7 +165,7 @@ function Visitor({ outline, hung, focus }: Props) {
   const view = useMemo((): View => {
     const one = focus === undefined ? undefined : hung[focus]
     if (one) return viewOf(one, outline, size.width / size.height)
-    return wholeRoom(outline, hung[0])
+    return wholeRoom(outline, hung)
   }, [outline, hung, focus, size.width, size.height])
 
   useEffect(() => {
@@ -234,16 +236,18 @@ function viewOf({ at: place, facing, width, height, middle }: Hung, outline: Poi
   return { position: at(eye, middle), target: at(place, middle) }
 }
 
-/** From the side opposite to the first artwork. */
-function wholeRoom(outline: Point[], first: Hung | undefined): View {
+/** In front of the first artwork, where its wall fills most of the screen and the next ones are in sight. */
+function wholeRoom(outline: Point[], hung: Hung[]): View {
+  const first = hung[0]
   if (!first) return { position: at(middleOf(outline), EYES), target: at(outline[0], EYES) }
   const middle = middleOf(outline)
   const length = Math.hypot(middle[0] - first.at[0], middle[1] - first.at[1]) || 1
   const back: Point = [(middle[0] - first.at[0]) / length, (middle[1] - first.at[1]) / length]
-  const distance = freeSpace(first.at, back, outline)
+  const wall = ceilingOver(hung) / (2 * Math.tan(MathUtils.degToRad(FIELD_OF_VIEW / 2)) * 0.7)
+  const distance = Math.min(wall, freeSpace(first.at, back, outline))
   return {
     position: at([first.at[0] + back[0] * distance, first.at[1] + back[1] * distance], EYES),
-    target: at(first.at, EYES + 0.3),
+    target: at(first.at, EYES + 0.4),
   }
 }
 
