@@ -48,6 +48,16 @@ describe('build catalogue', () => {
     expect(() => buildCatalog(data, out)).toThrow(/room 2 cannot be reached/)
   })
 
+  it('rejects a gallery without text', () => {
+    change('rooms', (rows) => (rows[1].intro = '  '))
+    expect(() => buildCatalog(data, out)).toThrow(/Museum "demo":[^]*gallery 2 has no intro/)
+  })
+
+  it('rejects a gallery without artworks', () => {
+    change('artworks', (rows) => rows.splice(1))
+    expect(() => buildCatalog(data, out)).toThrow(/Museum "demo":[^]*gallery 2 has no artworks/)
+  })
+
   it('rejects a room in a collection that does not exist', () => {
     change('rooms', (rows) => (rows[0].collectionId = 'missing'))
     expect(() => buildCatalog(data, out)).toThrow(/room 1 \/ 0: FOREIGN KEY/)

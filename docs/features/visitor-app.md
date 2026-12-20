@@ -91,4 +91,6 @@ Assumptions, not measurements: 50 metres per minute, and 1 minute more for stair
 
 ## Tests
 
-`npm test`: route (time, order, rooms without a connection), whole routes of 30 minutes followed with the bar, visit, storage, arrival from a QR code, audio, interest, labels of the plan, artworks on the walls, catalogue, search, geometry, contrast of the theme and image zoom. The end-to-end tests are a separate task.
+`npm test`: route (time, order, rooms without a connection), whole routes of 30 minutes followed with the bar, visit, storage, arrival from a QR code, audio, interest, labels of the plan, artworks on the walls, catalogue, search, geometry, contrast of the theme and image zoom.
+
+`npm run e2e` (after `npm run build`): the screens in a phone browser, from `tests/e2e/`. Welcome, plan and list, room and its 3D view, artwork and its four interests, audio and the voice of the browser, a whole route, ending halfway, QR addresses, search, addresses that do not exist and the `demo` museum. It also checks 360 px without sideways scroll, accessibility with axe, every artwork of the catalogue and every image and recording served.

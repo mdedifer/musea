@@ -13,7 +13,9 @@
     "test": "node node_modules/vitest/vitest.mjs run",
     "build": "npm run catalog && node node_modules/vite/bin/vite.js build",
     "preview": "node node_modules/vite/bin/vite.js preview",
-    "check": "npm run catalog && npm run typecheck && npm run test && npm run build"
+    "check": "npm run catalog && npm run typecheck && npm run test && npm run build",
+    "e2e": "node node_modules/@playwright/test/cli.js test",
+    "links": "node tests/external-links.ts"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",
@@ -26,6 +28,8 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
+    "@axe-core/playwright": "^4.14.1",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
