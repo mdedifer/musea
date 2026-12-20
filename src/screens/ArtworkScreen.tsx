@@ -4,6 +4,7 @@ import { ListenButton } from '../audio/ListenButton.tsx'
 import { useCatalog } from '../catalog/CatalogContext.tsx'
 import type { Artwork } from '../catalog/schema.ts'
 import { Icon } from '../ui/Icon.tsx'
+import { licenseUrl } from '../ui/license.ts'
 import { fullRoomName, lifeOf } from '../ui/roomText.ts'
 import { SizeFigure } from '../ui/SizeFigure.tsx'
 import { useScreen } from '../ui/useScreen.ts'
@@ -30,6 +31,7 @@ function ArtworkPage({ artwork }: { artwork: Artwork }) {
   const artist = guide.artistOf(artwork)
   const life = lifeOf(artist)
   const others = guide.artworksIn(room.id).filter(({ id }) => id !== artwork.id)
+  const license = licenseUrl(image.license)
   const src = catalog.imageUrl(museum.id, image.file)
   const facts = [
     ['Date', artwork.date],
@@ -84,7 +86,15 @@ function ArtworkPage({ artwork }: { artwork: Artwork }) {
         <section className="sources">
           <h2>Image</h2>
           <p>
-            {image.credit}. {image.license}.{' '}
+            {image.credit}.{' '}
+            {license ? (
+              <a href={license} target="_blank" rel="noreferrer">
+                {image.license}
+              </a>
+            ) : (
+              image.license
+            )}
+            .{' '}
             <a href={image.sourceUrl} target="_blank" rel="noreferrer">
               Original file
             </a>

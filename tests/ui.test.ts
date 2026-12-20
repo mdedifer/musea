@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import { parseDimensions } from '../src/ui/dimensions.ts'
+import { licenseUrl } from '../src/ui/license.ts'
 import { contrast, themeFrom } from '../src/ui/theme.ts'
 import { fitInside, keepOnScreen, wholeImage, zoomAt } from '../src/ui/zoom.ts'
 
@@ -60,5 +61,17 @@ describe('dimensions', () => {
   it('gives nothing for other formats', () => {
     expect(parseDimensions('')).toBeUndefined()
     expect(parseDimensions('205.5 × 384.9 × 12 cm')).toBeUndefined()
+  })
+})
+
+describe('license', () => {
+  it('links to the text of a Creative Commons license', () => {
+    expect(licenseUrl('CC BY-SA 2.0')).toBe('https://creativecommons.org/licenses/by-sa/2.0/')
+    expect(licenseUrl('CC BY 2.0')).toBe('https://creativecommons.org/licenses/by/2.0/')
+    expect(licenseUrl('CC0')).toBe('https://creativecommons.org/publicdomain/zero/1.0/')
+  })
+
+  it('has no link for other texts', () => {
+    expect(licenseUrl('Public domain')).toBeUndefined()
   })
 })
