@@ -1,77 +1,35 @@
-import { useId } from 'react'
 import { Link } from 'react-router'
 import type { Guide } from '../catalog/guide.ts'
 import { Icon } from '../ui/Icon.tsx'
-import { count, doorName, fullRoomName, minutesText, roomTitle } from '../ui/roomText.ts'
+import { count, doorName, minutesText, roomTitle } from '../ui/roomText.ts'
 import { roomStateOf, type Progress, type Visit } from '../visit/visit.ts'
 import { ProgressLine } from '../visit/VisitBar.tsx'
-import { ROUTE_MINUTES, type Route } from './planRoute.ts'
+import { interestNames, type Interest } from '../interest/interest.ts'
+import type { Route } from './planRoute.ts'
 
-export interface RouteChoice {
-  minutes: number | undefined
-  startRoomId: string
-}
-
-interface ChooserProps {
+interface PreviewProps {
   guide: Guide
-  choice: RouteChoice
-  /** The route for that choice, when there is a time. */
-  route: Route | undefined
-  onChoose: (choice: RouteChoice) => void
+  minutes: number
+  interest: Interest
+  route: Route
   onStart: () => void
 }
 
-export function RouteChooser({ guide, choice, route, onChoose, onStart }: ChooserProps) {
-  const id = useId()
+/** The route of the choices in the welcome, stop by stop, before it starts. */
+export function RoutePreview({ guide, minutes, interest, route, onStart }: PreviewProps) {
+  if (route.stops.length === 0) return null
   return (
     <section className="route">
-      <fieldset className="times">
-        <legend>
-          <h2>How much time do you have?</h2>
-        </legend>
-        {ROUTE_MINUTES.map((minutes) => (
-          <label key={minutes}>
-            <input
-              type="radio"
-              name={`${id}-minutes`}
-              checked={choice.minutes === minutes}
-              onChange={() => onChoose({ ...choice, minutes })}
-            />
-            <b>{minutes}</b> min
-          </label>
-        ))}
-      </fieldset>
-
-      <label className="start-room" htmlFor={`${id}-start`}>
-        Start from
-        <select id={`${id}-start`} value={choice.startRoomId} onChange={(event) => onChoose({ ...choice, startRoomId: event.target.value })}>
-          {guide.museum.floors.map((floor) => (
-            <optgroup key={floor.id} label={floor.name}>
-              {guide.roomsOn(floor.id).map((room) => (
-                <option key={room.id} value={room.id}>
-                  {fullRoomName(room)}
-                  {room.id === guide.museum.entranceRoomId ? ' (entrance)' : ''}
-                </option>
-              ))}
-            </optgroup>
-          ))}
-        </select>
-      </label>
-
-      {route && route.stops.length === 0 && (
-        <p role="status">No artwork fits in {choice.minutes} minutes from this room. Choose more time or another start.</p>
-      )}
-      {route && route.stops.length > 0 && (
-        <>
-          <p role="status">
-            <RouteSummary route={route} />
-          </p>
-          <button type="button" className="button button-main button-wide" onClick={onStart}>
-            Start this route
-          </button>
-          <StopList guide={guide} route={route} />
-        </>
-      )}
+      <h2>
+        {minutes} minutes: {interestNames[interest]}
+      </h2>
+      <p>
+        <RouteSummary route={route} />
+      </p>
+      <StopList guide={guide} route={route} />
+      <button type="button" className="button button-main button-wide" onClick={onStart}>
+        Start my route
+      </button>
     </section>
   )
 }
@@ -87,7 +45,9 @@ interface ActiveProps {
 export function ActiveRoute({ guide, visit, route, progress, onEnd }: ActiveProps) {
   return (
     <section className="route">
-      <h2>Your {visit.plan!.minutes} minute route</h2>
+      <h2>
+        Your {visit.plan!.minutes} minutes: {interestNames[visit.interest]}
+      </h2>
       {progress.total > 0 && <ProgressLine progress={progress} />}
       <p>
         {progress.next
@@ -96,7 +56,7 @@ export function ActiveRoute({ guide, visit, route, progress, onEnd }: ActiveProp
       </p>
       <StopList guide={guide} route={route} visit={visit} progress={progress} />
       <button type="button" className="button button-wide" onClick={onEnd}>
-        End this visit
+        End this route
       </button>
     </section>
   )

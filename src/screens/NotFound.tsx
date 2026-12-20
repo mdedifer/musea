@@ -8,7 +8,7 @@ export function NoPage({ title = 'This page does not exist' }: { title?: string 
     <Message title={title}>
       <p>The address may have a mistake.</p>
       <Link className="button button-main" to="/">
-        See the museums
+        Go to the start
       </Link>
     </Message>
   )

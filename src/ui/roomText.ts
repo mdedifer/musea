@@ -30,3 +30,10 @@ export function minutesText(minutes: number): string {
 export function count(amount: number, one: string, many = `${one}s`): string {
   return `${amount} ${amount === 1 ? one : many}`
 }
+
+/** The first sentence, and the rest for who wants more. */
+export function splitLead(text: string): { lead: string; rest: string } {
+  const [first] = new Intl.Segmenter('en', { granularity: 'sentence' }).segment(text)
+  const lead = first?.segment ?? ''
+  return { lead: lead.trim(), rest: text.slice(lead.length).trim() }
+}

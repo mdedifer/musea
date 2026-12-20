@@ -1,11 +1,14 @@
-import { Component, lazy, Suspense, useMemo, useState, type ReactNode } from 'react'
+import { lazy, Suspense, useMemo, useState } from 'react'
 import { useNavigate } from 'react-router'
+import { useCatalog } from '../catalog/CatalogContext.tsx'
 import type { Guide } from '../catalog/guide.ts'
 import type { Route } from '../route/planRoute.ts'
-import { themeFrom } from '../ui/theme.ts'
+import { Icon, type IconName } from '../ui/Icon.tsx'
+import { hasWebGL, SceneBoundary } from '../ui/scene3d.tsx'
+import { groundTheme, planTones } from '../ui/theme.ts'
 import type { Progress, Visit } from '../visit/visit.ts'
 import { FlatPlan } from './FlatPlan.tsx'
-import { sceneOf } from './planScene.ts'
+import { sceneOf, type PlanScene } from './planScene.ts'
 
 // three.js is most of the code of the app. It loads only here, after the texts.
 const Plan3D = lazy(() => import('./Plan3D.tsx'))
@@ -23,24 +26,33 @@ interface Props {
 export function Plan({ guide, floorId, onFloorChange, visit, route, progress }: Props) {
   const { museum } = guide
   const navigate = useNavigate()
-  const [can3D] = useState(hasWebGL)
+  const catalog = useCatalog()
+  const can3D = hasWebGL()
   const [wants3D, setWants3D] = useState(true)
   const [failed, setFailed] = useState(false)
   const shows3D = can3D && wants3D && !failed
   const scene = useMemo(() => sceneOf(guide, floorId, visit, route, progress), [guide, floorId, visit, route, progress])
-  const theme = useMemo(() => themeFrom(museum.accentColor), [museum])
+  const theme = useMemo(() => groundTheme(museum.accentColor), [museum])
   const open = (roomId: string) => void navigate(`/${museum.id}/room/${roomId}`)
   const flat = <FlatPlan scene={scene} onOpen={open} />
 
   return (
-    <section className="plan" aria-label="Plan">
+    <section className="plan" id="plan" aria-label="Plan">
       <div className="plan-view">
         {shows3D ? (
-          <PlanBoundary fallback={flat} onFail={() => setFailed(true)}>
+          <SceneBoundary fallback={flat} onFail={() => setFailed(true)}>
             <Suspense fallback={flat}>
-              <Plan3D key={museum.id} scene={scene} floorId={floorId} theme={theme} onOpen={open} />
+              <Plan3D
+                key={museum.id}
+                scene={scene}
+                floorId={floorId}
+                theme={theme}
+                imageUrl={(file) => catalog.imageUrl(museum.id, file, 'small')}
+                onOpenRoom={open}
+                onOpenArtwork={(artworkId) => void navigate(`/${museum.id}/work/${artworkId}`)}
+              />
             </Suspense>
-          </PlanBoundary>
+          </SceneBoundary>
         ) : (
           flat
         )}
@@ -51,7 +63,7 @@ export function Plan({ guide, floorId, onFloorChange, visit, route, progress }: 
         )}
       </div>
       <FloorSwitch guide={guide} floorId={floorId} onChange={onFloorChange} visit={visit} progress={progress} />
-      <Legend hasVisit={visit.currentRoomId !== null} hasRoute={route !== undefined && route.stops.length > 0} />
+      <Legend scene={scene} />
       {failed && <p role="status">The 3D plan could not start on this device. The flat plan has the same rooms.</p>}
     </section>
   )
@@ -81,47 +93,35 @@ function FloorSwitch(props: {
   )
 }
 
-function Legend({ hasVisit, hasRoute }: { hasVisit: boolean; hasRoute: boolean }) {
-  const entries = [
-    ...(hasVisit ? [['current', 'You are here']] : []),
-    ...(hasRoute && hasVisit ? [['next', 'Next stop']] : []),
-    ...(hasVisit ? [['visited', 'Visited']] : []),
-    ['gallery', 'Room with a guide'],
-    ['passage', 'Other rooms'],
+/** What the colours and the signs of this floor mean. */
+function Legend({ scene: { rooms, routeLines } }: { scene: PlanScene }) {
+  const collections = new Map(rooms.flatMap(({ collection }) => (collection ? [[collection.id, collection]] : [])))
+  const marks = new Set(rooms.flatMap(({ marks }) => marks))
+  const signs: [IconName, string][] = [
+    ...(marks.has('entrance') ? [['door', 'Entrance'] as [IconName, string]] : []),
+    ...(marks.has('stairs') ? [['stairs', 'Stairs'] as [IconName, string]] : []),
+    ...(marks.has('lift') ? [['lift', 'Lift'] as [IconName, string]] : []),
   ]
   return (
-    <ul className="legend" aria-label="Colours of the plan">
-      {entries.map(([name, text]) => (
-        <li key={name}>
-          <i data-swatch={name} /> {text}
+    <ul className="legend" aria-label="Colours and signs of the plan">
+      {[...collections.values()].map(({ id, name, color }) => (
+        <li key={id}>
+          <i style={{ background: planTones(color).lit }} /> {name}
+        </li>
+      ))}
+      <li>
+        <i data-swatch="dim" /> Darker: no guide yet
+      </li>
+      {routeLines.length > 0 && (
+        <li>
+          <i data-swatch="route" /> Your route
+        </li>
+      )}
+      {signs.map(([icon, text]) => (
+        <li key={icon}>
+          <Icon name={icon} /> {text}
         </li>
       ))}
     </ul>
   )
-}
-
-function hasWebGL(): boolean {
-  try {
-    return document.createElement('canvas').getContext('webgl2') !== null
-  } catch {
-    return false
-  }
-}
-
-/** The plan code can fail to download or to start. The flat plan takes its place. */
-class PlanBoundary extends Component<{ fallback: ReactNode; onFail: () => void; children: ReactNode }> {
-  override state = { failed: false }
-
-  static getDerivedStateFromError() {
-    return { failed: true }
-  }
-
-  override componentDidCatch(error: Error) {
-    console.error('The 3D plan failed', error)
-    this.props.onFail()
-  }
-
-  override render() {
-    return this.state.failed ? this.props.fallback : this.props.children
-  }
 }

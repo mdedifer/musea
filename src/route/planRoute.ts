@@ -1,4 +1,5 @@
-import type { Artwork, Museum } from '../catalog/schema.ts'
+import type { Artwork, Interest, Museum } from '../catalog/schema.ts'
+import { priorityFor } from '../interest/interest.ts'
 import { WalkingGraph } from './graph.ts'
 
 export const ROUTE_MINUTES = [30, 60, 90] as const
@@ -24,11 +25,17 @@ type Draft = { order: string[]; artworks: Map<string, Artwork[]>; look: number; 
 
 /**
  * Plans an open walk from the start room that never takes more than the given minutes.
- * Must-see artworks go in first; the next priorities only use the time that is left.
+ * Must-see artworks for the interest go in first; the next priorities only use the time that is left.
  * It can walk through a passage, but it only stops in galleries.
  * The same input always gives the same route.
  */
-export function planRoute(museum: Museum, startRoomId: string, minutes: number, graph = new WalkingGraph(museum)): Route {
+export function planRoute(
+  museum: Museum,
+  startRoomId: string,
+  minutes: number,
+  interest: Interest = 'general',
+  graph = new WalkingGraph(museum),
+): Route {
   const draft: Draft = { order: [], artworks: new Map(), look: 0, walk: 0 }
   const walkOf = (order: string[]) => {
     let total = 0
@@ -43,7 +50,7 @@ export function planRoute(museum: Museum, startRoomId: string, minutes: number, 
 
   const galleries = new Set(museum.rooms.filter((room) => room.kind === 'gallery').map((room) => room.id))
   for (const priority of [1, 2, 3]) {
-    const pending = museum.artworks.filter((artwork) => artwork.priority === priority && galleries.has(artwork.roomId))
+    const pending = museum.artworks.filter((artwork) => priorityFor(artwork, interest) === priority && galleries.has(artwork.roomId))
     while (pending.length > 0) {
       let best: { index: number; order: string[]; walk: number; cost: number } | undefined
       pending.forEach((artwork, index) => {

@@ -72,6 +72,27 @@ export function boundsOf(points: Outline) {
   return { minX: Math.min(...xs), minY: Math.min(...ys), maxX: Math.max(...xs), maxY: Math.max(...ys) }
 }
 
+/** The outline moved inwards, for the inner side of a wall. */
+export function insetOutline(outline: Outline, distance: number): Point[] {
+  const corners = outline.filter(([x, y], index) => {
+    const [nextX, nextY] = outline[(index + 1) % outline.length]
+    return x !== nextX || y !== nextY
+  })
+  const area = edgesOf(corners).reduce((sum, [[x1, y1], [x2, y2]]) => sum + x1 * y2 - x2 * y1, 0)
+  const side = Math.sign(area) * distance
+  return corners.map(([x, y], index) => {
+    const [beforeX, beforeY] = corners.at(index - 1)!
+    const [afterX, afterY] = corners[(index + 1) % corners.length]
+    const inLength = Math.hypot(x - beforeX, y - beforeY)
+    const outLength = Math.hypot(afterX - x, afterY - y)
+    const [inX, inY] = [(x - beforeX) / inLength, (y - beforeY) / inLength]
+    const [outX, outY] = [(afterX - x) / outLength, (afterY - y) / outLength]
+    // Along the line that halves the corner. A very sharp corner would go too far.
+    const stretch = 1 / Math.max(0.4, 1 + inX * outX + inY * outY)
+    return [x - side * (inY + outY) * stretch, y + side * (inX + outX) * stretch]
+  })
+}
+
 function edgesOf(outline: Outline): [Point, Point][] {
   return outline.map((point, index) => [point, outline[(index + 1) % outline.length]])
 }
@@ -87,4 +108,19 @@ function centroid(outline: Outline): Point {
     y += (y1 + y2) * cross
   }
   return area === 0 ? outline[0] : [x / (3 * area), y / (3 * area)]
+}
+
+/** Where two rooms touch: the middle of the wall that they share. The data does not say where the door is. */
+export function meetingPoint(a: Point[], b: Point[]): Point {
+  const along = a.flatMap(([x1, y1], index) => {
+    const [x2, y2] = a[(index + 1) % a.length]
+    const steps = Math.max(1, Math.ceil(Math.hypot(x2 - x1, y2 - y1)))
+    return Array.from({ length: steps }, (_, step): Point => [x1 + ((x2 - x1) * step) / steps, y1 + ((y2 - y1) * step) / steps])
+  })
+  const distances = along.map((point) => distanceToEdge(b, point))
+  const closest = Math.min(...distances)
+  const shared = along.filter((_, index) => distances[index] <= closest + 0.5)
+  const middle = [0, 1].map((axis) => shared.reduce((sum, point) => sum + point[axis], 0) / shared.length)
+  const fromMiddle = ([x, y]: Point) => Math.hypot(x - middle[0], y - middle[1])
+  return shared.reduce((best, point) => (fromMiddle(point) < fromMiddle(best) ? point : best))
 }

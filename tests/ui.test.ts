@@ -1,7 +1,8 @@
+import { splitLead } from '../src/ui/roomText.ts'
 import { describe, expect, it } from 'vitest'
 import { parseDimensions } from '../src/ui/dimensions.ts'
 import { licenseUrl } from '../src/ui/license.ts'
-import { contrast, themeFrom } from '../src/ui/theme.ts'
+import { contrast, groundTheme, paintedTheme, planTones } from '../src/ui/theme.ts'
 import { fitInside, keepOnScreen, wholeImage, zoomAt } from '../src/ui/zoom.ts'
 
 describe('theme', () => {
@@ -10,23 +11,26 @@ describe('theme', () => {
     expect(contrast('#767676', '#ffffff')).toBeCloseTo(4.54, 1)
   })
 
-  it.each(['#b3261e', '#3366cc', '#ffee00', '#00ff88', '#000000', '#ffffff', '#7f00ff'])(
-    'keeps the text readable when the museum colour is %s',
-    (accent) => {
-      const theme = themeFrom(accent)
+  const colours = ['#b3261e', '#3366cc', '#ffee00', '#00ff88', '#000000', '#ffffff', '#7f00ff']
+
+  it.each(colours)('keeps the text readable when the museum or the collection is %s', (colour) => {
+    for (const theme of [groundTheme(colour), paintedTheme(colour)]) {
       for (const wall of [theme.wall, theme.wallDeep, theme.wallLit]) {
-        for (const text of [theme.ink, theme.inkSoft, theme.signal]) {
-          expect(contrast(text, wall)).toBeGreaterThanOrEqual(4.5)
-        }
+        expect(contrast(theme.ink, wall)).toBeGreaterThanOrEqual(4.5)
+        expect(contrast(theme.inkSoft, wall)).toBeGreaterThanOrEqual(4.5)
       }
-      for (const block of [theme.gallery, theme.signal, theme.ink]) {
-        expect(contrast(theme.wallDeep, block)).toBeGreaterThanOrEqual(4.5)
-      }
-      expect(contrast(theme.ink, theme.passage)).toBeGreaterThanOrEqual(4.5)
-      expect(contrast(theme.gallery, theme.passage)).toBeGreaterThanOrEqual(2)
       expect(contrast(theme.wallEdge, theme.wall)).toBeGreaterThanOrEqual(3)
-    },
-  )
+    }
+  })
+
+  it.each(colours)('shows on the plan which rooms of %s have a guide', (colour) => {
+    const { lit, dim, name } = planTones(colour)
+    const { wallDeep, ink } = groundTheme(colour)
+    expect(contrast(name, wallDeep)).toBeGreaterThanOrEqual(4.5)
+    expect(contrast(wallDeep, lit)).toBeGreaterThanOrEqual(4.5)
+    expect(contrast(ink, dim)).toBeGreaterThanOrEqual(4.5)
+    expect(contrast(lit, dim)).toBeGreaterThanOrEqual(1.8)
+  })
 })
 
 describe('zoom', () => {
@@ -73,5 +77,15 @@ describe('license', () => {
 
   it('has no link for other texts', () => {
     expect(licenseUrl('Public domain')).toBeUndefined()
+  })
+})
+
+describe('first sentence of a room', () => {
+  it('goes first, and the rest is for who wants more', () => {
+    expect(splitLead('Goya lived here. He painted at night.\nThen he left.')).toEqual({
+      lead: 'Goya lived here.',
+      rest: 'He painted at night.\nThen he left.',
+    })
+    expect(splitLead('')).toEqual({ lead: '', rest: '' })
   })
 })

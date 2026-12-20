@@ -1,8 +1,11 @@
 import { z } from 'zod'
+import { interestSchema, type Interest } from '../catalog/schema.ts'
 import type { WalkingGraph } from '../route/graph.ts'
 import type { Route, RouteStop } from '../route/planRoute.ts'
 
 export const visitSchema = z.object({
+  /** Changes the route and the texts. A visit from before the interests has none. */
+  interest: interestSchema.default('general'),
   currentRoomId: z.string().nullable(),
   visitedRoomIds: z.array(z.string()),
   /** What the visitor asked for. The route comes from it, so it is not stored. */
@@ -11,7 +14,7 @@ export const visitSchema = z.object({
 
 export type Visit = z.infer<typeof visitSchema>
 
-export const emptyVisit: Visit = { currentRoomId: null, visitedRoomIds: [], plan: null }
+export const emptyVisit: Visit = { interest: 'general', currentRoomId: null, visitedRoomIds: [], plan: null }
 
 /** The visitor is now in this room. The room they leave counts as visited. */
 export function enterRoom(visit: Visit, roomId: string): Visit {
@@ -23,13 +26,19 @@ export function enterRoom(visit: Visit, roomId: string): Visit {
 }
 
 /** A new route starts a new visit. */
-export function startRoute(minutes: number, startRoomId: string): Visit {
-  return { currentRoomId: startRoomId, visitedRoomIds: [], plan: { minutes, startRoomId } }
+export function startRoute(minutes: number, startRoomId: string, interest: Interest): Visit {
+  return { interest, currentRoomId: startRoomId, visitedRoomIds: [], plan: { minutes, startRoomId } }
+}
+
+/** Forgets the route and the visited rooms. The visitor is still in their room and likes the same. */
+export function endRoute(visit: Visit): Visit {
+  return { ...visit, visitedRoomIds: [], plan: null }
 }
 
 /** Drops rooms that the catalogue no longer has. */
 export function cleanVisit(visit: Visit, roomExists: (roomId: string) => boolean): Visit {
   return {
+    interest: visit.interest,
     currentRoomId: visit.currentRoomId && roomExists(visit.currentRoomId) ? visit.currentRoomId : null,
     visitedRoomIds: visit.visitedRoomIds.filter(roomExists),
     plan: visit.plan && roomExists(visit.plan.startRoomId) ? visit.plan : null,
@@ -62,6 +71,16 @@ export function progressOf(route: Route, visit: Visit, graph: WalkingGraph): Pro
     total: route.stops.length,
     next: stop && { stop, walkMinutes: leg?.minutes ?? stop.walkMinutes, path: leg?.path ?? stop.path },
   }
+}
+
+/** The one thing to do next on a route. It depends on the room on the screen: to go there, or to say "I am here". */
+export type Step = { kind: 'go' | 'arrive'; roomId: string; walkMinutes: number } | { kind: 'done' }
+
+export function stepOf(progress: Progress | undefined, seenRoomId: string | undefined): Step | undefined {
+  if (!progress || progress.total === 0) return undefined
+  if (!progress.next) return { kind: 'done' }
+  const { stop: { roomId }, walkMinutes } = progress.next
+  return { kind: seenRoomId === roomId ? 'arrive' : 'go', roomId, walkMinutes }
 }
 
 export type RoomState = 'current' | 'next' | 'visited' | 'open'

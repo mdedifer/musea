@@ -14,7 +14,7 @@ export function HungArtwork({ artwork, onRoute }: { artwork: Artwork; onRoute?: 
   return (
     <Link className="hung" to={to} viewTransition>
       <img
-        src={catalog.imageUrl(guide.museum.id, image.file)}
+        src={catalog.imageUrl(guide.museum.id, image.file, 'small')}
         width={image.width}
         height={image.height}
         alt={image.alt}

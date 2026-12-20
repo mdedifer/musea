@@ -2,6 +2,7 @@
 
 .plan {
   min-width: 0;
+  scroll-margin-top: 0;
 }
 
 .plan > p {
@@ -10,15 +11,15 @@
 
 .plan-view {
   position: relative;
-  height: min(52svh, 34rem);
+  height: min(66svh, 46rem);
   background: var(--wall-deep);
+  overflow: hidden;
 }
 
-.plan-canvas {
-  position: absolute !important;
+.plan-stage {
+  position: absolute;
   inset: 0 0 3rem;
-  width: auto !important;
-  height: auto !important;
+  overflow: hidden;
 }
 
 /* One finger turns the plan sideways. Up and down still scroll the page.
@@ -26,6 +27,86 @@
 .plan-canvas,
 .plan-canvas * {
   touch-action: pan-y !important;
+}
+
+/* The labels move with the camera (PlanLabels.tsx). The fingers go through them to the plan. */
+.plan-labels {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  user-select: none;
+}
+
+.plan-labels > span {
+  position: absolute;
+  top: 0;
+  left: 0;
+  will-change: transform;
+}
+
+.plan-labels > :not([data-shown]),
+.plan-labels > [data-shown='none'] {
+  visibility: hidden;
+}
+
+.plan-name {
+  max-width: 6.5rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.1;
+  text-align: center;
+  text-shadow: 0 0 4px var(--wall-deep), 0 0 4px var(--wall-deep);
+}
+
+.plan-room {
+  display: grid;
+  justify-items: center;
+}
+
+.plan-room img {
+  display: none;
+  background: var(--wall-deep);
+  width: auto;
+  height: var(--picture);
+  max-width: none;
+  border: 2px solid var(--ink);
+  box-shadow: 0 3px 8px rgb(0 0 0 / 0.6);
+}
+
+.plan-room[data-shown='full'] img {
+  display: block;
+}
+
+.plan-room b {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  height: 20px;
+  padding: 0 4px;
+  border-radius: 2px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  text-shadow: 0 0 3px #000, 0 0 3px #000;
+}
+
+.plan-room[data-lit='true'] b {
+  background: var(--room);
+  color: var(--wall-deep);
+  text-shadow: none;
+}
+
+.plan-room:is([data-state='current'], [data-state='next'], [data-exit='true']) b {
+  background: var(--ink);
+  color: var(--wall-deep);
+  text-shadow: none;
+}
+
+.plan-room .icon {
+  width: 0.9375rem;
+  height: 0.9375rem;
+  stroke-width: 2.25;
 }
 
 /* The tools have their own row, so they never cover a room. */
@@ -78,7 +159,7 @@
 .floors small {
   display: block;
   font-weight: 400;
-  color: var(--signal);
+  color: var(--ink);
 }
 
 .legend {
@@ -102,20 +183,19 @@
   border: 1px solid var(--wall-edge);
 }
 
-[data-swatch='current'] {
-  background: var(--ink);
+[data-swatch='dim'] {
+  background: #55524d;
 }
-[data-swatch='next'] {
-  background: var(--signal);
+
+[data-swatch='route'] {
+  height: 0 !important;
+  border: 0 !important;
+  border-top: 3px dashed var(--ink) !important;
 }
-[data-swatch='visited'] {
-  background: linear-gradient(135deg, var(--wall-deep) 50%, var(--ink) 50% 62%, var(--wall-deep) 62%);
-}
-[data-swatch='gallery'] {
-  background: var(--gallery);
-}
-[data-swatch='passage'] {
-  background: var(--passage);
+
+.legend .icon {
+  width: 1.125rem;
+  height: 1.125rem;
 }
 
 .flat-plan {
@@ -134,27 +214,19 @@
 }
 
 .flat-plan svg {
-  width: max(100%, 56rem);
+  width: max(100%, 64rem);
   max-width: none;
 }
 
 .flat-room {
-  fill: var(--passage);
   stroke: var(--wall-deep);
-  stroke-width: 0.5;
+  stroke-width: 0.6;
   cursor: pointer;
 }
-.flat-room[data-kind='gallery'] {
-  fill: var(--gallery);
-}
 .flat-room[data-state='visited'] {
-  fill: var(--wall);
-  stroke: var(--wall-edge);
+  opacity: 0.6;
 }
-.flat-room[data-state='next'] {
-  fill: var(--signal);
-}
-.flat-room[data-state='current'] {
+.flat-room:is([data-state='next'], [data-state='current']) {
   fill: var(--ink);
 }
 
@@ -165,24 +237,21 @@
   dominant-baseline: central;
   pointer-events: none;
 }
-.flat-plan text[data-kind='gallery'],
-.flat-plan text:is([data-state='current'], [data-state='next']) {
+.flat-plan text:is([data-lit='true'], [data-state='current'], [data-state='next']) {
   fill: var(--wall-deep);
-}
-.flat-plan text[data-state='visited'] {
-  fill: var(--ink);
 }
 
 .flat-route,
 .flat-next {
   fill: none;
   stroke: var(--ink);
-  stroke-width: 0.6;
+  stroke-width: 0.7;
+  stroke-dasharray: 1.6 1.2;
   stroke-linejoin: round;
   pointer-events: none;
 }
 
 .flat-next {
-  stroke: var(--signal);
-  stroke-width: 1.4;
+  stroke-width: 1.5;
+  stroke-dasharray: none;
 }
