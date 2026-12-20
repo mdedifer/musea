@@ -15,12 +15,10 @@ interface Props {
   onInterest: (interest: Interest) => void
   onStartRoom: (roomId: string) => void
   onStart: () => void
-  /** The picture is on the screen, or it failed. */
-  onCover: () => void
 }
 
 /** The cover of a museum: its artworks, and the three questions that make the guide personal. */
-export function Welcome({ guide, trip, route, onMinutes, onInterest, onStartRoom, onStart, onCover }: Props) {
+export function Welcome({ guide, trip, route, onMinutes, onInterest, onStartRoom, onStart }: Props) {
   const { museum } = guide
   const [chosenId, setChosenId] = useState<string>()
   const artworks = route.stops.flatMap((stop) => stop.artworkIds.map((id) => guide.artwork(id)!))
@@ -28,7 +26,7 @@ export function Welcome({ guide, trip, route, onMinutes, onInterest, onStartRoom
   const shown = artworks.find(({ id }) => id === chosenId) ?? guide.coverFor(trip.interest)
 
   return (
-    <WelcomeFrame museum={museum} cover={<Cover guide={guide} artwork={shown} onReady={onCover} />}>
+    <WelcomeFrame museum={museum} cover={<Cover guide={guide} artwork={shown} />}>
       <TimeChoice value={trip.minutes} onChoose={onMinutes} />
       <InterestChoice value={trip.interest} onChoose={onInterest} />
       <RouteStrip guide={guide} route={route} artworks={artworks} shownId={shown.id} onShow={setChosenId}>
@@ -63,7 +61,7 @@ export function WelcomeFrame({ museum, cover, children }: { museum: MuseumInfo; 
   )
 }
 
-function Cover({ guide, artwork, onReady }: { guide: Guide; artwork: Artwork; onReady: () => void }) {
+function Cover({ guide, artwork }: { guide: Guide; artwork: Artwork }) {
   const catalog = useCatalog()
   const { image } = artwork
   return (
@@ -75,8 +73,6 @@ function Cover({ guide, artwork, onReady }: { guide: Guide; artwork: Artwork; on
         width={image.width}
         height={image.height}
         fetchPriority="high"
-        onLoad={onReady}
-        onError={onReady}
       />
       <figcaption>
         <b>{artwork.title}</b> {guide.artistOf(artwork).name}
