@@ -58,16 +58,15 @@
   text-shadow: 0 0 4px var(--wall-deep), 0 0 4px var(--wall-deep);
 }
 
-.plan-room {
-  display: grid;
-  justify-items: center;
-}
-
 .plan-room img {
   display: none;
+  position: absolute;
+  top: var(--picture-y);
+  left: var(--picture-x);
   background: var(--wall-deep);
-  width: auto;
+  width: var(--picture-width);
   height: var(--picture);
+  object-fit: cover;
   max-width: none;
   border: 2px solid var(--ink);
   box-shadow: 0 3px 8px rgb(0 0 0 / 0.6);
@@ -203,7 +202,7 @@
   overflow: auto;
 }
 
-.plan-view:has(.plan-mode) .flat-plan {
+.plan-view:has(:is(.plan-mode, .plan-tools)) .flat-plan {
   height: calc(100% - 3rem);
 }
 
@@ -214,7 +213,7 @@
 }
 
 .flat-plan svg {
-  width: max(100%, 64rem);
+  display: block;
   max-width: none;
 }
 
@@ -226,19 +225,31 @@
 .flat-room[data-state='visited'] {
   opacity: 0.6;
 }
-.flat-room:is([data-state='next'], [data-state='current']) {
+.flat-room[data-state='next'] {
   fill: var(--ink);
 }
+/* The visitor can be in the hall, the largest room: white would hide the route. */
+.flat-room[data-state='current'] {
+  stroke: var(--ink);
+  stroke-width: 1.2;
+}
 
+/* The edge of a number has the colour of its room, so the line of the route does not cross it. */
 .flat-plan text {
+  paint-order: stroke;
+  stroke-width: 0.25em;
+  stroke-linejoin: round;
   fill: var(--ink);
   font-weight: 600;
   text-anchor: middle;
   dominant-baseline: central;
   pointer-events: none;
 }
-.flat-plan text:is([data-lit='true'], [data-state='current'], [data-state='next']) {
+.flat-plan text:is([data-lit='true'], [data-state='next']) {
   fill: var(--wall-deep);
+}
+.flat-plan text[data-state='next'] {
+  stroke: var(--ink);
 }
 
 .flat-route,

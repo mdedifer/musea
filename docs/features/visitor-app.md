@@ -29,7 +29,8 @@ The web app that a visitor uses in the museum. It covers FR-01 to FR-11, FR-13 a
 - The 3D plan is a separate download. The flat plan (SVG) is on the screen while it loads, when the device has no WebGL 2 and when the 3D code fails.
 - The plan is a model without a roof. A room has the colour of its collection, a room without a guide is darker, and passages are grey. The current room also has a pin, and a visited one has a check mark.
 - Each collection has its name once on a floor, outside the building. Its other rooms have the same colour, and the legend has all the names.
-- The labels are HTML over the drawing, so they keep their size with any zoom. `placeLabels.ts` places them by importance and hides the ones that do not fit.
+- The flat plan starts whole. On a tall screen it turns, like the 3D plan, and it has its own zoom buttons. It has no names of collections: the legend under it says them.
+- The labels are HTML over the drawing, so they keep their size with any zoom. `placeLabels.ts` places them by importance and hides the ones that do not fit. The numbers of the rooms go first, and a picture only takes the space that is left around its number.
 - With a route, the first view frames the visitor, the next stop and the walk between them. When the next stop is on another floor, a label says which one where the walk leaves this floor.
 - Every room with stairs or a lift has its sign, also when it has both.
 - The main artworks have a small picture over their room. It opens the artwork.
@@ -43,6 +44,7 @@ The web app that a visitor uses in the museum. It covers FR-01 to FR-11, FR-13 a
 - Their place on the wall is not real, because the sources do not give it. `hang.ts` spreads them in order, and the screen says that the place is approximate.
 - One finger turns the view. The arrows walk to each artwork, and a tap opens it.
 - The walls use the small photos. Only the artwork in front of the visitor has the large one, and each photo leaves the memory with its picture (`photo.ts`).
+- The room opens in front of its first artwork, at the distance where that picture fits in the screen.
 - "On the walls" lists the same artworks in 2D. It is always there: for the keyboard, for screen readers and for a device without WebGL 2.
 
 ## Interest
@@ -71,7 +73,7 @@ Assumptions, not measurements: 50 metres per minute, and 1 minute more for stair
 - A room is visited when the visitor enters another one.
 - "I am here" sets the current room. So does a room URL that opens the app from outside, which is what a QR code does. A link inside the app, a reload and the back button do not.
 - The next stop is the first pending one ahead of the last stop that the visitor reached, also from a room between two stops. The stops that the visitor jumped over come at the end.
-- The bar at the bottom asks for one thing at a time: go to the next stop, then "I am here" on the screen of that room, then the following stop (`stepOf`). After the last one it says "Finish".
+- The bar at the bottom asks for one thing at a time: go to the next stop, with its main artwork and its room, then "I am here" on the screen of that room, then the following stop (`stepOf`). After the last one it says "Finish".
 - "End" is in the bar on every screen while there is a route. It asks first, and then it forgets the route and its rooms in the storage. The visitor keeps their place and interest, and goes back to the welcome or goes on without a route.
 
 ## Audio

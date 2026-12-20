@@ -6,18 +6,35 @@ export interface LabelBox {
   height: number
 }
 
+export interface Label {
+  /** The places for the words, from the best to the last one. */
+  captions: LabelBox[]
+  /** The places for a picture, when its words are there. */
+  pictures?: (caption: LabelBox) => LabelBox[]
+}
+
+export interface PlacedLabel {
+  caption: LabelBox | undefined
+  picture: LabelBox | undefined
+}
+
 const GAP = 2
 
 /**
  * Chooses the labels that fit without touching, the most important first.
- * Each label has its sizes from the best to the smallest. The result is the size to show, or -1 for none.
+ * The words of every label go before any picture: a visitor needs the number of a room more than its artwork.
  */
-export function placeLabels(labels: LabelBox[][]): number[] {
+export function placeLabels(labels: Label[]): PlacedLabel[] {
   const placed: LabelBox[] = []
-  return labels.map((sizes) => {
-    const index = sizes.findIndex((box) => placed.every((other) => !touches(box, other)))
-    if (index >= 0) placed.push(sizes[index])
-    return index
+  const place = (boxes: LabelBox[], own?: LabelBox) => {
+    const box = boxes.find((candidate) => placed.every((other) => other === own || !touches(candidate, other)))
+    if (box) placed.push(box)
+    return box
+  }
+  const captions = labels.map((label) => place(label.captions))
+  return labels.map(({ pictures }, index) => {
+    const caption = captions[index]
+    return { caption, picture: caption && pictures && place(pictures(caption), caption) }
   })
 }
 
