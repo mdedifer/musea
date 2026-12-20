@@ -11,7 +11,7 @@ import type { PlanName, PlanRoom, PlanScene } from './planScene.ts'
 const CAPTION_HEIGHT = 20
 const PICTURE = { min: 34, max: 88, metres: 10 }
 
-const ENTRANCE_RANK = 4
+const WAYS_RANK = 4
 
 const keyOfName = ({ collection, position }: PlanName) => `name ${collection.id} ${position.join(' ')}`
 
@@ -23,12 +23,13 @@ export function PlanLabels({ scene, imageUrl, ref }: { scene: PlanScene; imageUr
           {name.collection.name}
         </span>
       ))}
-      {scene.rooms.map(({ room, state, artwork, collection, marks }) => (
+      {scene.rooms.map(({ room, state, artwork, collection, marks, exitTo }) => (
         <span
           key={room.id}
           data-label={room.id}
           className="plan-room"
           data-state={state}
+          data-exit={exitTo !== undefined}
           data-lit={artwork !== undefined}
           style={{ ['--room' as string]: planTones(collection?.color).lit }}
         >
@@ -46,7 +47,7 @@ export function PlanLabels({ scene, imageUrl, ref }: { scene: PlanScene; imageUr
             {state === 'current' && <Icon name="pin" />}
             {state === 'visited' && <Icon name="check" />}
             {state !== 'current' && marks.map((mark) => <Icon key={mark} name={mark === 'entrance' ? 'door' : mark} />)}
-            {captionOf({ state, marks, room })}
+            {captionOf({ state, marks, room, exitTo })}
           </b>
         </span>
       ))}
@@ -54,23 +55,24 @@ export function PlanLabels({ scene, imageUrl, ref }: { scene: PlanScene; imageUr
   )
 }
 
-function captionOf({ state, marks, room }: Pick<PlanRoom, 'state' | 'marks' | 'room'>): string {
+function captionOf({ state, marks, room, exitTo }: Pick<PlanRoom, 'state' | 'marks' | 'room' | 'exitTo'>): string {
   const number = /\d/.test(room.number) ? room.number : ''
-  if (state === 'current') return 'You'
+  if (state === 'current') return exitTo ? `You. Go to ${exitTo}` : 'You'
   if (state === 'next') return `Next ${room.number}`.trim()
+  if (exitTo) return `To ${exitTo}`
   if (marks.includes('entrance')) return 'Entrance'
   return marks.length > 0 && !number ? '' : room.number
 }
 
 /** The order to give out the space on the screen. */
-function rankOf({ state, artwork, priority, marks, room }: PlanRoom): number {
+function rankOf({ state, exitTo, artwork, priority, marks, room }: PlanRoom): number {
   if (state === 'current') return 0
-  if (state === 'next') return 1
+  if (state === 'next' || exitTo) return 1
   if (artwork && priority === 1) return 2
   // Here go the names of the collections, with 3.
-  if (marks.includes('entrance')) return ENTRANCE_RANK
+  // A visitor with a wheelchair or a pram looks for the lift before any artwork of less importance.
+  if (marks.length > 0) return WAYS_RANK
   if (artwork) return 4 + priority
-  if (marks.length > 0) return 8
   return /\d/.test(room.number) ? 9 : 10
 }
 
@@ -150,11 +152,11 @@ export function useLabelLayout(scene: PlanScene, container: RefObject<HTMLDivEle
         let hasPicture = false
         if (!isOut && item.from) {
           // A name over a room would look like the name of that room.
-          boxes = nudged(besides(toScreen(item.from), { x, y }, element, screen)).filter(isOutside)
+          boxes = nudged(besides(toScreen(item.from), { x, y }, element), screen).filter(isOutside)
         } else if (!isOut && scale >= item.minScale) {
           const caption = { x: x - width / 2, y: y - CAPTION_HEIGHT / 2, width, height: CAPTION_HEIGHT }
           const pictureHeight = Math.min(PICTURE.max, Math.max(PICTURE.min, scale * PICTURE.metres))
-          boxes = item.rank <= 1 || item.rank === ENTRANCE_RANK ? nudged(caption) : [caption]
+          boxes = item.rank <= 1 || item.rank === WAYS_RANK ? nudged(caption, screen) : [caption]
           if (item.proportion && (item.rank <= 6 || scale > 5)) {
             const full = Math.max(width, pictureHeight * item.proportion)
             const height = pictureHeight + CAPTION_HEIGHT
@@ -192,18 +194,22 @@ function captionWidth(element: HTMLElement): number {
   return width
 }
 
-/** A word without a fixed place can move a little to find space. */
-function nudged(box: LabelBox): LabelBox[] {
+/** A word without a fixed place can move a little to find space, and stays on the screen. */
+function nudged(box: LabelBox, screen: { width: number; height: number }): LabelBox[] {
+  const clamp = (value: number, max: number) => Math.min(Math.max(value, 4), max)
   const steps = [[0, 0], [0, 22], [0, -22], [26, 0], [-26, 0], [0, 44], [0, -44]]
-  return steps.map(([x, y]) => ({ ...box, x: box.x + x, y: box.y + y }))
+  return steps.map(([x, y]) => ({
+    ...box,
+    x: clamp(box.x + x, screen.width - box.width - 4),
+    y: clamp(box.y + y, screen.height - box.height - 4),
+  }))
 }
 
-/** A name grows away from its rooms, and stays on the screen. */
-function besides(from: { x: number; y: number }, to: { x: number; y: number }, element: HTMLElement, screen: { width: number; height: number }): LabelBox {
+/** A name grows away from its rooms. */
+function besides(from: { x: number; y: number }, to: { x: number; y: number }, element: HTMLElement): LabelBox {
   const [width, height] = [element.offsetWidth, element.offsetHeight]
   const length = Math.hypot(to.x - from.x, to.y - from.y) || 1
   const x = to.x + ((to.x - from.x) / length) * (width / 2) - width / 2
   const y = to.y + ((to.y - from.y) / length) * (height / 2) - height / 2
-  const clamp = (value: number, max: number) => Math.min(Math.max(value, 4), max)
-  return { x: clamp(x, screen.width - width - 4), y: clamp(y, screen.height - height - 4), width, height }
+  return { x, y, width, height }
 }

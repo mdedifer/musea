@@ -18,6 +18,8 @@ export interface PlanRoom {
   priority: number
   /** The entrance and the ways to other floors. */
   marks: PlanMark[]
+  /** The floor of the next stop, in the room where the walk leaves this one. */
+  exitTo: string | undefined
 }
 
 /** The name of a collection, outside the building and beside its rooms. */
@@ -50,6 +52,7 @@ export function sceneOf(guide: Guide, floorId: string, visit: Visit, route?: Rou
   const { museum } = guide
   const linesOf = (path: string[]) => linesOnFloor(path.map((id) => guide.room(id)!), floorId)
   const stops = new Map(route?.stops.map((stop) => [stop.roomId, stop.artworkIds]))
+  const exit = progress?.next && exitOf(progress.next.path.map((id) => guide.room(id)!), floorId)
   const rooms = museum.rooms
     .filter((room) => room.floorId === floorId)
     .map((room): PlanRoom => {
@@ -63,6 +66,7 @@ export function sceneOf(guide: Guide, floorId: string, visit: Visit, route?: Rou
         artwork,
         priority: onRoute ? 1 : artwork ? priorityFor(artwork, visit.interest) : 3,
         marks: [...(room.id === museum.entranceRoomId ? ['entrance' as const] : []), ...guide.waysUpFrom(room.id)],
+        exitTo: exit?.room === room ? guide.floorName(exit.floorId) : undefined,
       }
     })
   return {
@@ -141,6 +145,13 @@ function placeOutside(group: Room['polygon'][], outlines: Room['polygon'][]): { 
     if (position) return { position, from }
   }
   return undefined
+}
+
+/** Where a walk leaves a floor for good. */
+export function exitOf(path: Room[], floorId: string): { room: Room; floorId: string } | undefined {
+  const last = path.findLastIndex((room) => room.floorId === floorId)
+  const after = path[last + 1]
+  return last >= 0 && after ? { room: path[last], floorId: path.at(-1)!.floorId } : undefined
 }
 
 function wholePath(route: Route): string[] {

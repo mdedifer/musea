@@ -30,6 +30,8 @@ The web app that a visitor uses in the museum. It covers FR-01 to FR-11, FR-13 a
 - The plan is a model without a roof. A room has the colour of its collection, a room without a guide is darker, and passages are grey. The current room also has a pin, and a visited one has a check mark.
 - Each collection has its name once on a floor, outside the building. Its other rooms have the same colour, and the legend has all the names.
 - The labels are HTML over the drawing, so they keep their size with any zoom. `placeLabels.ts` places them by importance and hides the ones that do not fit.
+- With a route, the first view frames the visitor, the next stop and the walk between them. When the next stop is on another floor, a label says which one where the walk leaves this floor.
+- Every room with stairs or a lift has its sign, also when it has both.
 - The main artworks have a small picture over their room. It opens the artwork.
 - The tools have their own row under the drawing, so they never cover a room.
 - One finger turns the plan sideways. Up and down still scroll the page. Each gesture has a button.

@@ -97,7 +97,7 @@
   text-shadow: none;
 }
 
-.plan-room:is([data-state='current'], [data-state='next']) b {
+.plan-room:is([data-state='current'], [data-state='next'], [data-exit='true']) b {
   background: var(--ink);
   color: var(--wall-deep);
   text-shadow: none;

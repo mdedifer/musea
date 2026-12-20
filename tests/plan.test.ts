@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { contains, distanceToEdge, insetOutline, type Point } from '../src/catalog/geometry.ts'
 import type { Collection, Room } from '../src/catalog/schema.ts'
 import { placeLabels, type LabelBox } from '../src/plan/placeLabels.ts'
-import { namesOf, type PlanRoom } from '../src/plan/planScene.ts'
+import { exitOf, namesOf, type PlanRoom } from '../src/plan/planScene.ts'
 
 const box = (x: number, y: number, width = 10, height = 10): LabelBox => ({ x, y, width, height })
 
@@ -37,6 +37,7 @@ function room(id: string, x: number, y: number, collection?: Collection): PlanRo
     artwork: undefined,
     priority: 3,
     marks: [],
+    exitTo: undefined,
   }
 }
 
@@ -72,5 +73,19 @@ describe('walls', () => {
       expect(contains(corridor, point)).toBe(true)
       expect(distanceToEdge(corridor, point)).toBeGreaterThan(0.99)
     }
+  })
+})
+
+describe('way to another floor', () => {
+  const at = (id: string, floorId: string) => ({ id, floorId }) as Room
+  const path = [at('a', '0'), at('stairs', '0'), at('landing', '1'), at('b', '1')]
+
+  it('leaves from the last room of this floor', () => {
+    expect(exitOf(path, '0')).toEqual({ room: path[1], floorId: '1' })
+  })
+
+  it('does not exist on the floor of the next stop', () => {
+    expect(exitOf(path, '1')).toBeUndefined()
+    expect(exitOf(path, '2')).toBeUndefined()
   })
 })
