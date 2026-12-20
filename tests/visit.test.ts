@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from 'vitest'
 import type { Museum } from '../src/catalog/schema.ts'
 import { WalkingGraph } from '../src/route/graph.ts'
 import type { Route } from '../src/route/planRoute.ts'
-import { cleanVisit, emptyVisit, endVisit, enterRoom, progressOf, roomStateOf, startRoute, visitSchema, type Visit } from '../src/visit/visit.ts'
+import { cleanVisit, emptyVisit, endRoute, enterRoom, progressOf, roomStateOf, startRoute, stepOf, visitSchema, type Visit } from '../src/visit/visit.ts'
 import { VisitStore } from '../src/visit/visitStore.ts'
 
 const square = (id: string, x: number) => ({ id, polygon: [[x, 0], [x + 10, 0], [x + 10, 10], [x, 10]] })
@@ -56,8 +56,19 @@ describe('visit', () => {
     expect(progressOf(longer, visitOf('d', 'a', 'c'), graph).next?.stop.roomId).toBe('e')
   })
 
-  it('keeps the interest when the visit ends', () => {
-    expect(endVisit(startRoute(30, 'a', 'history'))).toEqual({ ...emptyVisit, interest: 'history' })
+  it('ends the route and forgets its rooms, but not the interest or the place of the visitor', () => {
+    const visit = enterRoom(startRoute(30, 'a', 'history'), 'b')
+    expect(endRoute(visit)).toEqual({ interest: 'history', currentRoomId: 'b', visitedRoomIds: [], plan: null })
+  })
+
+  it('asks for one thing at a time: to go to the next stop, then to say that they are there', () => {
+    const progress = progressOf(route, visitOf('a'), graph)
+    expect(stepOf(progress, undefined)).toMatchObject({ kind: 'go', roomId: 'b' })
+    expect(stepOf(progress, 'a')).toMatchObject({ kind: 'go', roomId: 'b' })
+    expect(stepOf(progress, 'b')).toMatchObject({ kind: 'arrive', roomId: 'b' })
+    expect(stepOf(progressOf(route, visitOf('b', 'a'), graph), 'b')).toMatchObject({ kind: 'go', roomId: 'c' })
+    expect(stepOf(progressOf(route, visitOf('d', 'b', 'c'), graph), 'd')).toEqual({ kind: 'done' })
+    expect(stepOf(undefined, 'b')).toBeUndefined()
   })
 
   it('reads a visit from before the interests', () => {

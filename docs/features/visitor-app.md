@@ -70,6 +70,8 @@ Assumptions, not measurements: 50 metres per minute, and 1 minute more for stair
 - A room is visited when the visitor enters another one.
 - "I am here" sets the current room. So does a room URL that opens the app from outside, which is what a QR code does. A link inside the app, a reload and the back button do not.
 - The next stop is the first pending one ahead of the last stop that the visitor reached, also from a room between two stops. The stops that the visitor jumped over come at the end.
+- The bar at the bottom asks for one thing at a time: go to the next stop, then "I am here" on the screen of that room, then the following stop (`stepOf`). After the last one it says "Finish".
+- "End" is in the bar on every screen while there is a route. It asks first, and then it forgets the route and its rooms in the storage. The visitor keeps their place and interest, and goes back to the welcome or goes on without a route.
 
 ## Audio
 
@@ -82,8 +84,8 @@ Assumptions, not measurements: 50 metres per minute, and 1 minute more for stair
 ## Limits
 
 - The visit lives in one browser. Another phone starts from zero.
-- The route does not change when the visitor leaves it. They can end the visit and plan a new one from the current room.
+- The route does not change when the visitor leaves it. They can end it and plan a new one from the current room.
 
 ## Tests
 
-`npm test`: route (time, order, rooms without a connection), visit, storage, arrival from a QR code, audio, interest, labels of the plan, artworks on the walls, catalogue, search, geometry, contrast of the theme and image zoom. The end-to-end tests are a separate task.
+`npm test`: route (time, order, rooms without a connection), whole routes of 30 minutes followed with the bar, visit, storage, arrival from a QR code, audio, interest, labels of the plan, artworks on the walls, catalogue, search, geometry, contrast of the theme and image zoom. The end-to-end tests are a separate task.

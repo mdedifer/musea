@@ -10,7 +10,7 @@ import { Welcome } from './Welcome.tsx'
 const FIRST_MINUTES = 60
 
 export function MuseumScreen() {
-  const { guide, visit, route, progress, like, start, end } = useMuseumScreen()
+  const { guide, visit, route, progress, like, start, askToEnd } = useMuseumScreen()
   const { museum } = guide
   const { interest } = visit
   const hereId = visit.currentRoomId ?? museum.entranceRoomId
@@ -29,17 +29,14 @@ export function MuseumScreen() {
   useEffect(() => {
     if (hadRoute.current === hasRoute) return
     hadRoute.current = hasRoute
+    // The next route starts where the last one ended.
+    if (!hasRoute) setStartRoomId(hereId)
     document.querySelector<HTMLElement>('h1')?.focus({ preventScroll: true })
   }, [hasRoute])
 
   const begin = () => {
     start(minutes, startRoomId, interest)
     setFloorId(guide.room(startRoomId)!.floorId)
-    window.scrollTo({ top: 0 })
-  }
-  const finish = () => {
-    setStartRoomId(hereId)
-    end()
     window.scrollTo({ top: 0 })
   }
   // The plan keeps its place in both cases, so the 3D view does not start again with the route.
@@ -65,7 +62,7 @@ export function MuseumScreen() {
         )}
         <Plan guide={guide} floorId={floorId} onFloorChange={setFloorId} visit={visit} route={route ?? preview} progress={progress} />
         {route && progress ? (
-          <ActiveRoute guide={guide} visit={visit} route={route} progress={progress} onEnd={finish} />
+          <ActiveRoute guide={guide} visit={visit} route={route} progress={progress} onEnd={askToEnd} />
         ) : (
           <RoutePreview guide={guide} minutes={minutes} interest={interest} route={preview} onStart={begin} />
         )}

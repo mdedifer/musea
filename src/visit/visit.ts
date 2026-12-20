@@ -30,9 +30,9 @@ export function startRoute(minutes: number, startRoomId: string, interest: Inter
   return { interest, currentRoomId: startRoomId, visitedRoomIds: [], plan: { minutes, startRoomId } }
 }
 
-/** Forgets the rooms and the route, but not what the visitor likes. */
-export function endVisit(visit: Visit): Visit {
-  return { ...emptyVisit, interest: visit.interest }
+/** Forgets the route and the visited rooms. The visitor is still in their room and likes the same. */
+export function endRoute(visit: Visit): Visit {
+  return { ...visit, visitedRoomIds: [], plan: null }
 }
 
 /** Drops rooms that the catalogue no longer has. */
@@ -71,6 +71,16 @@ export function progressOf(route: Route, visit: Visit, graph: WalkingGraph): Pro
     total: route.stops.length,
     next: stop && { stop, walkMinutes: leg?.minutes ?? stop.walkMinutes, path: leg?.path ?? stop.path },
   }
+}
+
+/** The one thing to do next on a route. It depends on the room on the screen: to go there, or to say "I am here". */
+export type Step = { kind: 'go' | 'arrive'; roomId: string; walkMinutes: number } | { kind: 'done' }
+
+export function stepOf(progress: Progress | undefined, seenRoomId: string | undefined): Step | undefined {
+  if (!progress || progress.total === 0) return undefined
+  if (!progress.next) return { kind: 'done' }
+  const { stop: { roomId }, walkMinutes } = progress.next
+  return { kind: seenRoomId === roomId ? 'arrive' : 'go', roomId, walkMinutes }
 }
 
 export type RoomState = 'current' | 'next' | 'visited' | 'open'

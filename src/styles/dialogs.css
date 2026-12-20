@@ -25,6 +25,41 @@
   background: var(--wall-deep);
 }
 
+/* A question over the screen, under the thumb. */
+.sheet {
+  height: fit-content;
+  max-width: 32rem;
+  margin: auto auto 0;
+  padding: 1.25rem var(--gap) calc(1.25rem + env(safe-area-inset-bottom));
+  border-top: 1px solid var(--wall-edge);
+}
+
+.sheet[open] {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.sheet::backdrop {
+  background: rgb(0 0 0 / 0.6);
+}
+
+.sheet h2 {
+  padding-right: 3rem;
+}
+
+.sheet .dialog-close {
+  position: absolute;
+  top: 0.5rem;
+}
+
+@media (min-width: 60rem) {
+  .sheet {
+    margin: auto;
+    padding: 1.5rem;
+    border: 1px solid var(--wall-edge);
+  }
+}
+
 .search {
   padding: 1rem var(--gap) 3rem;
   overflow-y: auto;

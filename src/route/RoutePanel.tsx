@@ -56,7 +56,7 @@ export function ActiveRoute({ guide, visit, route, progress, onEnd }: ActiveProp
       </p>
       <StopList guide={guide} route={route} visit={visit} progress={progress} />
       <button type="button" className="button button-wide" onClick={onEnd}>
-        End this visit
+        End this route
       </button>
     </section>
   )

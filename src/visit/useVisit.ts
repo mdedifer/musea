@@ -2,7 +2,7 @@ import { useMemo, useSyncExternalStore } from 'react'
 import type { Guide } from '../catalog/guide.ts'
 import { planRoute, type Route } from '../route/planRoute.ts'
 import type { Interest } from '../catalog/schema.ts'
-import { cleanVisit, endVisit, enterRoom, progressOf, startRoute, type Progress, type Visit } from './visit.ts'
+import { cleanVisit, endRoute, enterRoom, progressOf, startRoute, type Progress, type Visit } from './visit.ts'
 import { VisitStore } from './visitStore.ts'
 
 // localStorage itself can throw when the browser blocks site data.
@@ -41,7 +41,7 @@ export function useVisit(guide: Guide): VisitControls {
       enter: (roomId) => store.set(museumId, enterRoom(visit, roomId)),
       like: (interest) => store.set(museumId, { ...visit, interest }),
       start: (minutes, startRoomId, interest) => store.set(museumId, startRoute(minutes, startRoomId, interest)),
-      end: () => store.set(museumId, endVisit(visit)),
+      end: () => store.set(museumId, endRoute(visit)),
     }
   }, [saved, guide, museumId])
 }

@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from 'react'
-import { Link, Outlet, useMatch, useOutletContext, useParams } from 'react-router'
+import { Link, Outlet, useMatch, useNavigate, useOutletContext, useParams } from 'react-router'
 import { useGuide, useMuseums } from '../catalog/CatalogContext.tsx'
 import type { Guide } from '../catalog/guide.ts'
 import { SearchDialog } from '../search/SearchDialog.tsx'
@@ -8,6 +8,7 @@ import { LoadError } from '../ui/Message.tsx'
 import { doorName } from '../ui/roomText.ts'
 import { groundTheme, paintedTheme, type Theme } from '../ui/theme.ts'
 import { themeStyle } from '../ui/themeStyle.ts'
+import { EndRouteDialog } from '../visit/EndRouteDialog.tsx'
 import { useVisit, type VisitControls } from '../visit/useVisit.ts'
 import { VisitBar } from '../visit/VisitBar.tsx'
 import { NoPage } from './NotFound.tsx'
@@ -18,6 +19,8 @@ interface MuseumScreenContext extends VisitControls {
   /** The colours of the walls on this screen. */
   theme: Theme
   openSearch: () => void
+  /** Asks the visitor before the route ends. */
+  askToEnd: () => void
 }
 
 export function useMuseumScreen(): MuseumScreenContext {
@@ -59,10 +62,13 @@ function OpeningScreen({ museumId }: { museumId: string }) {
 function MuseumFrame({ guide }: { guide: Guide }) {
   const { museum } = guide
   const [searching, setSearching] = useState(false)
+  const [ending, setEnding] = useState(false)
+  const navigate = useNavigate()
+  const atMuseum = useMatch('/:museumId')
   const visit = useVisit(guide)
   const back = useWayBack(guide, visit.route !== undefined)
   const theme = useWalls(guide)
-  const context = useMemo(() => ({ ...visit, guide, theme, openSearch: () => setSearching(true) }), [visit, guide, theme])
+  const context = useMemo(() => ({ ...visit, guide, theme, openSearch: () => setSearching(true), askToEnd: () => setEnding(true) }), [visit, guide, theme])
   useBrowserColour(theme.wall)
 
   return (
@@ -83,7 +89,34 @@ function MuseumFrame({ guide }: { guide: Guide }) {
       <footer className="museum-foot">
         <p>{museum.planNotice}</p>
       </footer>
-      <VisitBar guide={guide} visit={visit.visit} progress={visit.progress} />
+      <VisitBar
+        guide={guide}
+        visit={visit.visit}
+        progress={visit.progress}
+        onEnter={(roomId) => {
+          visit.enter(roomId)
+          window.scrollTo({ top: 0 })
+        }}
+        onEnd={() => setEnding(true)}
+      />
+      {ending && visit.progress && (
+        <EndRouteDialog
+          progress={visit.progress}
+          onChooseAnother={() => {
+            setEnding(false)
+            visit.end()
+            void navigate(`/${museum.id}`)
+            window.scrollTo({ top: 0 })
+          }}
+          onGoFree={() => {
+            setEnding(false)
+            visit.end()
+            // The welcome comes back over the plan, so the visitor must not lose the plan.
+            if (atMuseum) void navigate(`/${museum.id}#plan`)
+          }}
+          onClose={() => setEnding(false)}
+        />
+      )}
       {searching && <SearchDialog guide={guide} onClose={() => setSearching(false)} />}
     </div>
   )
