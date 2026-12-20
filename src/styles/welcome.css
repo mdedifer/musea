@@ -99,6 +99,17 @@
   padding-inline: 0.5rem;
 }
 
+/* On a narrow phone the words need the space of the icons. */
+@media (max-width: 23.74rem) {
+  .welcome-others .icon {
+    display: none;
+  }
+}
+
+.welcome[data-bar='true'] .welcome-panel {
+  padding-bottom: calc(4.75rem + env(safe-area-inset-bottom));
+}
+
 /* The guided tour: one question on each screen, over the same picture. */
 
 .tour-top {
@@ -117,6 +128,10 @@
   border: 0;
   background: none;
   font-weight: 600;
+}
+
+.tour-top {
+  text-shadow: 0 1px 12px rgb(0 0 0 / 0.9), 0 0 4px rgb(0 0 0 / 0.8);
 }
 
 .tour-count {

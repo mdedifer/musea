@@ -17,7 +17,7 @@ interface Props {
 export function Welcome({ guide, cover, hasRoute, onTour, onScan }: Props) {
   const { museum } = guide
   return (
-    <WelcomeFrame museum={museum} cover={<Cover guide={guide} artwork={cover} />}>
+    <WelcomeFrame museum={museum} cover={<Cover guide={guide} artwork={cover} />} hasBar={hasRoute}>
       <div className="welcome-actions">
         {hasRoute ? (
           // Through the router, which also keeps the scroll of each screen.
@@ -49,9 +49,11 @@ export function Welcome({ guide, cover, hasRoute, onTour, onScan }: Props) {
 }
 
 /** Its text only needs the index of museums, so it is on the screen while the museum loads. */
-export function WelcomeFrame({ museum, cover, children }: { museum: MuseumInfo; cover?: ReactNode; children?: ReactNode }) {
+export function WelcomeFrame(props: { museum: MuseumInfo; cover?: ReactNode; hasBar?: boolean; children?: ReactNode }) {
+  const { museum, cover, hasBar = false, children } = props
   return (
-    <section className="welcome" aria-labelledby="museum-name">
+    // With a route, the bar of the visit is over the bottom of the screen.
+    <section className="welcome" aria-labelledby="museum-name" data-bar={hasBar}>
       {cover}
       <div className="welcome-panel">
         <h1 id="museum-name" tabIndex={-1}>
