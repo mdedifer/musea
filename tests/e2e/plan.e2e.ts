@@ -8,17 +8,25 @@ const floorName = (floorId: string) => prado.floors.find(({ id }) => id === floo
 async function openPlan(page: Page) {
   await page.goto('/prado#plan')
   await expect(page.locator('.plan-canvas canvas')).toBeVisible({ timeout: 20_000 })
+  // Taps need the plan on the screen.
+  await page.locator('.plan-view').scrollIntoViewIfNeeded()
 }
 
-/** The plan renders on demand and moves its camera at the start: waits until the picture is still. */
-async function settled(page: Page): Promise<Buffer> {
-  const canvas = page.locator('.plan-canvas canvas')
-  let before = await canvas.screenshot()
+/**
+ * The camera of the plan moves at the start and after each button. The labels follow the camera,
+ * so the view is still when they stop moving. Returns where they are.
+ */
+async function settled(page: Page): Promise<string> {
+  const places = () =>
+    page.locator('.plan-labels > span').evaluateAll((spans) => spans.map((span) => `${span.dataset.shown} ${span.style.transform}`).join('|'))
+  // The labels have no place until the first picture of the plan.
+  await expect(page.locator('.plan-labels > [data-shown]').first()).toBeAttached({ timeout: 20_000 })
+  let before = await places()
   let same = 0
-  for (const end = Date.now() + 20_000; Date.now() < end; ) {
+  for (const end = Date.now() + 30_000; Date.now() < end; ) {
     await page.waitForTimeout(300)
-    const after = await canvas.screenshot()
-    same = after.equals(before) ? same + 1 : 0
+    const after = await places()
+    same = after === before ? same + 1 : 0
     if (same === 3) return after
     before = after
   }
@@ -62,7 +70,7 @@ test.describe('3D plan', () => {
     for (const tool of ['Zoom in', 'Zoom out', 'Turn left', 'Turn right']) {
       const before = await still()
       await page.getByRole('button', { name: tool, exact: true }).click()
-      expect((await still()).equals(before), `${tool} changes the view`).toBe(false)
+      expect(await still(), `${tool} changes the view`).not.toBe(before)
     }
     const floors = page.getByRole('group', { name: 'Floor' })
     await floors.getByRole('button', { name: floorName('1') }).click()
