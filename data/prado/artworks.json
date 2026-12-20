@@ -51,6 +51,20 @@
     "minutes": 5,
     "summary": "A firing squad, a lantern and a man in white: war without heroes.",
     "description": "It is night, some hours after the people of Madrid rose against Napoleon's army. A lantern on the ground lights the scene. On the right, the soldiers form one dark wall. You cannot see their faces. On the left, every prisoner reacts in a different way. One prays. One covers his eyes. The man in the white shirt opens his arms wide. Look at his right hand. It has a mark like the wounds of Christ. At his feet lie those who have already been shot. Goya painted this in 1814, when the French had left Spain. He had proposed the idea to the government himself. There is no glory here, only fear and death. Later, Manet and Picasso learned from this picture.",
+    "stories": {
+      "history": {
+        "text": "On the second of May 1808, the people of Madrid fought against Napoleon's soldiers. The French commander, Murat, ordered his men to shoot everyone who was caught with a weapon. Before dawn the next day, hundreds of people died. In February 1814, when the French had left, Goya offered to paint these brave actions for the government. But the king, Ferdinand the Seventh, did not like popular revolts. Some accounts say that the picture spent decades in storage.",
+        "priority": 1
+      },
+      "technique": {
+        "text": "Goya gives almost everything to one light. The lantern on the ground shines on the victims, and the soldiers stay in shadow. Look at the lines. The soldiers repeat the same shape, like a machine. The prisoners are all different. The colours are few: earth tones and black, with flashes of white, yellow and red. The space is flat, and the two groups are very close. Some early critics called that a mistake, but it makes the shock stronger.",
+        "priority": 2
+      },
+      "curiosities": {
+        "text": "Was Goya there that night? Many people have tried to prove it, but we do not know. We do know that the painting has scars. In 1938, during the Spanish Civil War, a truck was carrying it to a safer place. In the town of Benicarló a balcony fell on the truck, and the canvas was torn. Restorers repaired it. Some scholars also think that Goya painted four pictures about those days. If they are right, two are lost.",
+        "priority": 2
+      }
+    },
     "image": {
       "file": "P000749.jpg",
       "width": 1280,
@@ -601,6 +615,20 @@
     "minutes": 5,
     "summary": "Grief in a narrow golden box, and a mother who falls like her son.",
     "description": "The body of Christ comes down from the cross. Two men hold him: Joseph of Arimathea and Nicodemus. Below, Mary faints. Compare the two bodies. Her arms and her fall repeat the shape of her son. The painter makes her pain visible without a word. Now look closely at the faces. The tears look like small pearls. The figures seem to stand in a narrow gilded box, almost like painted sculpture. The archers' guild of Leuven ordered this work for its chapel. Christ's curved body may recall a crossbow, the weapon of the guild. Rogier van der Weyden was near the start of his career, and this picture made his name. It was copied again and again for two centuries.",
+    "stories": {
+      "history": {
+        "text": "The guild of crossbowmen in Leuven paid for this painting and put it in their chapel. About a hundred years later, Mary of Hungary wanted it. She was the sister of the emperor Charles the Fifth, and she governed the Low Countries. The church gave her the original in return for a copy and an organ. Her nephew, Philip the Second, brought the picture to Spain. During the Civil War it was taken to Geneva. It came back in 1939.",
+        "priority": 2
+      },
+      "technique": {
+        "text": "Van der Weyden worked with oil paint on eleven oak boards. Oil let him show fur, silk, gold cloth and even tears. The figures look like painted sculptures in a box. The box is only as deep as a shoulder, but there are five levels inside it, from Mary at the front to the man on the ladder. Now look at Mary's left leg. It is too long. One expert says that it hides the foot of the cross.",
+        "priority": 1
+      },
+      "curiosities": {
+        "text": "Look at the golden decoration in the top corners. There are tiny crossbows in it, the sign of the guild that paid for the picture. Now find the young man on the ladder. His sleeve seems to be caught in the painted wood, and one of his nails comes out in front of the frame. There is also a story that the painting survived a shipwreck on its way to Spain. It is probably a legend.",
+        "priority": 2
+      }
+    },
     "image": {
       "file": "P002825.jpg",
       "width": 1280,
@@ -783,6 +811,20 @@
     "minutes": 6,
     "summary": "A triptych that travels from Eden to hell, one tiny scene at a time.",
     "description": "Read it from left to right. The left panel is Eden, with Adam, Eve and some animals that few Europeans had seen, such as a giraffe and an elephant. The centre is a crowded garden. Naked figures ride animals, hide inside fruit and share giant strawberries. Birds swim and fish walk on land. The right panel is hell, dark and full of fire. Look there for the Tree-Man, with his hollow body and his face turned back. What does it all mean? Scholars still disagree. Some see a warning about temptation. Others see a lost paradise. When the side panels close, the outside shows the world in grey and green, on the third day of creation. Choose one small corner and stay with it for a minute.",
+    "stories": {
+      "history": {
+        "text": "We do not know for certain who ordered this painting. In 1517 it was in the palace of the Counts of Nassau, in Brussels. A visitor saw it there and wrote about its strange scenes. In 1568, during the war in the Low Countries, the Duke of Alba took it by force. King Philip the Second bought it at an auction and sent it to his monastery, El Escorial, in 1593. It stayed there for more than three hundred years.",
+        "priority": 2
+      },
+      "technique": {
+        "text": "The picture is full of tiny scenes, but it has a clear order. Look at the horizon. It is very high, so Bosch has space for one scene above another. The same line continues from Eden to the central garden. Big objects hold each panel together: a fountain, a round pool and the Tree-Man. Then compare the colours. The first two panels are bright and fresh. Hell is dark, with burning cities and frozen water.",
+        "priority": 2
+      },
+      "curiosities": {
+        "text": "In hell, look for the man with a body like a broken egg. He turns his face and looks out of the picture. One expert thinks that this is Bosch himself, but it is only a theory. Near him, sinners suffer among giant musical instruments. There are even musical notes on somebody's bottom, and a choir sings them. The painting had a different name too. In 1593 people called it The Strawberry Tree, because of the red fruit.",
+        "priority": 1
+      }
+    },
     "image": {
       "file": "P002823.jpg",
       "width": 1280,
@@ -1789,6 +1831,20 @@
     "minutes": 6,
     "summary": "A royal portrait that puts you in the place of the king and queen.",
     "description": "Start with the little girl in the pale dress. She is the Infanta Margarita, five years old, the daughter of Philip the Fourth. Her maids of honour, the meninas, lean towards her. On the right, Nicolasito Pertusato puts a foot on a sleepy dog. On the left, behind a huge canvas, stands Velázquez himself, brush in hand. Now find the mirror on the back wall. It shows the king and queen. They seem to stand where you stand now. Is he painting them? Nobody knows for certain. Look also at the man on the bright stairs. He is José Nieto, the queen's chamberlain, and he pauses between two steps. Last, notice the red cross on the painter's chest. Velázquez received that honour in 1659, three years after he finished the picture.",
+    "stories": {
+      "history": {
+        "text": "In 1656 this was a private picture. It hung in the king's summer office, and very few people could see it. The old lists simply called it The Family. In 1734 a great fire destroyed the royal palace, and people threw some of the paintings out of the windows to save them. This one survived, but the cheek of the little princess was damaged and painted again. The museum first used the name Las Meninas in 1843.",
+        "priority": 2
+      },
+      "technique": {
+        "text": "Come close to the princess's dress. You will see quick white touches on grey and yellow. Now step back, and it becomes silk. Velázquez used thin paint and a loose brush, and he worked directly on the canvas, without sketches. Then he built the room with light. One light comes from a window on the right. Another comes from the open door at the back. Between them the room stays dark, and you can almost feel the air.",
+        "priority": 1
+      },
+      "curiosities": {
+        "text": "Why does Velázquez wear a red cross? He received it in 1659, three years after he finished the painting, so somebody added it later. An old story says that the king himself painted it, but there is no proof. There is another puzzle: the big canvas. We cannot see what is on it. It may be a portrait of the king and queen. Some people think that it is Las Meninas itself. Nobody has the final answer.",
+        "priority": 2
+      }
+    },
     "image": {
       "file": "P001174.jpg",
       "width": 1280,
