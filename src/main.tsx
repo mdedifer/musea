@@ -1,6 +1,7 @@
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import { App } from './App.tsx'
+import { App, catalog } from './App.tsx'
+import { primeMuseums } from './catalog/CatalogContext.tsx'
 import { preloadCover } from './preloadCover.ts'
 import './styles/base.css'
 import './styles/welcome.css'
@@ -12,8 +13,12 @@ import './styles/works.css'
 
 preloadCover()
 
-createRoot(document.getElementById('root')!).render(
-  <StrictMode>
-    <App />
-  </StrictMode>,
+// Not for long: a slow index must not keep the page empty.
+const waitLimit = new Promise((resolve) => setTimeout(resolve, 800))
+void Promise.race([primeMuseums(catalog), waitLimit]).then(() =>
+  createRoot(document.getElementById('root')!).render(
+    <StrictMode>
+      <App />
+    </StrictMode>,
+  ),
 )
