@@ -3,9 +3,9 @@
     "id": "71",
     "floorId": "0",
     "number": "71",
-    "kind": "passage",
-    "title": "Room 71",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Marble Friends",
+    "intro": "The Prado is famous for its paintings, but it also has a fine collection of ancient sculpture. In this room two young men in marble stand side by side, as they have done for about two thousand years. Roman artists carved them, and they used ideas from older Greek statues. A sculpture is not like a painting. It has no single point of view, so you have to move. Walk around the group if you can, and stop in three or four places. Watch how the bodies turn, how the arms meet and how the light changes. Then decide: friends, brothers or gods?",
     "polygon": [
       [
         3.2,
@@ -44,6 +44,14 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Castor and Pollux (Prado)",
+        "url": "https://en.wikipedia.org/wiki/Castor_and_Pollux_(Prado)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Ofrenda de Orestes y Pílades",
+        "url": "https://es.wikipedia.org/wiki/Ofrenda_de_Orestes_y_P%C3%ADlades"
       }
     ]
   },
@@ -563,9 +571,9 @@
     "id": "64",
     "floorId": "0",
     "number": "64",
-    "kind": "passage",
-    "title": "Room 64",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Goya and the War",
+    "intro": "On the second of May 1808, the people of Madrid rose against the army of Napoleon. The answer came quickly. Before dawn the next day, French soldiers shot hundreds of people. Six years later, Goya painted those events. In this room the guide stops at the second part of the story, the shootings. Prepare yourself for a hard picture. It has no heroes on horses and no flags. It has a lantern, a wall of soldiers and a man in a white shirt. Stand in the centre and look at him first. Then look at the soldiers. You will notice that they have no faces.",
     "polygon": [
       [
         34.2,
@@ -588,6 +596,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Francisco Goya",
+        "url": "https://en.wikipedia.org/wiki/Francisco_Goya"
       }
     ]
   },
@@ -595,9 +607,9 @@
     "id": "75",
     "floorId": "0",
     "number": "75",
-    "kind": "passage",
-    "title": "Room 75",
-    "intro": "",
+    "kind": "gallery",
+    "title": "History on a Huge Canvas",
+    "intro": "One enormous painting waits here, and it is almost a political speech. The Execution of Torrijos tells the end of a general who fought for freedom in Spain. Antonio Gisbert finished it in 1888, more than half a century after the event. The government ordered it. At that time, paintings like this one taught people the history of their country. The figures are as big as real people, and they stand very close to us. Do not go near it immediately. Read the line of men from left to right, as if it were a sentence. Then lower your eyes to the sand.",
     "polygon": [
       [
         47.8,
@@ -620,6 +632,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Antonio Gisbert",
+        "url": "https://en.wikipedia.org/wiki/Antonio_Gisbert"
       }
     ]
   },
@@ -627,9 +643,9 @@
     "id": "49",
     "floorId": "0",
     "number": "49",
-    "kind": "passage",
-    "title": "Room 49",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Raphael in Rome",
+    "intro": "This room takes you to Rome at the start of the sixteenth century. Popes and cardinals wanted the best artists near them, and Raphael was one of the most loved. Here the guide stops at a single face: a young cardinal in red silk. His name is lost, but his look is not. Take a moment to notice how few things the painter needs. There is a red cape, a white sleeve, a dark background and two calm eyes. Stand in the middle of the room first, and then come closer. Which version of the man do you prefer, the one from far away or the one from close by?",
     "polygon": [
       [
         112.6,
@@ -652,6 +668,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Raphael",
+        "url": "https://en.wikipedia.org/wiki/Raphael"
       }
     ]
   },
@@ -755,9 +775,9 @@
     "id": "61B",
     "floorId": "0",
     "number": "61B",
-    "kind": "passage",
-    "title": "Room 61B",
-    "intro": "",
+    "kind": "gallery",
+    "title": "A Queen's Last Wishes",
+    "intro": "In the nineteenth century, Spain looked back at its own past. Painters filled huge canvases with kings, queens and famous deaths, and the public loved them. The picture in this room is one of the best of that kind. Eduardo Rosales imagines the last days of Queen Isabella the Catholic. He does not shout. He uses a white bed, a dark room and a group of silent people. Look at the space between the figures. You can almost feel the air in the bedroom. Then think about the painter. He was still in his twenties when he made this, and it changed his life.",
     "polygon": [
       [
         59.5,
@@ -780,6 +800,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Eduardo Rosales",
+        "url": "https://en.wikipedia.org/wiki/Eduardo_Rosales"
       }
     ]
   },
@@ -787,9 +811,9 @@
     "id": "55B",
     "floorId": "0",
     "number": "55B",
-    "kind": "passage",
-    "title": "Room 55B",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Dürer, Three Times",
+    "intro": "Three works by the same man meet here. Albrecht Dürer came from Nuremberg, in Germany, and he travelled to Italy to learn. The first picture is a portrait of himself at twenty-six, with his best clothes and a very steady look. The other two are Adam and Eve, painted nine years later. They are as tall as real people. Together they show his two great interests: the place of the artist in the world, and the beauty of the human body. Look at his hands in the self-portrait. He hides them in soft gloves. Then look at how those same hands painted skin, hair and leaves.",
     "polygon": [
       [
         117.6,
@@ -812,6 +836,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Albrecht Dürer",
+        "url": "https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer"
       }
     ]
   },
@@ -819,9 +847,9 @@
     "id": "56B",
     "floorId": "0",
     "number": "56B",
-    "kind": "passage",
-    "title": "Room 56B",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Italy Finds a New Space",
+    "intro": "Three small worlds open in this room. All of them were painted in Italy in the fifteenth century. Fra Angelico shows an angel who brings news to Mary, under a light porch. Mantegna shows the last hours of Mary's life, in front of a real lake. Antonello da Messina shows the dead Christ in the arms of a small angel. These painters wanted to create a space that you could walk into. They used floors, columns and windows to do it. Look for the lines that go from the front to the back. Then look at the landscapes, because each one is also part of the story.",
     "polygon": [
       [
         125.4,
@@ -844,6 +872,26 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Annunciation (Fra Angelico, Madrid)",
+        "url": "https://en.wikipedia.org/wiki/Annunciation_(Fra_Angelico,_Madrid)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Anunciación (Fra Angelico, Madrid)",
+        "url": "https://es.wikipedia.org/wiki/Anunciaci%C3%B3n_(Fra_Angelico,_Madrid)"
+      },
+      {
+        "label": "Wikipedia: Death of the Virgin (Mantegna)",
+        "url": "https://en.wikipedia.org/wiki/Death_of_the_Virgin_(Mantegna)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Tránsito de la Virgen (Mantegna)",
+        "url": "https://es.wikipedia.org/wiki/Tr%C3%A1nsito_de_la_Virgen_(Mantegna)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Cristo muerto sostenido por un ángel (Antonello da Messina)",
+        "url": "https://es.wikipedia.org/wiki/Cristo_muerto_sostenido_por_un_%C3%A1ngel_(Antonello_da_Messina)"
       }
     ]
   },
@@ -1011,9 +1059,9 @@
     "id": "55",
     "floorId": "0",
     "number": "55",
-    "kind": "passage",
-    "title": "Room 55",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Portraits for a King",
+    "intro": "Philip the Second used portraits as other people use letters. They travelled, they introduced people and they showed power. The two portraits in this stop come from his court. One shows the king himself, in black. The other shows his daughter, in white silk and pearls. Put them side by side in your mind. Both people stand almost without movement, and neither of them tells you what they feel. That distance was part of the message. There is also a story about names here. One of the pictures was painted by a woman, and for a long time people gave the credit to a man.",
     "polygon": [
       [
         117.6,
@@ -1036,6 +1084,14 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Sofonisba Anguissola",
+        "url": "https://en.wikipedia.org/wiki/Sofonisba_Anguissola"
+      },
+      {
+        "label": "Wikipedia: Alonso Sánchez Coello",
+        "url": "https://en.wikipedia.org/wiki/Alonso_S%C3%A1nchez_Coello"
       }
     ]
   },
@@ -1043,9 +1099,9 @@
     "id": "56",
     "floorId": "0",
     "number": "56",
-    "kind": "passage",
-    "title": "Room 56",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Faces of the Sixteenth Century",
+    "intro": "In this room you will meet two powerful women and one very bad doctor. Titian painted the empress Isabella when she was already dead, and he made her look like a memory. Antonis Mor painted Mary Tudor, the queen of England, and made her look completely present. One looks away and the other looks straight at you. Between them, the third picture changes the mood. A smiling man opens the forehead of his patient in the middle of a town. It is a joke, but a cruel one. Use this room to compare how painters build a character. Look at the eyes, the hands and the clothes.",
     "polygon": [
       [
         125.4,
@@ -1068,6 +1124,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Titian",
+        "url": "https://en.wikipedia.org/wiki/Titian"
       }
     ]
   },
@@ -1107,9 +1167,9 @@
     "id": "58",
     "floorId": "0",
     "number": "58",
-    "kind": "passage",
-    "title": "Room 58",
-    "intro": "",
+    "kind": "gallery",
+    "title": "A Room for One Painting",
+    "intro": "Some paintings fill a room even when you stand far away from them. The Descent from the Cross, by Rogier van der Weyden, is one of those. It was made in the fifteenth century for a chapel in Leuven, in today's Belgium. Stay near the door for a moment. From there, look only at the shapes: the long curve of Christ and the same curve in his mother. After that, walk closer and look at the faces, one by one. You will find tears, red eyes and tired hands. People have copied and admired this picture for almost six hundred years. Give it at least five minutes of silence.",
     "polygon": [
       [
         148.5,
@@ -1132,6 +1192,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Rogier van der Weyden",
+        "url": "https://en.wikipedia.org/wiki/Rogier_van_der_Weyden"
       }
     ]
   },
@@ -1171,9 +1235,9 @@
     "id": "62A",
     "floorId": "0",
     "number": "62A",
-    "kind": "passage",
-    "title": "Room 62A",
-    "intro": "",
+    "kind": "gallery",
+    "title": "A Portrait of Goya",
+    "intro": "You will meet the work of Francisco de Goya in several rooms of this museum. In this one you meet the man. Vicente López painted him in 1826, when Goya was eighty years old. The two artists were very different. López was careful and exact. Goya was free and often dark. But there is respect in this portrait, and friendship too. Look at the face before you look at anything else. This is the person who painted the royal family, the Majas and the shootings of the Third of May. If you see those pictures later, try to remember these eyes.",
     "polygon": [
       [
         52.0,
@@ -1196,6 +1260,14 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Vicente López Portaña",
+        "url": "https://en.wikipedia.org/wiki/Vicente_L%C3%B3pez_Porta%C3%B1a"
+      },
+      {
+        "label": "Wikipedia: Francisco Goya",
+        "url": "https://en.wikipedia.org/wiki/Francisco_Goya"
       }
     ]
   },
@@ -1235,9 +1307,9 @@
     "id": "60A",
     "floorId": "0",
     "number": "60A",
-    "kind": "passage",
-    "title": "Room 60A",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Sorolla and the Sea",
+    "intro": "Here the museum fills with sun. Joaquín Sorolla was born in Valencia, beside the Mediterranean, and the beach became one of his great subjects. He often worked outside, in front of the real thing, because light changes very fast. The picture in this stop shows three boys at the edge of the water. It dates from 1909, so it is one of the most modern works of the route. If you have just seen dark rooms with kings and saints, wait for your eyes to change. Then look for the colours inside the shadows. They are not black at all.",
     "polygon": [
       [
         75.0,
@@ -1260,6 +1332,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Joaquín Sorolla",
+        "url": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Sorolla"
       }
     ]
   },
@@ -1267,9 +1343,9 @@
     "id": "55A",
     "floorId": "0",
     "number": "55A",
-    "kind": "passage",
-    "title": "Room 55A",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Two Visions of Death",
+    "intro": "Two painters from the Low Countries think about death in this room, and they could not be more different. Patinir gives us a wide, quiet river and one small boat. A single soul must choose where to go. Bruegel gives us noise, fire and an army of skeletons, and nobody can choose anything. About forty years separate the two pictures. Both are full of tiny details, so do not hurry. Begin with the calm one. Look at its blue distance and find the boat. Then turn to the other and let your eyes move from group to group. Which of the two stays with you for longer?",
     "polygon": [
       [
         117.6,
@@ -1292,6 +1368,14 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Pieter Bruegel the Elder",
+        "url": "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder"
+      },
+      {
+        "label": "Wikipedia: Joachim Patinir",
+        "url": "https://en.wikipedia.org/wiki/Joachim_Patinir"
       }
     ]
   },
@@ -1300,8 +1384,8 @@
     "floorId": "0",
     "number": "56A",
     "kind": "gallery",
-    "title": "Bosch",
-    "intro": "The imagination of Hieronymus Bosch, collected with passion by Philip II.",
+    "title": "Bosch and his Strange World",
+    "intro": "Very few rooms ask for so much patience, and very few give so much back. Here hangs The Garden of Earthly Delights, by Hieronymus Bosch. He lived in the Low Countries around the year 1500. His pictures were already famous then, and the Spanish king Philip the Second loved them. Do not try to understand everything at once. Nobody can. Choose one panel and one corner. Look for an animal, a fruit or a machine, and ask yourself what it is doing there. Then take three steps back and look at the whole. The room can be busy, so wait for a place near the front.",
     "polygon": [
       [
         125.4,
@@ -1324,6 +1408,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Hieronymus Bosch",
+        "url": "https://en.wikipedia.org/wiki/Hieronymus_Bosch"
       }
     ]
   },
@@ -1363,9 +1451,9 @@
     "id": "58A",
     "floorId": "0",
     "number": "58A",
-    "kind": "passage",
-    "title": "Room 58A",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Memling's Quiet Kings",
+    "intro": "After strong emotions, here is some calm. Hans Memling worked in the Low Countries in the fifteenth century. He learned from the art of Rogier van der Weyden, but his voice is softer. His triptych tells three moments from the first days of Jesus. A triptych is a picture in three parts, and the side parts can usually close like doors. Look at the buildings. The stable, the walls and the church give each scene its own room. Then look at the people. Nobody shouts and nobody runs. Walk slowly from left to right, and let the story happen at its own speed.",
     "polygon": [
       [
         148.5,
@@ -1388,6 +1476,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Hans Memling",
+        "url": "https://en.wikipedia.org/wiki/Hans_Memling"
       }
     ]
   },
@@ -1555,9 +1647,9 @@
     "id": "51A",
     "floorId": "0",
     "number": "51A",
-    "kind": "passage",
-    "title": "Room 51A",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Gold and Faith in Spain",
+    "intro": "Two large religious pictures wait for you here. Both were made in Spain in the last part of the fifteenth century, and both put one figure on a throne. In the first, a saint sits among towers of gold. In the second, Mary receives the visit of a king and a queen. Spanish painters of that time looked north, to Flanders. From there they learned to paint skin, cloth and light with great care. At the same time, their clients still loved gold. Look for both things in each picture: the shine of the surface and the truth of the faces. Then compare the two thrones.",
     "polygon": [
       [
         181.9,
@@ -1580,6 +1672,14 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia (Spanish): Santo Domingo de Silos (Bartolomé Bermejo)",
+        "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_Silos_(Bartolom%C3%A9_Bermejo)"
+      },
+      {
+        "label": "Wikipedia (Spanish): La Virgen de los Reyes Católicos",
+        "url": "https://es.wikipedia.org/wiki/La_Virgen_de_los_Reyes_Cat%C3%B3licos"
       }
     ]
   },
@@ -2103,9 +2203,9 @@
     "id": "38",
     "floorId": "1",
     "number": "38",
-    "kind": "passage",
-    "title": "Room 38",
-    "intro": "",
+    "kind": "gallery",
+    "title": "The Maja",
+    "intro": "Who was she? People have asked this question for more than two hundred years, and there is still no sure answer. In this room Goya shows us a woman without clothes and without a story. She is not Venus and she is not a nymph. She is just a person who looks back at us. That was dangerous in Spain at that time, and the Inquisition wanted to know more about it. Think about the first place where the picture hung: a private room in the house of a powerful man. Then think about this one, where everybody can see it. The painting is the same, but its life is not.",
     "polygon": [
       [
         0.8,
@@ -2128,6 +2228,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Francisco Goya",
+        "url": "https://en.wikipedia.org/wiki/Francisco_Goya"
       }
     ]
   },
@@ -2327,9 +2431,9 @@
     "id": "42",
     "floorId": "1",
     "number": "42",
-    "kind": "passage",
-    "title": "Room 42",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Titian's River of Wine",
+    "intro": "You can almost hear this room before you see it. Titian painted a party on the island of Andros, where a river of wine runs through the grass. The Duke of Ferrara wanted pictures of the ancient gods for a private room in his palace. Artists fell in love with them. Rubens made his own copy to learn from it. Look for singers, dancers, people who drink and people who cannot drink any more. Then look at the trees, the sea and the clouds. They are as alive as the people are. Do not forget the sheet of music on the ground.",
     "polygon": [
       [
         173.6,
@@ -2352,6 +2456,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Titian",
+        "url": "https://en.wikipedia.org/wiki/Titian"
       }
     ]
   },
@@ -2423,9 +2531,9 @@
     "id": "23",
     "floorId": "1",
     "number": "23",
-    "kind": "passage",
-    "title": "Room 23",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Tiepolo, from Venice to Madrid",
+    "intro": "Giovanni Battista Tiepolo was one of the great painters of Venice in the eighteenth century. He worked in Italy, in Germany and, at the end of his life, in Spain, for King Charles the Third. He died in Madrid in 1770. The picture in this room comes from those last years. It shows Mary on a globe, tall and serious among the clouds. Notice how cool and clear the light is, and how the figures seem to have no weight. Stand below her and look up. That is how people saw her above the altar.",
     "polygon": [
       [
         0.8,
@@ -2448,6 +2556,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Giovanni Battista Tiepolo",
+        "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Tiepolo"
       }
     ]
   },
@@ -2583,9 +2695,9 @@
     "id": "6",
     "floorId": "1",
     "number": "6",
-    "kind": "passage",
-    "title": "Room 6",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Caravaggio's Darkness",
+    "intro": "Around the year 1600, a painter in Rome turned off the lights. Caravaggio put his figures in dark spaces, and then he let one strong light fall on them. He worked quickly and with real people as models. Many artists in Europe learned from him. In this room you can see David and Goliath, a small canvas with a big effect. You do not see a battle, only what comes after it. Let your eyes get used to the dark parts first. Then follow the light from place to place. It shows you exactly what the painter wants you to see, and nothing more.",
     "polygon": [
       [
         156.9,
@@ -2608,6 +2720,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Caravaggio",
+        "url": "https://en.wikipedia.org/wiki/Caravaggio"
       }
     ]
   },
@@ -2679,9 +2795,9 @@
     "id": "3",
     "floorId": "1",
     "number": "3",
-    "kind": "passage",
-    "title": "Room 3",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Poussin and the Poets",
+    "intro": "Nicolas Poussin liked order. He was a French painter who worked in Rome, and he loved the ancient world and the art of Raphael. His pictures are planned like buildings, and every figure has its place and its reason. In this room he takes us to Mount Parnassus, where Apollo and the Muses live. The scene looks like a party, but nobody is really moving. Count the figures if you like, and look for the crowns of laurel. Then notice the colours: blue, yellow and red come back again and again, like notes in a song. This is painting for people who also love books.",
     "polygon": [
       [
         182.2,
@@ -2704,6 +2820,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Nicolas Poussin",
+        "url": "https://en.wikipedia.org/wiki/Nicolas_Poussin"
       }
     ]
   },
@@ -2711,9 +2831,9 @@
     "id": "2",
     "floorId": "1",
     "number": "2",
-    "kind": "passage",
-    "title": "Room 2",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Claude's Golden Light",
+    "intro": "Claude Lorrain came from Lorraine, today a part of France, but he spent most of his life in Italy. Landscape was his great subject. He put the sun itself in many of his paintings, and before him that was rare. In this room you can see one of them, a port at sunrise. Philip the Fourth ordered it for the Buen Retiro, his palace in Madrid. In pictures like this, the people are small and the light is the main character. Stand a little far away and half close your eyes. The sun is still there, in the middle of everything.",
     "polygon": [
       [
         190.3,
@@ -2736,6 +2856,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Claude Lorrain",
+        "url": "https://en.wikipedia.org/wiki/Claude_Lorrain"
       }
     ]
   },
@@ -2775,9 +2899,9 @@
     "id": "32",
     "floorId": "1",
     "number": "32",
-    "kind": "passage",
-    "title": "Room 32",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Goya and the Royal Family",
+    "intro": "By 1800 Goya was the most important painter at the Spanish court. He was also deaf, after an illness some years before. In this room the whole family of Charles the Fourth stands in front of him, and in front of us. They are dressed in silk and covered with medals. It should be a perfect image of power, but the faces are surprisingly human. Take your time with each one. Who looks at you? Who looks away? Who seems to be lost in their own thoughts? When you have finished, search in the shadow on the left. The painter is there, and he is watching too.",
     "polygon": [
       [
         31.8,
@@ -2816,6 +2940,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Francisco Goya",
+        "url": "https://en.wikipedia.org/wiki/Francisco_Goya"
       }
     ]
   },
@@ -2936,8 +3064,8 @@
     "floorId": "1",
     "number": "29",
     "kind": "gallery",
-    "title": "Rubens",
-    "intro": "Large mythological paintings by Rubens, full of movement, colour and flesh.",
+    "title": "Rubens and the Joy of Painting",
+    "intro": "Peter Paul Rubens was a painter, a diplomat and a great traveller. He came to Madrid, studied the Titians of the king and never forgot them. The Prado owns a very large group of his works. In this stop we look at one of the most personal, The Three Graces. He did not paint it for a client. He kept it at home until the end of his life. Everything in it speaks of pleasure: the flowers, the water, the soft skin and the three sisters who hold each other. Let your eyes go around the circle, and enjoy how easily one form leads to the next.",
     "polygon": [
       [
         44.2,
@@ -2960,6 +3088,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Peter Paul Rubens",
+        "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens"
       }
     ]
   },
@@ -3031,9 +3163,9 @@
     "id": "26",
     "floorId": "1",
     "number": "26",
-    "kind": "passage",
-    "title": "Room 26",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Myths and Miracles",
+    "intro": "A race, a nap and a request for help: that is what happens in this room. Two of the pictures are by Paolo Veronese, who worked in Venice and loved rich cloth and bright skies. One tells the story of Venus and Adonis, and the other shows a Roman officer on his knees. The third is by Guido Reni, from Bologna. His two runners cross in the night like dancers. The stories are very different, but all three painters choose the same kind of moment. It is the second before something changes. In front of each picture, ask yourself what will happen next.",
     "polygon": [
       [
         110.3,
@@ -3056,6 +3188,14 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Paolo Veronese",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veronese"
+      },
+      {
+        "label": "Wikipedia: Guido Reni",
+        "url": "https://en.wikipedia.org/wiki/Guido_Reni"
       }
     ]
   },
@@ -3063,9 +3203,9 @@
     "id": "25",
     "floorId": "1",
     "number": "25",
-    "kind": "passage",
-    "title": "Room 25",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Venice on a Grand Scale",
+    "intro": "Welcome to Venice, or at least to its painters. In the sixteenth century they loved colour, light and big stories. Tintoretto brings us a long hall where the disciples take off their shoes. Titian brings us a general in front of his soldiers, and then Adam and Eve under a tree. Try to see how each picture uses space. Tintoretto pulls you into the distance. Titian puts the bodies close to you. This is also a good room to move around. Look at the long painting from its right end, and you will find that everything in it changes place.",
     "polygon": [
       [
         132.6,
@@ -3088,6 +3228,14 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Tintoretto",
+        "url": "https://en.wikipedia.org/wiki/Tintoretto"
+      },
+      {
+        "label": "Wikipedia: Titian",
+        "url": "https://en.wikipedia.org/wiki/Titian"
       }
     ]
   },
@@ -3095,9 +3243,9 @@
     "id": "24",
     "floorId": "1",
     "number": "24",
-    "kind": "passage",
-    "title": "Room 24",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Titian for the Emperor",
+    "intro": "Titian was from the region of Venice, but few painters are more important for this museum. He worked for the emperor Charles the Fifth, and then for his son, Philip the Second. This stop shows two sides of that work. In La Gloria, the emperor prays in front of the Trinity, like any other man. In Religion Saved by Spain, painting becomes a political message after a victory at sea. One picture looks to heaven, and the other looks to the world. Compare the way they are painted too. In the later one the brush moves with more freedom, and the edges begin to melt.",
     "polygon": [
       [
         156.9,
@@ -3120,6 +3268,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Titian",
+        "url": "https://en.wikipedia.org/wiki/Titian"
       }
     ]
   },
@@ -3127,9 +3279,9 @@
     "id": "16B",
     "floorId": "1",
     "number": "16B",
-    "kind": "passage",
-    "title": "Room 16B",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Van Dyck and his Friend",
+    "intro": "Anthony van Dyck was born in Antwerp and became the favourite portrait painter of the English court. Everybody looks elegant in his pictures, and so does he. In this room he stands beside Sir Endymion Porter, a friend who bought art for King Charles the First. The frame is oval, and the two men fill it. It is a portrait of a friendship, but also a portrait of success. Compare their clothes, their hair and the way they look at us. Then ask yourself a question. If you did not know their names, could you tell which one was the artist?",
     "polygon": [
       [
         43.4,
@@ -3152,6 +3304,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Anthony van Dyck",
+        "url": "https://en.wikipedia.org/wiki/Anthony_van_Dyck"
       }
     ]
   },
@@ -3191,9 +3347,9 @@
     "id": "9B",
     "floorId": "1",
     "number": "9B",
-    "kind": "passage",
-    "title": "Room 9B",
-    "intro": "",
+    "kind": "gallery",
+    "title": "El Greco's Nobleman",
+    "intro": "One man is waiting for you in this room, and he has been looking at visitors for a very long time. El Greco painted him soon after he arrived in Spain, around 1580. We do not know for certain who he was. But this face became, for many people, the image of a Spanish gentleman of that age: serious, proud and quiet. El Greco uses very little. He gives us black clothes, white lace, the gold of a sword and one strange hand. Begin with the hand, and then go up to the eyes. If other visitors stand in front of him, wait. He is worth it.",
     "polygon": [
       [
         124.9,
@@ -3216,6 +3372,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: El Greco",
+        "url": "https://en.wikipedia.org/wiki/El_Greco"
       }
     ]
   },
@@ -3223,9 +3383,9 @@
     "id": "8B",
     "floorId": "1",
     "number": "8B",
-    "kind": "passage",
-    "title": "Room 8B",
-    "intro": "",
+    "kind": "gallery",
+    "title": "El Greco before Spain",
+    "intro": "His real name was Domenikos Theotokopoulos, but in Spain everybody called him El Greco, the Greek. He was born in Crete, and he lived in Venice and Rome before he came to Toledo. This stop shows a very small picture from his time in Italy. It is an Annunciation, and it is full of Venetian colour. It can be a surprise if you know his later works, with their long, thin figures like flames. Think of it as the beginning of a journey. Come close, because the panel is smaller than a sheet of paper. Then look for the line between the angel and Mary.",
     "polygon": [
       [
         140.7,
@@ -3248,6 +3408,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: El Greco",
+        "url": "https://en.wikipedia.org/wiki/El_Greco"
       }
     ]
   },
@@ -3319,9 +3483,9 @@
     "id": "16",
     "floorId": "1",
     "number": "16",
-    "kind": "passage",
-    "title": "Room 16",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Murillo's Sky",
+    "intro": "Bartolomé Esteban Murillo was the great painter of Seville in the second half of the seventeenth century. His religious pictures are soft, warm and full of light. They are very far from the dark world of Caravaggio. In this room Mary floats in a golden sky with a crowd of small angels. The subject is the Immaculate Conception, a belief that was very important in Spain. Murillo painted it many times, and this version also has a long story of travel. It left Seville, spent more than a century in Paris and came back. Look up, and follow the movement of the clouds.",
     "polygon": [
       [
         59.0,
@@ -3344,6 +3508,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Bartolomé Esteban Murillo",
+        "url": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_Esteban_Murillo"
       }
     ]
   },
@@ -3479,9 +3647,9 @@
     "id": "9",
     "floorId": "1",
     "number": "9",
-    "kind": "passage",
-    "title": "Room 9",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Ribera and the Sense of Touch",
+    "intro": "Jusepe de Ribera was born in Spain, near Valencia, but he lived in Naples, in the south of Italy. The people there called him the little Spaniard. He learned from the strong light of Caravaggio, and he loved old faces, rough cloth and tired hands. In this room he tells a story from the Bible about a trick. A blind man touches an arm and makes a mistake. It is a painting about touch, and Ribera makes us feel every surface with our eyes. Try to name five different materials in the picture. Then look again at the hand of the old man.",
     "polygon": [
       [
         124.9,
@@ -3504,6 +3672,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Jusepe de Ribera",
+        "url": "https://en.wikipedia.org/wiki/Jusepe_de_Ribera"
       }
     ]
   },
@@ -3767,9 +3939,9 @@
     "id": "8A",
     "floorId": "1",
     "number": "8A",
-    "kind": "passage",
-    "title": "Room 8A",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Zurbarán's Silence",
+    "intro": "After so many kings, battles and miracles, this room offers almost nothing: four vessels on a shelf. But stay with them for a moment. Francisco de Zurbarán worked mostly for convents in Seville and its region. He painted monks and saints with great calm, and he gave the same attention to a simple cup. This kind of picture is called a still life. It shows objects, not people. It is a good place to train your eyes. Look at one vessel, then close your eyes and try to remember its shape and its shadow. Open them again, and see what you forgot.",
     "polygon": [
       [
         140.8,
@@ -3792,6 +3964,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Francisco de Zurbarán",
+        "url": "https://en.wikipedia.org/wiki/Francisco_de_Zurbar%C3%A1n"
       }
     ]
   },
@@ -3799,9 +3975,9 @@
     "id": "7A",
     "floorId": "1",
     "number": "7A",
-    "kind": "passage",
-    "title": "Room 7A",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Maíno, a Friar with Bright Colours",
+    "intro": "Juan Bautista Maíno is not as famous as other painters in this building, but many visitors discover him here and remember him. His father was from Milan and his mother was Portuguese. He travelled to Italy as a young man and then worked in Toledo. There he painted the altar of a convent, and later he became a friar in that same place. In this room you can see one part of that altar, The Adoration of the Magi. It is tall and full of people. Look for strong light, clean colours and very solid bodies. Then look for the faces that seem to be real portraits.",
     "polygon": [
       [
         148.3,
@@ -3824,6 +4000,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Juan Bautista Maíno",
+        "url": "https://en.wikipedia.org/wiki/Juan_Bautista_Ma%C3%ADno"
       }
     ]
   },
@@ -3832,8 +4012,8 @@
     "floorId": "1",
     "number": "12",
     "kind": "gallery",
-    "title": "Velázquez and the court",
-    "intro": "The heart of the museum. This room brings together the portraits that Velázquez painted for Philip IV and his family.",
+    "title": "Velázquez and the Court",
+    "intro": "This large room is the heart of the museum. Diego Velázquez worked for King Philip the Fourth for almost forty years, and here you can meet the people around him. There are kings and queens on horseback, princes with guns, a powerful minister and a sculptor at work. Las Meninas brings many of those worlds together in one picture. Start in the middle of the room and turn around slowly. Look for the same faces at different ages. Then use one simple trick with every painting. Go very close, until you see only spots of paint, and step back until they become silk, hair or air.",
     "polygon": [
       [
         96.9,
@@ -3888,6 +4068,14 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Diego Velázquez",
+        "url": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
+      },
+      {
+        "label": "Wikipedia: Juan Bautista Martínez del Mazo",
+        "url": "https://en.wikipedia.org/wiki/Juan_Bautista_Mart%C3%ADnez_del_Mazo"
       }
     ]
   },
@@ -4439,9 +4627,9 @@
     "id": "77",
     "floorId": "2",
     "number": "77",
-    "kind": "passage",
-    "title": "Room 77",
-    "intro": "",
+    "kind": "gallery",
+    "title": "A Museum inside the Museum",
+    "intro": "What did a great collection look like before there were museums? This small room gives you the answer. David Teniers worked in Brussels for an archduke who loved Italian painting. He looked after the pictures, and he also painted them, all together, on the walls of the gallery. The result is a portrait of a collection. You can play a game here. Choose one of the tiny paintings, and try to say what it shows and who might have painted it. Then look at the people in black. They talk, point and compare, just like the visitors around you today.",
     "polygon": [
       [
         182.2,
@@ -4464,6 +4652,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: David Teniers the Younger",
+        "url": "https://en.wikipedia.org/wiki/David_Teniers_the_Younger"
       }
     ]
   },
@@ -4471,9 +4663,9 @@
     "id": "76",
     "floorId": "2",
     "number": "76",
-    "kind": "passage",
-    "title": "Room 76",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Rembrandt in the Prado",
+    "intro": "The Prado has only about a hundred Dutch paintings, a small part of its collection. This is its only work by Rembrandt, and he signed it in 1634. King Charles the Third bought it in 1768. A woman in pale silk sits in a circle of light. Around her there is a brown darkness that seems empty. It is not. Wait until your eyes get used to it, and you will find somebody else. The picture also has a mystery about its name. For a long time people read the story in the wrong way. Come close, and look for the clues yourself.",
     "polygon": [
       [
         189.8,
@@ -4496,6 +4688,14 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Rembrandt",
+        "url": "https://en.wikipedia.org/wiki/Rembrandt"
+      },
+      {
+        "label": "Wikipedia (Spanish): Museo del Prado",
+        "url": "https://es.wikipedia.org/wiki/Museo_del_Prado"
       }
     ]
   },
@@ -4727,9 +4927,9 @@
     "id": "82",
     "floorId": "2",
     "number": "82",
-    "kind": "passage",
-    "title": "Room 82",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Clara Peeters and Things on a Table",
+    "intro": "Clara Peeters worked in Antwerp at the beginning of the seventeenth century. We know very little about her life, but her pictures tell us a lot about her eyes. She painted tables with food, birds, shells and fine cups, at a time when this kind of painting was still new. In this room you can see one of them, from 1611. It looks simple, but it is full of different surfaces: feathers, porcelain, metal and stone. Choose two of them and compare how the light touches each one. The picture is not big, so stand close and let the details come to you.",
     "polygon": [
       [
         182.2,
@@ -4752,6 +4952,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Clara Peeters",
+        "url": "https://en.wikipedia.org/wiki/Clara_Peeters"
       }
     ]
   },
@@ -4759,9 +4963,9 @@
     "id": "83",
     "floorId": "2",
     "number": "83",
-    "kind": "passage",
-    "title": "Room 83",
-    "intro": "",
+    "kind": "gallery",
+    "title": "A Painting for Curious Eyes",
+    "intro": "In Antwerp, two friends sometimes shared one picture. Jan Brueghel was the master of small things: flowers, animals and precious objects. Rubens was the master of the human body. Together they made a series about the five senses, and this stop is about the first one, sight. It is a small painting with a huge number of things inside. Do not try to see it all at once. Choose a corner, count what you find and then go on to the next one. You will see paintings inside the painting. Some of them repeat works by Rubens himself.",
     "polygon": [
       [
         189.8,
@@ -4784,6 +4988,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Jan Brueghel the Elder",
+        "url": "https://en.wikipedia.org/wiki/Jan_Brueghel_the_Elder"
       }
     ]
   },
@@ -4791,9 +4999,9 @@
     "id": "85",
     "floorId": "2",
     "number": "85",
-    "kind": "passage",
-    "title": "Room 85",
-    "intro": "",
+    "kind": "gallery",
+    "title": "Goya's Summer",
+    "intro": "Before the dark pictures of the war, Goya painted the sun. In his first years in Madrid he made large models for tapestries. Weavers turned them into cloth for the walls of the royal palaces. That is why the scenes are cheerful and the colours are clear. This stop shows the biggest of them all, a summer day in the fields. It is more than six metres wide, so start from far away. Then walk along it from one side to the other, as if you were crossing the field. Listen for the voices, the horses and the laughter. Not everyone is working.",
     "polygon": [
       [
         1.0,
@@ -4816,6 +5024,10 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Francisco Goya",
+        "url": "https://en.wikipedia.org/wiki/Francisco_Goya"
       }
     ]
   },
@@ -4823,9 +5035,9 @@
     "id": "79B",
     "floorId": "2",
     "number": "79B",
-    "kind": "passage",
-    "title": "Room 79B",
-    "intro": "",
+    "kind": "gallery",
+    "title": "The Dauphin's Treasure",
+    "intro": "This part of the museum is different from all the others. There are no big canvases here. There are cups, bowls and vessels of rock crystal, agate and gold. They belonged to Louis, the Grand Dauphin of France, the son of Louis the Fourteenth. When he died, a part of his collection came to his son in Spain, King Philip the Fifth. Objects like these showed the wealth and the taste of their owner. In this stop we look at just one, a salt cellar with a gold mermaid. Bring your eyes to her level, and take your time with the small details.",
     "polygon": [
       [
         187.5,
@@ -4928,6 +5140,14 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia (Spanish): Tesoro del Delfín",
+        "url": "https://es.wikipedia.org/wiki/Tesoro_del_Delf%C3%ADn"
+      },
+      {
+        "label": "Wikipedia: Louis, Grand Dauphin",
+        "url": "https://en.wikipedia.org/wiki/Louis,_Grand_Dauphin"
       }
     ]
   },
@@ -4935,9 +5155,9 @@
     "id": "cloister",
     "floorId": "2",
     "number": "Cloister",
-    "kind": "passage",
-    "title": "The Cloister",
-    "intro": "",
+    "kind": "gallery",
+    "title": "The Cloister and the Leoni Bronzes",
+    "intro": "Look up first. You are inside an old cloister that was once part of the monastery of Los Jerónimos. When the museum built its new wing, the cloister was taken down stone by stone and put together again here. Now it is a home for sculpture. Leone Leoni and his son Pompeo made statues for the emperor Charles the Fifth and his family. In this stop you will meet his son Philip, as a young prince in bronze. Walk along the arches first, and then walk around the statue. Look at it from the front, from the side and from behind. Which side tells you most about him?",
     "polygon": [
       [
         120.6,
@@ -4960,6 +5180,18 @@
       {
         "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Leone Leoni",
+        "url": "https://en.wikipedia.org/wiki/Leone_Leoni"
+      },
+      {
+        "label": "Wikipedia (Spanish): Claustro de los Jerónimos",
+        "url": "https://es.wikipedia.org/wiki/Claustro_de_los_Jer%C3%B3nimos"
+      },
+      {
+        "label": "Wikipedia: Museo del Prado",
+        "url": "https://en.wikipedia.org/wiki/Museo_del_Prado"
       }
     ]
   },

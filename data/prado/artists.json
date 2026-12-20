@@ -1,9 +1,207 @@
 [
   {
+    "id": "albrecht-durer",
+    "name": "Albrecht Dürer",
+    "born": 1471,
+    "died": 1528
+  },
+  {
+    "id": "alonso-sanchez-coello",
+    "name": "Alonso Sánchez Coello",
+    "born": null,
+    "died": 1588
+  },
+  {
+    "id": "andrea-mantegna",
+    "name": "Andrea Mantegna",
+    "born": 1431,
+    "died": 1506
+  },
+  {
+    "id": "anthony-van-dyck",
+    "name": "Anthony van Dyck",
+    "born": 1599,
+    "died": 1641
+  },
+  {
+    "id": "antonello-da-messina",
+    "name": "Antonello da Messina",
+    "born": null,
+    "died": 1479
+  },
+  {
+    "id": "antonio-gisbert",
+    "name": "Antonio Gisbert",
+    "born": 1834,
+    "died": 1901
+  },
+  {
+    "id": "antonis-mor",
+    "name": "Antonis Mor",
+    "born": null,
+    "died": null
+  },
+  {
+    "id": "bartolome-bermejo",
+    "name": "Bartolomé Bermejo",
+    "born": null,
+    "died": null
+  },
+  {
+    "id": "bartolome-esteban-murillo",
+    "name": "Bartolomé Esteban Murillo",
+    "born": 1617,
+    "died": 1682
+  },
+  {
+    "id": "caravaggio",
+    "name": "Caravaggio",
+    "born": 1571,
+    "died": 1610
+  },
+  {
+    "id": "clara-peeters",
+    "name": "Clara Peeters",
+    "born": null,
+    "died": null
+  },
+  {
+    "id": "claude-lorrain",
+    "name": "Claude Lorrain",
+    "born": null,
+    "died": 1682
+  },
+  {
+    "id": "david-teniers-the-younger",
+    "name": "David Teniers the Younger",
+    "born": 1610,
+    "died": 1690
+  },
+  {
     "id": "diego-velazquez",
     "name": "Diego Velázquez",
     "born": 1599,
     "died": 1660
+  },
+  {
+    "id": "eduardo-rosales",
+    "name": "Eduardo Rosales",
+    "born": 1836,
+    "died": 1873
+  },
+  {
+    "id": "el-greco",
+    "name": "El Greco",
+    "born": 1541,
+    "died": 1614
+  },
+  {
+    "id": "fra-angelico",
+    "name": "Fra Angelico",
+    "born": null,
+    "died": 1455
+  },
+  {
+    "id": "francisco-de-goya",
+    "name": "Francisco de Goya",
+    "born": 1746,
+    "died": 1828
+  },
+  {
+    "id": "francisco-de-zurbaran",
+    "name": "Francisco de Zurbarán",
+    "born": 1598,
+    "died": 1664
+  },
+  {
+    "id": "giovanni-battista-tiepolo",
+    "name": "Giovanni Battista Tiepolo",
+    "born": 1696,
+    "died": 1770
+  },
+  {
+    "id": "guido-reni",
+    "name": "Guido Reni",
+    "born": 1575,
+    "died": 1642
+  },
+  {
+    "id": "hans-memling",
+    "name": "Hans Memling",
+    "born": null,
+    "died": 1494
+  },
+  {
+    "id": "hieronymus-bosch",
+    "name": "Hieronymus Bosch",
+    "born": null,
+    "died": 1516
+  },
+  {
+    "id": "jacopo-tintoretto",
+    "name": "Tintoretto",
+    "born": 1518,
+    "died": 1594
+  },
+  {
+    "id": "jan-brueghel-and-rubens",
+    "name": "Jan Brueghel the Elder and Peter Paul Rubens",
+    "born": null,
+    "died": null
+  },
+  {
+    "id": "jan-sanders-van-hemessen",
+    "name": "Jan Sanders van Hemessen",
+    "born": null,
+    "died": null
+  },
+  {
+    "id": "joachim-patinir",
+    "name": "Joachim Patinir",
+    "born": null,
+    "died": 1524
+  },
+  {
+    "id": "joaquin-sorolla",
+    "name": "Joaquín Sorolla",
+    "born": 1863,
+    "died": 1923
+  },
+  {
+    "id": "juan-bautista-maino",
+    "name": "Juan Bautista Maíno",
+    "born": 1581,
+    "died": 1649
+  },
+  {
+    "id": "juan-bautista-martinez-del-mazo",
+    "name": "Juan Bautista Martínez del Mazo",
+    "born": null,
+    "died": 1667
+  },
+  {
+    "id": "jusepe-de-ribera",
+    "name": "Jusepe de Ribera",
+    "born": 1591,
+    "died": 1652
+  },
+  {
+    "id": "leone-and-pompeo-leoni",
+    "name": "Leone and Pompeo Leoni",
+    "born": null,
+    "died": null
+  },
+  {
+    "id": "nicolas-poussin",
+    "name": "Nicolas Poussin",
+    "born": 1594,
+    "died": 1665
+  },
+  {
+    "id": "paolo-veronese",
+    "name": "Paolo Veronese",
+    "born": 1528,
+    "died": 1588
   },
   {
     "id": "peter-paul-rubens",
@@ -12,9 +210,57 @@
     "died": 1640
   },
   {
-    "id": "hieronymus-bosch",
-    "name": "Hieronymus Bosch",
+    "id": "pieter-bruegel-the-elder",
+    "name": "Pieter Bruegel the Elder",
     "born": null,
-    "died": 1516
+    "died": 1569
+  },
+  {
+    "id": "raphael",
+    "name": "Raphael",
+    "born": 1483,
+    "died": 1520
+  },
+  {
+    "id": "rembrandt",
+    "name": "Rembrandt",
+    "born": 1606,
+    "died": 1669
+  },
+  {
+    "id": "rogier-van-der-weyden",
+    "name": "Rogier van der Weyden",
+    "born": null,
+    "died": 1464
+  },
+  {
+    "id": "sofonisba-anguissola",
+    "name": "Sofonisba Anguissola",
+    "born": null,
+    "died": 1625
+  },
+  {
+    "id": "titian",
+    "name": "Titian",
+    "born": null,
+    "died": 1576
+  },
+  {
+    "id": "unknown",
+    "name": "Unknown artist",
+    "born": null,
+    "died": null
+  },
+  {
+    "id": "unknown-roman",
+    "name": "Unknown Roman sculptor",
+    "born": null,
+    "died": null
+  },
+  {
+    "id": "vicente-lopez",
+    "name": "Vicente López",
+    "born": 1772,
+    "died": 1850
   }
 ]
