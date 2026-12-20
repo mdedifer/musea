@@ -1,11 +1,13 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { useLocation } from 'react-router'
+import { useLocation, useNavigate, useSearchParams } from 'react-router'
 import { Plan } from '../plan/Plan.tsx'
 import { RoomList } from '../plan/RoomList.tsx'
 import { planRoute } from '../route/planRoute.ts'
-import { ActiveRoute, RoutePreview } from '../route/RoutePanel.tsx'
+import { ActiveRoute } from '../route/RoutePanel.tsx'
+import { Scanner } from '../scan/Scanner.tsx'
 import { useScreen } from '../ui/useScreen.ts'
 import { useMuseumScreen } from './MuseumLayout.tsx'
+import { Tour, TOUR_STEPS, type TourStep } from './Tour.tsx'
 import { Welcome } from './Welcome.tsx'
 
 const FIRST_MINUTES = 60
@@ -42,38 +44,63 @@ export function MuseumScreen() {
     document.querySelector<HTMLElement>('h1')?.focus({ preventScroll: true })
   }, [hasRoute])
 
+  // Each question of the tour is a step in the history, so the back button of the browser goes one step back.
+  const navigate = useNavigate()
+  const [params] = useSearchParams()
+  const step = TOUR_STEPS.find((name) => name === params.get('tour'))
+  const goTo = (next: TourStep) => void navigate({ search: `?tour=${next}` })
+  const goBack = () => {
+    // An address that someone opened at a step has no step before it in the history.
+    if (key !== 'default') return void navigate(-1)
+    const index = TOUR_STEPS.indexOf(step!)
+    void navigate({ search: index > 0 ? `?tour=${TOUR_STEPS[index - 1]}` : '' }, { replace: true })
+  }
+  const [scanning, setScanning] = useState(false)
+
   const begin = () => {
     start(minutes, startRoomId, interest)
     setFloorId(guide.room(startRoomId)!.floorId)
-    window.scrollTo({ top: 0 })
+    void navigate({ search: '', hash: '#plan' }, { replace: true })
   }
+
+  if (step) {
+    return (
+      <main>
+        <Tour
+          guide={guide}
+          step={step}
+          trip={{ minutes, startRoomId, interest }}
+          route={preview}
+          onMinutes={(chosen) => {
+            setMinutes(chosen)
+            goTo('interest')
+          }}
+          onInterest={(chosen) => {
+            like(chosen)
+            goTo('route')
+          }}
+          onStartRoom={setStartRoomId}
+          onBack={goBack}
+          onStart={begin}
+        />
+      </main>
+    )
+  }
+
   // The plan keeps its place in both cases, so the 3D view does not start again with the route.
   return (
     <main>
-      {!route && (
-        <Welcome
-          guide={guide}
-          trip={{ minutes, startRoomId, interest }}
-          route={preview}
-          onMinutes={setMinutes}
-          onInterest={like}
-          onStartRoom={setStartRoomId}
-          onStart={begin}
-        />
-      )}
+      <Welcome
+        guide={guide}
+        cover={guide.coverFor(interest)}
+        hasRoute={hasRoute}
+        onTour={() => goTo('time')}
+        onScan={() => setScanning(true)}
+      />
+      {scanning && <Scanner guide={guide} onClose={() => setScanning(false)} />}
       <div className="museum-main">
-        {route && (
-          // The plan needs the space.
-          <h1 className="sr-only" tabIndex={-1}>
-            {museum.name}
-          </h1>
-        )}
-        <Plan guide={guide} floorId={floorId} onFloorChange={setFloorId} visit={visit} route={route ?? preview} progress={progress} />
-        {route && progress ? (
-          <ActiveRoute guide={guide} visit={visit} route={route} progress={progress} onEnd={askToEnd} />
-        ) : (
-          <RoutePreview guide={guide} minutes={minutes} interest={interest} route={preview} onStart={begin} />
-        )}
+        <Plan guide={guide} floorId={floorId} onFloorChange={setFloorId} visit={visit} route={route} progress={progress} />
+        {route && progress && <ActiveRoute guide={guide} visit={visit} route={route} progress={progress} onEnd={askToEnd} />}
         <RoomList guide={guide} visit={visit} progress={progress} />
       </div>
     </main>

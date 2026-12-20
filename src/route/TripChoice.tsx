@@ -1,22 +1,9 @@
 import { useId, type ReactNode } from 'react'
 import { INTERESTS, interestNames, type Interest } from '../interest/interest.ts'
-import { ROUTE_MINUTES } from './planRoute.ts'
 
 interface ChoiceProps<T> {
   value: T | undefined
   onChoose: (value: T) => void
-}
-
-export function TimeChoice({ value, onChoose }: ChoiceProps<number>) {
-  return (
-    <Choice title="Your time" options={ROUTE_MINUTES} value={value} onChoose={onChoose}>
-      {(minutes) => (
-        <>
-          <b>{minutes}</b> min
-        </>
-      )}
-    </Choice>
-  )
 }
 
 export function InterestChoice({ title = 'Your interest', value, onChoose }: ChoiceProps<Interest> & { title?: string }) {

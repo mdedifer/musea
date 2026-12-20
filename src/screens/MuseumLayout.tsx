@@ -71,7 +71,7 @@ function MuseumFrame({ guide }: { guide: Guide }) {
   const navigate = useNavigate()
   const atMuseum = useMatch('/:museumId')
   const visit = useVisit(guide)
-  const back = useWayBack(guide, visit.route !== undefined)
+  const back = useWayBack(guide)
   const theme = useWalls(guide)
   const context = useMemo(() => ({ ...visit, guide, theme, openSearch: () => setSearching(true), askToEnd: () => setEnding(true) }), [visit, guide, theme])
   useBrowserColour(theme.wall)
@@ -110,7 +110,7 @@ function MuseumFrame({ guide }: { guide: Guide }) {
           onChooseAnother={() => {
             setEnding(false)
             visit.end()
-            void navigate(`/${museum.id}`)
+            void navigate(`/${museum.id}?tour=time`)
             window.scrollTo({ top: 0 })
           }}
           onGoFree={() => {
@@ -137,15 +137,15 @@ function useWalls(guide: Guide) {
 }
 
 /** One level up: artwork, room, plan. The museum is the first screen. */
-function useWayBack(guide: Guide, hasRoute: boolean): { to: string; label: string } | undefined {
+function useWayBack(guide: Guide): { to: string; label: string } | undefined {
   const { museum } = guide
   const atMuseum = useMatch('/:museumId')
   const atWork = useMatch('/:museumId/work/:artworkId')
   const room = guide.room(guide.artwork(atWork?.params.artworkId)?.roomId)
   if (atMuseum) return undefined
   if (room) return { to: `/${museum.id}/room/${room.id}`, label: doorName(room) }
-  // Without a route, the plan is under the welcome.
-  return { to: `/${museum.id}${hasRoute ? '' : '#plan'}`, label: 'Plan' }
+  // The plan is under the welcome.
+  return { to: `/${museum.id}#plan`, label: 'Plan' }
 }
 
 /** Paints the browser bar and the overscroll area with the wall. */
