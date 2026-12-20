@@ -3,7 +3,7 @@ import { Vector3, type PerspectiveCamera } from 'three'
 import { contains, distanceToEdge, type Point } from '../catalog/geometry.ts'
 import { Icon } from '../ui/Icon.tsx'
 import { planTones } from '../ui/theme.ts'
-import { placeLabels, type LabelBox } from './placeLabels.ts'
+import { placeLabels, type Label, type LabelBox } from './placeLabels.ts'
 import type { PlanName, PlanRoom, PlanScene } from './planScene.ts'
 
 // The labels are HTML over the canvas: they keep the size of the text of the page at any zoom.
@@ -109,7 +109,7 @@ export function useLabelLayout(scene: PlanScene, container: RefObject<HTMLDivEle
         position: new Vector3(...toScene(middle, 0)),
         minScale: rank <= 4 ? 0 : (width * (artwork ? 0.8 : 1)) / (2 * distanceToEdge(room.polygon, middle)),
         // The visitor is already there, so the space is for the next stop.
-        proportion: artwork && planRoom.state !== 'current' ? Math.min(1.7, Math.max(0.6, artwork.image.width / artwork.image.height)) : undefined,
+        proportion: artwork && planRoom.state !== 'current' ? Math.min(2.2, Math.max(0.6, artwork.image.width / artwork.image.height)) : undefined,
       }
     })
     return [...names, ...rooms].sort((a, b) => a.rank - b.rank)
@@ -147,34 +147,34 @@ export function useLabelLayout(scene: PlanScene, container: RefObject<HTMLDivEle
         const scale = perMetre / camera.position.distanceTo(item.position)
         const width = captionWidth(element)
         const isOut = x < 0 || y < 0 || x > screen.width || y > screen.height
-        // From the best place to the last one.
-        let boxes: LabelBox[] = []
-        let hasPicture = false
+        let label: Label = { captions: [] }
         if (!isOut && item.from) {
           // A name over a room would look like the name of that room.
-          boxes = nudged(besides(toScreen(item.from), { x, y }, element), screen).filter(isOutside)
+          label = { captions: nudged(besides(toScreen(item.from), { x, y }, element), screen).filter(isOutside) }
         } else if (!isOut && scale >= item.minScale) {
           const caption = { x: x - width / 2, y: y - CAPTION_HEIGHT / 2, width, height: CAPTION_HEIGHT }
-          const pictureHeight = Math.min(PICTURE.max, Math.max(PICTURE.min, scale * PICTURE.metres))
-          boxes = item.rank <= 1 || item.rank === WAYS_RANK ? nudged(caption, screen) : [caption]
-          if (item.proportion && (item.rank <= 6 || scale > 5)) {
-            const full = Math.max(width, pictureHeight * item.proportion)
-            const height = pictureHeight + CAPTION_HEIGHT
-            hasPicture = true
-            boxes.unshift({ x: x - full / 2, y: y + CAPTION_HEIGHT / 2 - height, width: full, height })
-            element.style.setProperty('--picture', `${pictureHeight}px`)
+          const captions = item.rank <= 1 || item.rank === WAYS_RANK ? nudged(caption, screen) : [caption]
+          const { proportion } = item
+          if (proportion && (item.rank <= 6 || scale > 5)) {
+            const height = Math.min(PICTURE.max, Math.max(PICTURE.min, scale * PICTURE.metres))
+            label = { captions, pictures: (box) => around(box, height * proportion, height).filter((place) => isOn(place, screen)) }
+          } else {
+            label = { captions }
           }
         }
-        return [{ element, boxes, hasPicture }]
+        return [{ element, label }]
       })
 
-      placeLabels(labels.map(({ boxes }) => boxes)).forEach((size, index) => {
-        const { element, boxes, hasPicture } = labels[index]
-        element.dataset.shown = size < 0 ? 'none' : hasPicture && size === 0 ? 'full' : 'small'
-        if (size < 0) return
-        // The bottom middle of the box stays on its place when the picture comes and goes.
-        const { x, y, width, height } = boxes[size]
-        element.style.transform = `translate(${x + width / 2}px, ${y + height}px) translate(-50%, -100%)`
+      placeLabels(labels.map(({ label }) => label)).forEach(({ caption, picture }, index) => {
+        const { element } = labels[index]
+        element.dataset.shown = !caption ? 'none' : picture ? 'full' : 'small'
+        if (!caption) return
+        element.style.transform = `translate(${caption.x}px, ${caption.y}px)`
+        if (!picture) return
+        element.style.setProperty('--picture', `${picture.height}px`)
+        element.style.setProperty('--picture-width', `${picture.width}px`)
+        element.style.setProperty('--picture-x', `${picture.x - caption.x}px`)
+        element.style.setProperty('--picture-y', `${picture.y - caption.y}px`)
       })
     },
     [items, scene, container],
@@ -204,6 +204,23 @@ function nudged(box: LabelBox, screen: { width: number; height: number }): Label
     y: clamp(box.y + y, screen.height - box.height - 4),
   }))
 }
+
+/** The places of a picture beside its words: over them, at the sides and under them. */
+function around({ x, y, width, height }: LabelBox, pictureWidth: number, pictureHeight: number): LabelBox[] {
+  const size = { width: pictureWidth, height: pictureHeight }
+  const middle = x + (width - pictureWidth) / 2
+  return [
+    { ...size, x: middle, y: y - pictureHeight },
+    { ...size, x: x + width, y: y + height - pictureHeight },
+    { ...size, x: x - pictureWidth, y: y + height - pictureHeight },
+    { ...size, x: x + width, y },
+    { ...size, x: x - pictureWidth, y },
+    { ...size, x: middle, y: y + height },
+  ]
+}
+
+const isOn = ({ x, y, width, height }: LabelBox, screen: { width: number; height: number }) =>
+  x >= 0 && y >= 0 && x + width <= screen.width && y + height <= screen.height
 
 /** A name grows away from its rooms. */
 function besides(from: { x: number; y: number }, to: { x: number; y: number }, element: HTMLElement): LabelBox {

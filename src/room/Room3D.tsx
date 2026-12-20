@@ -184,7 +184,7 @@ function Visitor({ outline, hung, focus }: Props) {
   const view = useMemo((): View => {
     const one = focus === undefined ? undefined : hung[focus]
     if (one) return viewOf(one, outline, size.width / size.height)
-    return wholeRoom(outline, hung)
+    return wholeRoom(outline, hung, size.width / size.height)
   }, [outline, hung, focus, size.width, size.height])
 
   useEffect(() => {
@@ -256,17 +256,16 @@ function viewOf({ at: place, facing, width, height, middle }: Hung, outline: Poi
 }
 
 /** In front of the first artwork, where its wall fills most of the screen and the next ones are in sight. */
-function wholeRoom(outline: Point[], hung: Hung[]): View {
+function wholeRoom(outline: Point[], hung: Hung[], aspect: number): View {
   const first = hung[0]
   if (!first) return { position: at(middleOf(outline), EYES), target: at(outline[0], EYES) }
-  const middle = middleOf(outline)
-  const length = Math.hypot(middle[0] - first.at[0], middle[1] - first.at[1]) || 1
-  const back: Point = [(middle[0] - first.at[0]) / length, (middle[1] - first.at[1]) / length]
-  const wall = ceilingOver(hung) / (2 * Math.tan(MathUtils.degToRad(FIELD_OF_VIEW / 2)) * 0.7)
-  const distance = Math.min(wall, freeSpace(first.at, back, outline))
+  const { at: place, facing } = first
+  const tangent = Math.tan(MathUtils.degToRad(FIELD_OF_VIEW / 2))
+  const wanted = Math.max(ceilingOver(hung) / (1.9 * tangent), first.width / (1.6 * tangent * aspect))
+  const distance = Math.min(wanted, freeSpace(place, facing, outline))
   return {
-    position: at([first.at[0] + back[0] * distance, first.at[1] + back[1] * distance], EYES),
-    target: at(first.at, EYES + 0.4),
+    position: at([place[0] + facing[0] * distance, place[1] + facing[1] * distance], EYES),
+    target: at(place, EYES + 0.4),
   }
 }
 

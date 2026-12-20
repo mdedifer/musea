@@ -1,26 +1,42 @@
 import { describe, expect, it } from 'vitest'
 import { contains, distanceToEdge, insetOutline, type Point } from '../src/catalog/geometry.ts'
 import type { Collection, Room } from '../src/catalog/schema.ts'
-import { placeLabels, type LabelBox } from '../src/plan/placeLabels.ts'
+import { placeLabels, type Label, type LabelBox } from '../src/plan/placeLabels.ts'
 import { exitOf, namesOf, type PlanRoom } from '../src/plan/planScene.ts'
 
 const box = (x: number, y: number, width = 10, height = 10): LabelBox => ({ x, y, width, height })
 
+const shown = (labels: Label[]) =>
+  placeLabels(labels).map(({ caption, picture }) => (picture ? 'picture' : caption ? 'words' : 'nothing'))
+
 describe('labels of the plan', () => {
   it('shows the labels that do not touch', () => {
-    expect(placeLabels([[box(0, 0)], [box(20, 0)]])).toEqual([0, 0])
+    expect(shown([{ captions: [box(0, 0)] }, { captions: [box(20, 0)] }])).toEqual(['words', 'words'])
   })
 
   it('hides the less important of two labels that touch', () => {
-    expect(placeLabels([[box(0, 0)], [box(5, 5)], [box(20, 0)]])).toEqual([0, -1, 0])
+    const labels = [box(0, 0), box(5, 5), box(20, 0)].map((caption) => ({ captions: [caption] }))
+    expect(shown(labels)).toEqual(['words', 'nothing', 'words'])
   })
 
-  it('uses the small size when the large one does not fit', () => {
-    expect(placeLabels([[box(0, 0)], [box(5, 5, 30, 30), box(25, 25)]])).toEqual([0, 1])
+  it('moves the words to their next place when the best one is taken', () => {
+    const [, second] = placeLabels([{ captions: [box(0, 0)] }, { captions: [box(5, 5), box(25, 25)] }])
+    expect(second.caption).toEqual(box(25, 25))
   })
 
-  it('does not draw a label without a size', () => {
-    expect(placeLabels([[], [box(0, 0)]])).toEqual([-1, 0])
+  it('never covers the number of a room with the picture of a more important one', () => {
+    const pictures = ({ x, y }: LabelBox) => [box(x, y - 30, 10, 30)]
+    expect(shown([{ captions: [box(0, 40)], pictures }, { captions: [box(0, 20)] }])).toEqual(['words', 'words'])
+  })
+
+  it('puts the picture on another side when the first one is taken', () => {
+    const pictures = ({ x, y }: LabelBox) => [box(x, y - 30, 10, 30), box(x + 12, y - 20, 10, 30)]
+    const [first] = placeLabels([{ captions: [box(0, 40)], pictures }, { captions: [box(0, 20)] }])
+    expect(first.picture).toEqual(box(12, 20, 10, 30))
+  })
+
+  it('does not draw a label without a place', () => {
+    expect(shown([{ captions: [] }, { captions: [box(0, 0)] }])).toEqual(['nothing', 'words'])
   })
 })
 

@@ -34,10 +34,11 @@ const screenOf = (roomId: string) => `${plan}/room/${roomId}`
 function follow(start: Visit, stops: number): Visit {
   let visit = start
   for (let stop = 0; stop < stops; stop++) {
-    const { roomId } = progressIn(visit)!.next!.stop
+    const { roomId, artworkIds } = progressIn(visit)!.next!.stop
     const before = barOn(plan, visit)
     expect(before).toContain(`href="${screenOf(roomId)}"`)
     expect(before).toContain(doorName(guide.room(roomId)!))
+    expect(before).toContain(renderToStaticMarkup(<>Next: {guide.artwork(artworkIds[0])!.title}</>))
     expect(before).toContain('route</span>')
 
     const there = barOn(screenOf(roomId), visit)
@@ -63,7 +64,7 @@ describe('a route of 30 minutes', () => {
     const halfway = endRoute(follow(startRoute(30, museum.entranceRoomId, 'general'), 2))
     expect(progressIn(halfway)).toBeUndefined()
     expect(barOn(plan, halfway)).toBe('')
-    expect(barOn(`${plan}/room/${halfway.currentRoomId}`, halfway)).not.toContain('Next stop')
+    expect(barOn(`${plan}/room/${halfway.currentRoomId}`, halfway)).not.toContain('visit-next')
 
     const again = startRoute(30, halfway.currentRoomId!, 'curiosities')
     const { total } = progressIn(again)!
