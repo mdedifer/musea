@@ -15,6 +15,7 @@ test.describe('direct entry', () => {
     await expect(page).toHaveURL(/\/prado$/)
     await expect(page.getByRole('group', { name: 'Your time' })).toBeVisible()
     await expect(page.getByRole('group', { name: 'Your interest' })).toBeVisible()
+    await expect(page.getByRole('radio', { name: 'Highlights' })).toBeChecked()
   })
 
   test('time and interest change the route that the welcome proposes', async ({ page }) => {
