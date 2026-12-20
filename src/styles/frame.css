@@ -1,0 +1,117 @@
+/* Every screen of a museum stands on its painted wall. */
+
+.museum {
+  min-height: 100svh;
+  padding-bottom: 8rem;
+  background: var(--wall);
+  color: var(--ink);
+  color-scheme: dark;
+}
+
+.museum-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 80rem;
+  margin-inline: auto;
+  padding: 0.25rem 0.5rem 0.25rem var(--gap);
+}
+
+.museum-back {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 3rem;
+  text-decoration: none;
+}
+
+.museum-foot {
+  max-width: 80rem;
+  margin: 3rem auto 0;
+  padding: 0 var(--gap);
+  font-size: 0.9375rem;
+  color: var(--ink-soft);
+}
+
+.museum-foot p {
+  max-width: var(--measure);
+}
+
+@media (min-width: 60rem) {
+  .museum-head,
+  .museum-foot {
+    padding-inline: 1.5rem;
+  }
+}
+
+/* Visit bar */
+
+.visit-bar {
+  position: fixed;
+  inset: auto 0 0;
+  z-index: 1;
+  padding-bottom: env(safe-area-inset-bottom);
+  background: var(--wall-deep);
+  border-top: 1px solid var(--wall-lit);
+}
+
+.visit-bar-row {
+  display: flex;
+  max-width: 80rem;
+  margin-inline: auto;
+}
+
+.visit-bar a {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-width: 0;
+  min-height: 4rem;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+.visit-bar small {
+  display: block;
+  font-weight: 400;
+  color: var(--ink-soft);
+}
+
+.visit-bar span {
+  min-width: 0;
+}
+
+.visit-next {
+  flex: 1;
+  justify-content: space-between;
+  background: var(--signal);
+  color: var(--wall-deep);
+}
+
+.visit-bar .visit-next small {
+  color: inherit;
+}
+
+.visit-bar .visit-next span {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+
+.progress {
+  display: flex;
+  gap: 3px;
+}
+
+.progress i {
+  flex: 1;
+  height: 5px;
+  background: var(--wall-lit);
+}
+
+.progress i[data-reached='true'] {
+  background: var(--ink);
+}

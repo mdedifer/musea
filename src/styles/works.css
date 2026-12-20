@@ -1,0 +1,300 @@
+/* Room */
+
+.room,
+.artwork {
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: var(--gap);
+}
+
+.room {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.room-title {
+  display: grid;
+  gap: 0.5rem;
+  font-size: 2rem;
+}
+
+/* The number over the door. */
+.door-number {
+  margin-left: -0.04em;
+  font-size: clamp(6rem, 38vw, 12rem);
+  font-weight: 300;
+  letter-spacing: -0.04em;
+  line-height: 0.85;
+}
+
+.door-number[data-word='true'] {
+  font-size: clamp(3.5rem, 18vw, 7rem);
+}
+
+.room-place {
+  margin-top: -0.75rem;
+  color: var(--ink-soft);
+}
+
+.here {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 3rem;
+  font-weight: 600;
+  color: var(--signal);
+}
+
+.prose {
+  max-width: var(--measure);
+  font-size: 1.125rem;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+.room h2,
+.artwork h2 {
+  margin-bottom: 0.75rem;
+}
+
+.hanging {
+  display: grid;
+  gap: 3.5rem;
+  padding-block: 1.5rem;
+}
+
+.hung {
+  display: grid;
+  justify-items: center;
+  align-content: end;
+  gap: 1.25rem;
+  text-decoration: none;
+}
+
+.hung img {
+  width: auto;
+  max-height: 70svh;
+}
+
+/* The label beside the picture: paper, black print, square corners. */
+.label {
+  display: grid;
+  gap: 0.125rem;
+  width: min(100%, 20rem);
+  padding: 0.75rem 1rem;
+  background: var(--paper);
+  color: var(--print);
+  line-height: 1.35;
+  box-shadow: 0 2px 4px rgb(0 0 0 / 0.35);
+}
+
+.label strong {
+  font-size: 1.125rem;
+}
+
+.label span {
+  color: var(--print-soft);
+}
+
+.label .label-route {
+  color: var(--print);
+  font-weight: 600;
+}
+
+.ways a,
+.room-link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-height: 3rem;
+  padding-block: 0.5rem;
+  text-decoration: none;
+}
+
+.ways small,
+.room-link small {
+  font-size: 1rem;
+  color: var(--ink-soft);
+}
+
+.ways li + li a {
+  border-top: 1px solid var(--wall-lit);
+}
+
+.directions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1rem;
+}
+
+.directions li {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  min-height: 2rem;
+}
+
+.directions li:last-child {
+  font-weight: 600;
+  color: var(--signal);
+}
+
+.sources {
+  font-size: 0.9375rem;
+  color: var(--ink-soft);
+}
+
+.sources h2 {
+  font-size: 1.125rem;
+  margin-bottom: 0.25rem;
+}
+
+.sources a {
+  display: inline-block;
+  padding-block: 0.25rem;
+  overflow-wrap: anywhere;
+}
+
+/* Artwork */
+
+.artwork {
+  display: grid;
+  gap: 2rem;
+}
+
+.artwork > * {
+  min-width: 0;
+}
+
+.artwork-picture {
+  display: grid;
+  justify-items: center;
+  gap: 1rem;
+  width: 100%;
+  padding: 0.5rem 0 0;
+  border: 0;
+  /* The lamp over the picture. */
+  background: radial-gradient(closest-side at 50% 35%, var(--wall-lit), transparent);
+}
+
+.artwork-picture img {
+  width: auto;
+  max-height: 68svh;
+  view-transition-name: artwork;
+}
+
+.artwork-zoom {
+  display: flex;
+  align-items: center;
+  gap: 0.375rem;
+  min-height: 2rem;
+}
+
+.artwork-text {
+  display: grid;
+  gap: 1.5rem;
+  align-content: start;
+}
+
+.label-large {
+  width: 100%;
+  max-width: var(--measure);
+  gap: 0.375rem;
+  padding: 1.25rem;
+}
+
+.label-large h1 {
+  font-size: 1.75rem;
+}
+
+.label-original {
+  color: var(--print-soft);
+  font-size: 1.0625rem;
+}
+
+.label-artist {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
+
+.label-large dl {
+  margin-top: 0.5rem;
+}
+
+.label-large dl div {
+  display: grid;
+  grid-template-columns: 6rem 1fr;
+}
+
+.label-large dt {
+  color: var(--print-soft);
+}
+
+.size-figure {
+  display: flex;
+  align-items: end;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.size-figure svg {
+  max-width: 60%;
+  height: 7.5rem;
+  fill: var(--print);
+}
+
+.size-figure rect {
+  fill: var(--wall-edge);
+}
+
+.size-figure figcaption {
+  font-size: 0.9375rem;
+  color: var(--print-soft);
+}
+
+.lead {
+  max-width: 30rem;
+  font-size: 1.5rem;
+  font-variation-settings: 'FLAR' 100;
+  line-height: 1.25;
+  text-wrap: balance;
+}
+
+@media (min-width: 60rem) {
+  .room {
+    grid-template-columns: minmax(0, 46rem);
+    justify-content: center;
+  }
+  .hanging {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 3rem;
+  }
+  .hanging > :only-child {
+    grid-column: 1 / -1;
+  }
+  .artwork {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    column-gap: 4rem;
+  }
+  .artwork-picture {
+    position: sticky;
+    top: 1rem;
+    align-self: start;
+  }
+  .artwork-picture img {
+    max-height: 82svh;
+  }
+  .artwork-others {
+    grid-column: 1 / -1;
+  }
+}
+
+/* A row of pictures with the same height, as they hang on one wall. */
+.hanging-row {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 2.5rem;
+}
+
+.hanging-row .hung img {
+  max-height: 20rem;
+}
