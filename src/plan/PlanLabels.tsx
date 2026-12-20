@@ -1,9 +1,9 @@
-import { useCallback, useMemo, type Ref, type RefObject } from 'react'
+import { useCallback, useEffect, useMemo, useRef, type Ref, type RefObject } from 'react'
 import { Vector3, type PerspectiveCamera } from 'three'
 import { contains, distanceToEdge, type Point } from '../catalog/geometry.ts'
 import { Icon } from '../ui/Icon.tsx'
 import { planTones } from '../ui/theme.ts'
-import { placeLabels, type Label, type LabelBox } from './placeLabels.ts'
+import { placeLabels, type Label, type LabelBox, type PlacedLabel } from './placeLabels.ts'
 import type { PlanName, PlanRoom, PlanScene } from './planScene.ts'
 
 // The labels are HTML over the canvas: they keep the size of the text of the page at any zoom.
@@ -12,6 +12,14 @@ const CAPTION_HEIGHT = 20
 const PICTURE = { min: 34, max: 88, metres: 10 }
 
 const WAYS_RANK = 4
+/** The view of the whole floor has room for the pictures of the route and of the must-sees only. */
+const PICTURE_RANK = 2
+/** Pixels on the screen of a metre from which every room with a guide shows its picture. */
+const CLOSE_SCALE = 5
+/** A label on the screen stays until the camera is this much further than the one that brought it. */
+const STAY = 0.85
+/** While the camera moves, the labels follow their rooms and choose again only every so often. */
+const CHOOSE_EVERY_MS = 150
 
 const keyOfName = ({ collection, position }: PlanName) => `name ${collection.id} ${position.join(' ')}`
 
@@ -115,18 +123,24 @@ export function useLabelLayout(scene: PlanScene, container: RefObject<HTMLDivEle
     return [...names, ...rooms].sort((a, b) => a.rank - b.rank)
   }, [scene, toScene])
 
+  // What each label showed the last time, and where.
+  const memory = useMemo(() => new Map<string, Memory>(), [items])
+  const chosenAt = useRef(-Infinity)
+  const later = useRef<ReturnType<typeof setTimeout>>(undefined)
+  useEffect(() => () => clearTimeout(later.current), [])
+
   return useCallback(
-    (camera: PerspectiveCamera, screen: { width: number; height: number }) => {
+    (camera: PerspectiveCamera, screen: { width: number; height: number }, invalidate: () => void) => {
       const root = container.current
       if (!root) return
-      const elements = new Map([...root.children].map((child) => [(child as HTMLElement).dataset.label, child as HTMLElement]))
       camera.updateMatrixWorld()
-      const perMetre = screen.height / (2 * Math.tan((camera.fov * Math.PI) / 360))
       const toScreen = (position: Vector3) => {
         const { x, y } = position.clone().project(camera)
         return { x: ((x + 1) / 2) * screen.width, y: ((1 - y) / 2) * screen.height }
       }
 
+      const elements = new Map([...root.children].map((child) => [(child as HTMLElement).dataset.label, child as HTMLElement]))
+      const perMetre = screen.height / (2 * Math.tan((camera.fov * Math.PI) / 360))
       const toPlan = (x: number, y: number): Point => {
         const ray = new Vector3((x / screen.width) * 2 - 1, 1 - (y / screen.height) * 2, 0.5).unproject(camera).sub(camera.position)
         const floor = ray.multiplyScalar(-camera.position.y / ray.y).add(camera.position)
@@ -140,34 +154,30 @@ export function useLabelLayout(scene: PlanScene, container: RefObject<HTMLDivEle
           }),
         )
 
-      const labels = items.flatMap((item) => {
-        const element = elements.get(item.key)
-        if (!element) return []
+      /** The places of a label from here. Each place keeps its index, so a label can keep the same one. */
+      const labelOf = (item: Item, element: HTMLElement): Label => {
         const { x, y } = toScreen(item.position)
         const scale = perMetre / camera.position.distanceTo(item.position)
-        const width = captionWidth(element)
-        const isOut = x < 0 || y < 0 || x > screen.width || y > screen.height
-        let label: Label = { captions: [] }
-        if (!isOut && item.from) {
+        const before = memory.get(item.key)?.chosen
+        if (x < 0 || y < 0 || x > screen.width || y > screen.height) return { captions: [], before }
+        if (item.from) {
           // A name over a room would look like the name of that room.
-          label = { captions: nudged(besides(toScreen(item.from), { x, y }, element), screen).filter(isOutside) }
-        } else if (!isOut && scale >= item.minScale) {
-          const caption = { x: x - width / 2, y: y - CAPTION_HEIGHT / 2, width, height: CAPTION_HEIGHT }
-          const captions = item.rank <= 1 || item.rank === WAYS_RANK ? nudged(caption, screen) : [caption]
-          const { proportion } = item
-          if (proportion && (item.rank <= 6 || scale > 5)) {
-            const height = Math.min(PICTURE.max, Math.max(PICTURE.min, scale * PICTURE.metres))
-            label = { captions, pictures: (box) => around(box, height * proportion, height).filter((place) => isOn(place, screen)) }
-          } else {
-            label = { captions }
-          }
+          return { captions: nudged(besides(toScreen(item.from), { x, y }, element), screen), fits: isOutside, before }
         }
-        return [{ element, label }]
-      })
+        if (scale < item.minScale * (before ? STAY : 1)) return { captions: [], before }
+        const width = captionWidth(element)
+        const caption = { x: x - width / 2, y: y - CAPTION_HEIGHT / 2, width, height: CAPTION_HEIGHT }
+        const captions = item.rank <= 1 || item.rank === WAYS_RANK ? nudged(caption, screen) : [caption]
+        const { proportion } = item
+        const close = CLOSE_SCALE * (before?.picture === undefined ? 1 : STAY)
+        if (!proportion || (item.rank > PICTURE_RANK && scale <= close)) return { captions, before: before && { ...before, picture: undefined } }
+        const height = Math.min(PICTURE.max, Math.max(PICTURE.min, scale * PICTURE.metres))
+        return { captions, before, pictures: (box) => around(box, height * proportion, height), picturesFit: (place) => isOn(place, screen) }
+      }
 
-      placeLabels(labels.map(({ label }) => label)).forEach(({ caption, picture }, index) => {
-        const { element } = labels[index]
+      const show = (element: HTMLElement, { caption, picture }: Pick<PlacedLabel, 'caption' | 'picture'>) => {
         element.dataset.shown = !caption ? 'none' : picture ? 'full' : 'small'
+        // A label that goes keeps its place while it fades.
         if (!caption) return
         element.style.transform = `translate(${caption.x}px, ${caption.y}px)`
         if (!picture) return
@@ -175,10 +185,44 @@ export function useLabelLayout(scene: PlanScene, container: RefObject<HTMLDivEle
         element.style.setProperty('--picture-width', `${picture.width}px`)
         element.style.setProperty('--picture-x', `${picture.x - caption.x}px`)
         element.style.setProperty('--picture-y', `${picture.y - caption.y}px`)
+      }
+
+      const now = performance.now()
+      clearTimeout(later.current)
+      if (now - chosenAt.current < CHOOSE_EVERY_MS) {
+        // Between two choices, every label stays in the same place next to its room. The last frame of a move chooses again.
+        for (const item of items) {
+          const element = elements.get(item.key)
+          const chosen = memory.get(item.key)?.chosen
+          if (!element || !chosen) continue
+          const label = labelOf(item, element)
+          const caption = label.captions[chosen.caption]
+          const picture = caption && chosen.picture !== undefined ? label.pictures?.(caption)[chosen.picture] : undefined
+          if (caption) show(element, { caption, picture: element.dataset.shown === 'full' ? picture : undefined })
+        }
+        later.current = setTimeout(invalidate, CHOOSE_EVERY_MS - (now - chosenAt.current))
+        return
+      }
+      chosenAt.current = now
+
+      const labels = items.flatMap((item) => {
+        const element = elements.get(item.key)
+        return element ? [{ element, item, label: labelOf(item, element) }] : []
+      })
+      // The first time, every label is new, and none needs the larger space.
+      const isFirst = memory.size === 0
+      placeLabels(labels.map(({ label }) => label), isFirst).forEach((placed, index) => {
+        const { element, item } = labels[index]
+        memory.set(item.key, { chosen: placed.chosen })
+        show(element, placed)
       })
     },
-    [items, scene, container],
+    [items, scene, container, memory],
   )
+}
+
+interface Memory {
+  chosen: PlacedLabel['chosen']
 }
 
 const widths = new WeakMap<HTMLElement, { text: string; width: number }>()

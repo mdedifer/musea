@@ -374,7 +374,7 @@ function CameraControls({ scene, outline, bounds, size: planSize, ref, labels }:
   }, [viewOf, wholeView, firstDirection, walkKey])
 
   useFrame((_, delta) => {
-    layOutLabels(camera, size)
+    layOutLabels(camera, size, invalidate)
     if (!goal.current) return
     const { position, target } = goal.current
     // Frames on demand: the first one can come after a long pause.
