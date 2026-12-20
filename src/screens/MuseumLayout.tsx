@@ -1,7 +1,8 @@
-import { useEffect, useMemo, useState } from 'react'
-import { Link, Outlet, useMatch, useNavigate, useOutletContext, useParams } from 'react-router'
+import { useCallback, useEffect, useMemo, useState } from 'react'
+import { Link, Outlet, useMatch, useNavigate, useOutletContext, useParams, useSearchParams } from 'react-router'
 import { useGuide, useMuseums } from '../catalog/CatalogContext.tsx'
 import type { Guide } from '../catalog/guide.ts'
+import { Scanner } from '../scan/Scanner.tsx'
 import { SearchDialog } from '../search/SearchDialog.tsx'
 import { Icon } from '../ui/Icon.tsx'
 import { LoadError } from '../ui/Message.tsx'
@@ -9,10 +10,10 @@ import { doorName } from '../ui/roomText.ts'
 import { groundTheme, paintedTheme, type Theme } from '../ui/theme.ts'
 import { themeStyle } from '../ui/themeStyle.ts'
 import { EndRouteDialog } from '../visit/EndRouteDialog.tsx'
-import { useVisit, type VisitControls } from '../visit/useVisit.ts'
+import { hasSavedRoute, useVisit, type VisitControls } from '../visit/useVisit.ts'
 import { VisitBar } from '../visit/VisitBar.tsx'
 import { NoPage } from './NotFound.tsx'
-import { WelcomeFrame } from './Welcome.tsx'
+import { Welcome, WelcomeFrame } from './Welcome.tsx'
 
 interface MuseumScreenContext extends VisitControls {
   guide: Guide
@@ -21,6 +22,7 @@ interface MuseumScreenContext extends VisitControls {
   openSearch: () => void
   /** Asks the visitor before the route ends. */
   askToEnd: () => void
+  openScan: () => void
 }
 
 export function useMuseumScreen(): MuseumScreenContext {
@@ -30,18 +32,29 @@ export function useMuseumScreen(): MuseumScreenContext {
 export function MuseumLayout() {
   const { museumId } = useParams()
   const guide = useGuide(museumId!)
-  if (guide.status === 'loading') {
-    return <OpeningScreen museumId={museumId!} />
-  }
-  if (guide.status === 'error') return <LoadError what="The museum" retry={guide.retry} />
-  if (!guide.data) return <NoPage title="We do not have this museum" />
-  return <MuseumFrame guide={guide.data} />
+  // The scanner opens from the welcome before the museum arrives, and stays open when it does.
+  const [scanning, setScanning] = useState(false)
+  const openScan = useCallback(() => setScanning(true), [])
+  const ready = guide.status === 'ready' ? (guide.data ?? undefined) : undefined
+  let screen
+  if (guide.status === 'loading') screen = <OpeningScreen museumId={museumId!} onScan={openScan} />
+  else if (guide.status === 'error') screen = <LoadError what="The museum" retry={guide.retry} />
+  else if (!guide.data) screen = <NoPage title="We do not have this museum" />
+  else screen = <MuseumFrame guide={guide.data} openScan={openScan} />
+  return (
+    <>
+      {screen}
+      {scanning && <Scanner museumId={museumId!} guide={ready} onClose={() => setScanning(false)} />}
+    </>
+  )
 }
 
-/** The museum file is large. The welcome text only needs the index, so it comes first. */
-function OpeningScreen({ museumId }: { museumId: string }) {
+/** The museum file is large. The welcome only needs the index, so it comes first, with its three ways in. */
+function OpeningScreen({ museumId, onScan }: { museumId: string; onScan: () => void }) {
   const museums = useMuseums()
   const atMuseum = useMatch('/:museumId')
+  const navigate = useNavigate()
+  const [params] = useSearchParams()
   const museum = museums.status === 'ready' && museums.data.find(({ id }) => id === museumId)
   if (atMuseum && museum) {
     return (
@@ -52,7 +65,12 @@ function OpeningScreen({ museumId }: { museumId: string }) {
           <span className="icon-button" aria-hidden="true" />
         </header>
         <main>
-          <WelcomeFrame museum={museum} />
+          {/* A question of the tour needs the museum. */}
+          {params.has('tour') ? (
+            <WelcomeFrame museum={museum} />
+          ) : (
+            <Welcome museum={museum} hasRoute={hasSavedRoute(museumId)} onTour={() => void navigate({ search: '?tour=time' })} onScan={onScan} />
+          )}
         </main>
       </div>
     )
@@ -64,7 +82,7 @@ function OpeningScreen({ museumId }: { museumId: string }) {
   )
 }
 
-function MuseumFrame({ guide }: { guide: Guide }) {
+function MuseumFrame({ guide, openScan }: { guide: Guide; openScan: () => void }) {
   const { museum } = guide
   const [searching, setSearching] = useState(false)
   const [ending, setEnding] = useState(false)
@@ -73,7 +91,10 @@ function MuseumFrame({ guide }: { guide: Guide }) {
   const visit = useVisit(guide)
   const back = useWayBack(guide)
   const theme = useWalls(guide)
-  const context = useMemo(() => ({ ...visit, guide, theme, openSearch: () => setSearching(true), askToEnd: () => setEnding(true) }), [visit, guide, theme])
+  const context = useMemo(
+    () => ({ ...visit, guide, theme, openScan, openSearch: () => setSearching(true), askToEnd: () => setEnding(true) }),
+    [visit, guide, theme, openScan],
+  )
   useBrowserColour(theme.wall)
 
   return (

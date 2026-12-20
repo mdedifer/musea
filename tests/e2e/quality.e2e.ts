@@ -78,6 +78,32 @@ test('the text of the welcome does not wait for the code of the 3D plan', async 
   await expect(page.locator('.plan-canvas canvas')).toBeVisible({ timeout: 20_000 })
 })
 
+test('the welcome and its three ways in do not wait for the museum file, and the scanner stays open when it comes', async ({ page }) => {
+  let release!: () => void
+  const held = new Promise<void>((resolve) => (release = resolve))
+  await page.route('**/museums/prado/museum.json', async (route) => {
+    await held
+    await route.continue()
+  })
+  await page.goto('/prado')
+  await expect(page.getByRole('heading', { level: 1, name: 'Museo del Prado' })).toBeVisible()
+  await expect(page.getByText('Audio guide by Musea')).toBeVisible()
+  await expect(page.getByText('Opening the museum')).toHaveCount(0)
+  const actions = page.locator('.welcome-actions')
+  await expect(actions.getByRole('button', { name: 'Start a guided tour' })).toBeVisible()
+  await expect(actions.getByRole('link', { name: 'See the plan' })).toBeVisible()
+  await actions.getByRole('button', { name: 'Scan a QR code' }).click()
+  const scanner = page.getByRole('dialog', { name: 'Scan a QR code' })
+  await expect(scanner).toBeVisible()
+
+  release()
+  await expect(page.locator('.cover img')).toBeAttached()
+  await expect(scanner).toBeVisible()
+  await scanner.getByLabel('Number of the room').fill('12')
+  await scanner.getByRole('button', { name: 'Open' }).click()
+  await expect(page).toHaveURL(/\/prado\/room\/12$/)
+})
+
 test.describe('every artwork of the catalogue', () => {
   for (const artwork of prado.artworks) {
     test(`${artwork.id}: image, credit, licence and sources`, async ({ page }) => {

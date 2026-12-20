@@ -9,7 +9,7 @@ import { prado } from './prado.ts'
 function welcome(hasRoute: boolean): string {
   const { museum } = prado
   const nothing = () => {}
-  const page = <Welcome guide={prado} cover={prado.coverFor('general')} hasRoute={hasRoute} onTour={nothing} onScan={nothing} />
+  const page = <Welcome museum={museum} hasRoute={hasRoute} onTour={nothing} onScan={nothing} />
   return renderToStaticMarkup(
     <CatalogProvider catalog={new JsonCatalogRepository()}>
       <MemoryRouter initialEntries={[`/${museum.id}`]}>
