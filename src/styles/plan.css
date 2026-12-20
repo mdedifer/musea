@@ -44,9 +44,27 @@
   will-change: transform;
 }
 
+/* A label fades in and out. It goes on taking no space only after the fade. */
+.plan-labels > span,
+.plan-room img {
+  transition:
+    opacity 180ms ease-out,
+    visibility 0s linear;
+}
+
 .plan-labels > :not([data-shown]),
-.plan-labels > [data-shown='none'] {
+.plan-labels > [data-shown='none'],
+.plan-room:not([data-shown='full']) img {
+  opacity: 0;
   visibility: hidden;
+  transition-delay: 0s, 180ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plan-labels > span,
+  .plan-room img {
+    transition: none;
+  }
 }
 
 .plan-name {
@@ -59,7 +77,7 @@
 }
 
 .plan-room img {
-  display: none;
+  display: block;
   position: absolute;
   top: var(--picture-y);
   left: var(--picture-x);
@@ -70,10 +88,6 @@
   max-width: none;
   border: 2px solid var(--ink);
   box-shadow: 0 3px 8px rgb(0 0 0 / 0.6);
-}
-
-.plan-room[data-shown='full'] img {
-  display: block;
 }
 
 .plan-room b {

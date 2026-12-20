@@ -6,8 +6,8 @@ import { exitOf, namesOf, type PlanRoom } from '../src/plan/planScene.ts'
 
 const box = (x: number, y: number, width = 10, height = 10): LabelBox => ({ x, y, width, height })
 
-const shown = (labels: Label[]) =>
-  placeLabels(labels).map(({ caption, picture }) => (picture ? 'picture' : caption ? 'words' : 'nothing'))
+const shown = (labels: Label[], isTurning = false) =>
+  placeLabels(labels, isTurning).map(({ caption, picture }) => (picture ? 'picture' : caption ? 'words' : 'nothing'))
 
 describe('labels of the plan', () => {
   it('shows the labels that do not touch', () => {
@@ -30,9 +30,31 @@ describe('labels of the plan', () => {
   })
 
   it('puts the picture on another side when the first one is taken', () => {
-    const pictures = ({ x, y }: LabelBox) => [box(x, y - 30, 10, 30), box(x + 12, y - 20, 10, 30)]
+    const pictures = ({ x, y }: LabelBox) => [box(x, y - 30, 10, 30), box(x + 25, y - 20, 10, 30)]
     const [first] = placeLabels([{ captions: [box(0, 40)], pictures }, { captions: [box(0, 20)] }])
-    expect(first.picture).toEqual(box(12, 20, 10, 30))
+    expect(first.picture).toEqual(box(25, 20, 10, 30))
+  })
+
+  it('keeps a label in its place while it fits, even when a better one is free', () => {
+    const [label] = placeLabels([{ captions: [box(0, 0), box(40, 0)], before: { caption: 1, picture: undefined } }])
+    expect(label.caption).toEqual(box(40, 0))
+    expect(label.chosen).toEqual({ caption: 1, picture: undefined })
+  })
+
+  it('leaves more space around a new label than around one on the screen', () => {
+    const near = () => [{ captions: [box(0, 0)] }, { captions: [box(15, 0)] }]
+    expect(shown(near(), true)).toEqual(['words', 'nothing'])
+    const [first, second] = near()
+    expect(shown([first, { ...second, before: { caption: 0, picture: undefined } }], true)).toEqual(['words', 'words'])
+  })
+
+  it('at rest, shows the same labels after a move as without it', () => {
+    // As after a trip of the camera to the next stop: two numbers that were not on the screen, near others.
+    const labels = [box(0, 0), box(15, 0), box(30, 0), box(0, 15)].map((caption) => ({ captions: [caption] }))
+    const fresh = shown(labels)
+    const after = shown(labels.map((label, index) => (index === 0 ? { ...label, before: { caption: 0, picture: undefined } } : label)))
+    expect(after).toEqual(fresh)
+    expect(fresh).toEqual(['words', 'words', 'words', 'words'])
   })
 
   it('does not draw a label without a place', () => {

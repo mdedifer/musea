@@ -278,6 +278,8 @@ type CameraView = { position: Vector3; target: Vector3 }
 function CameraControls({ scene, outline, bounds, size: planSize, ref, labels }: CameraControlsProps) {
   const controls = useRef<ComponentRef<typeof OrbitControls>>(null)
   const goal = useRef<CameraView>(undefined)
+  /** The fingers of the visitor are on the plan. */
+  const isTurning = useRef(false)
   const camera = useThree((state) => state.camera) as PerspectiveCamera
   const size = useThree((state) => state.size)
   const invalidate = useThree((state) => state.invalidate)
@@ -374,7 +376,7 @@ function CameraControls({ scene, outline, bounds, size: planSize, ref, labels }:
   }, [viewOf, wholeView, firstDirection, walkKey])
 
   useFrame((_, delta) => {
-    layOutLabels(camera, size)
+    layOutLabels(camera, size, invalidate, isTurning.current)
     if (!goal.current) return
     const { position, target } = goal.current
     // Frames on demand: the first one can come after a long pause.
@@ -402,7 +404,14 @@ function CameraControls({ scene, outline, bounds, size: planSize, ref, labels }:
       maxDistance={maxDistance}
       maxPolarAngle={MathUtils.degToRad(68)}
       screenSpacePanning={false}
-      onStart={() => (goal.current = undefined)}
+      onStart={() => {
+        goal.current = undefined
+        isTurning.current = true
+      }}
+      onEnd={() => {
+        isTurning.current = false
+        invalidate()
+      }}
       onChange={() => {
         const { target } = controls.current!
         target.x = MathUtils.clamp(target.x, bounds.minX, bounds.maxX)
