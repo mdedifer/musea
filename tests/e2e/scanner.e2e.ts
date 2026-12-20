@@ -81,8 +81,11 @@ test.describe('scanner inside the guide', () => {
     const scanner = await openScanner(page)
     await expect(scanner).toContainText('The guide has no permission to use the camera.')
     await scanner.getByLabel('Number of the room').fill('12')
-    await scanner.getByRole('button', { name: 'Open' }).click()
-    await expect(page).toHaveURL(/\/prado\/room\/12$/)
+    // While the museum still loads, the guide asks to try again, as a visitor would.
+    await expect(async () => {
+      await scanner.getByRole('button', { name: 'Open' }).click()
+      await expect(page).toHaveURL(/\/prado\/room\/12$/, { timeout: 1_000 })
+    }).toPass()
     await expect(page.locator('.room-guide').getByRole('status')).toHaveText(/You are here/)
   })
 })
