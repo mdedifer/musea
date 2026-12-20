@@ -8,5 +8,10 @@
     "id": "1",
     "level": 1,
     "name": "First floor"
+  },
+  {
+    "id": "2",
+    "level": 2,
+    "name": "Second floor"
   }
 ]

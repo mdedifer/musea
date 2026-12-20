@@ -1,61 +1,771 @@
 [
   {
-    "id": "P001174",
-    "roomId": "12",
-    "artistId": "diego-velazquez",
-    "title": "Las Meninas",
-    "originalTitle": "Las meninas",
-    "kind": "painting",
-    "date": "1656",
-    "medium": "Oil on canvas",
-    "dimensions": "318 × 276 cm",
-    "priority": 1,
-    "minutes": 5,
-    "summary": "A royal portrait that turns the viewer into part of the scene.",
-    "description": "The Infanta Margarita stands at the centre with her maids of honour. Velázquez paints himself at work on the left, and the king and queen appear in the mirror at the back. They stand where you stand now.",
+    "id": "E000028",
+    "roomId": "71",
+    "artistId": "unknown-roman",
+    "title": "Castor and Pollux (San Ildefonso Group)",
+    "originalTitle": "Orestes y Pílades o Grupo de San Ildefonso",
+    "kind": "sculpture",
+    "date": "1st century AD",
+    "medium": "Carrara marble",
+    "dimensions": "161 × 106 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "Two young men in marble, and many theories about their names.",
+    "description": "Two young men lean on each other. They wear crowns of leaves. One holds a torch over a small altar. Beside them stands a little female figure with a round object in her hand. Roman sculptors made this group in the first century. They mixed ideas from several Greek statues, and they did not copy a single one. Who are the two men? Over the centuries people gave them many names. One was Orestes and Pylades, two loyal friends, and the museum plan still uses it. Today most experts see Castor and Pollux, the twins of Greek myth. Now look at the head on the left. It does not belong to this body. A restorer added it in the seventeenth century. It is an ancient portrait of Antinous, the favourite of the emperor Hadrian.",
     "image": {
-      "file": "P001174.jpg",
+      "file": "E000028.jpg",
       "width": 1280,
-      "height": 1473,
-      "alt": "The Infanta Margarita with her maids of honour in a large room, with Velázquez at his easel",
-      "credit": "Wikimedia Commons",
-      "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg"
+      "height": 2021,
+      "alt": "Marble group of two nude young men with leaf crowns who lean on each other beside a small altar and a small female figure",
+      "credit": "Carole Raddato, via Wikimedia Commons",
+      "license": "CC BY-SA 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Grupo_de_Orestes_y_P%C3%ADlades_(Museo_del_Prado).jpg"
     },
     "sources": [
       {
         "label": "Wikidata",
-        "url": "https://www.wikidata.org/wiki/Q208758"
+        "url": "https://www.wikidata.org/wiki/Q1190706"
+      },
+      {
+        "label": "Wikipedia: Castor and Pollux (Prado)",
+        "url": "https://en.wikipedia.org/wiki/Castor_and_Pollux_(Prado)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Ofrenda de Orestes y Pílades",
+        "url": "https://es.wikipedia.org/wiki/Ofrenda_de_Orestes_y_P%C3%ADlades"
       }
     ]
   },
   {
-    "id": "P001670",
-    "roomId": "29",
-    "artistId": "peter-paul-rubens",
-    "title": "The Three Graces",
-    "originalTitle": "Las tres Gracias",
+    "id": "P000749",
+    "roomId": "64",
+    "artistId": "francisco-de-goya",
+    "title": "The Third of May 1808",
+    "originalTitle": "El 3 de mayo en Madrid o «Los fusilamientos»",
     "kind": "painting",
-    "date": "c. 1630-1635",
-    "medium": "Oil on panel",
-    "dimensions": "220.5 × 182 cm",
+    "date": "1814",
+    "medium": "Oil on canvas",
+    "dimensions": "268 × 347 cm",
     "priority": 1,
     "minutes": 5,
-    "summary": "Three goddesses joined in a slow dance.",
-    "description": "Rubens shows the three Graces of classical myth as a circle of arms and glances in front of an open landscape.",
+    "summary": "A firing squad, a lantern and a man in white: war without heroes.",
+    "description": "It is night, some hours after the people of Madrid rose against Napoleon's army. A lantern on the ground lights the scene. On the right, the soldiers form one dark wall. You cannot see their faces. On the left, every prisoner reacts in a different way. One prays. One covers his eyes. The man in the white shirt opens his arms wide. Look at his right hand. It has a mark like the wounds of Christ. At his feet lie those who have already been shot. Goya painted this in 1814, when the French had left Spain. He had proposed the idea to the government himself. There is no glory here, only fear and death. Later, Manet and Picasso learned from this picture.",
     "image": {
-      "file": "P001670.jpg",
+      "file": "P000749.jpg",
       "width": 1280,
-      "height": 1560,
-      "alt": "Three nude women stand in a circle and hold each other, with a landscape behind them",
-      "credit": "Wikimedia Commons",
+      "height": 987,
+      "alt": "At night, a line of soldiers aims rifles at a man in a white shirt with raised arms, among other prisoners and dead bodies",
+      "credit": "Francisco de Goya, via Wikimedia Commons",
       "license": "Public domain",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Three_Graces%2C_by_Peter_Paul_Rubens%2C_from_Prado_in_Google_Earth.jpg"
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Tres_de_Mayo,_by_Francisco_de_Goya,_from_Prado_in_Google_Earth.jpg"
     },
     "sources": [
       {
         "label": "Wikidata",
-        "url": "https://www.wikidata.org/wiki/Q2268524"
+        "url": "https://www.wikidata.org/wiki/Q1091086"
+      },
+      {
+        "label": "Wikipedia: The Third of May 1808",
+        "url": "https://en.wikipedia.org/wiki/The_Third_of_May_1808"
+      },
+      {
+        "label": "Wikipedia (Spanish): El 3 de mayo en Madrid",
+        "url": "https://es.wikipedia.org/wiki/El_3_de_mayo_en_Madrid"
+      }
+    ]
+  },
+  {
+    "id": "P004348",
+    "roomId": "75",
+    "artistId": "antonio-gisbert",
+    "title": "The Execution of Torrijos and his Companions on the Beach at Málaga",
+    "originalTitle": "Fusilamiento de Torrijos y sus compañeros en las playas de Málaga",
+    "kind": "painting",
+    "date": "1888",
+    "medium": "Oil on canvas",
+    "dimensions": "390 × 601 cm",
+    "priority": 3,
+    "minutes": 4,
+    "summary": "A row of men waits for death under a grey sky.",
+    "description": "General Torrijos fought for a freer Spain against the absolute rule of Ferdinand the Seventh. In December 1831 he landed near Málaga with about sixty men. The governor had promised to help him, but it was a trap. They were shot on the beach without a trial. Gisbert painted the scene more than fifty years later, for the government. Torrijos stands in the centre and holds the hands of the men beside him. Walk along the line and look at each face. Some are angry, some are calm, some seem lost. Friars cover the eyes of the prisoners. Behind them the soldiers wait. At the front lie the first dead. The canvas is six metres wide, so the figures are as large as you. You almost stand on the same sand.",
+    "image": {
+      "file": "P004348.jpg",
+      "width": 1280,
+      "height": 834,
+      "alt": "A row of prisoners stands on a grey beach while friars blindfold them, with soldiers behind and dead bodies in front",
+      "credit": "Antonio Gisbert, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fusilamiento_de_Torrijos_(Gisbert).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q19915289"
+      },
+      {
+        "label": "Wikipedia: Execution of Torrijos and his Companions on the Beach at Málaga",
+        "url": "https://en.wikipedia.org/wiki/Execution_of_Torrijos_and_his_Companions_on_the_Beach_at_M%C3%A1laga"
+      },
+      {
+        "label": "Wikipedia (Spanish): Fusilamiento de Torrijos y sus compañeros en las playas de Málaga",
+        "url": "https://es.wikipedia.org/wiki/Fusilamiento_de_Torrijos_y_sus_compa%C3%B1eros_en_las_playas_de_M%C3%A1laga"
+      }
+    ]
+  },
+  {
+    "id": "P000299",
+    "roomId": "49",
+    "artistId": "raphael",
+    "title": "Portrait of a Cardinal",
+    "originalTitle": "El cardenal",
+    "kind": "painting",
+    "date": "1510-1511",
+    "medium": "Oil on panel",
+    "dimensions": "79 × 61 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "A famous face without a name.",
+    "description": "A young cardinal sits against a dark background and looks at you without any hurry. Raphael builds him like a pyramid. The wide red cape is the base, and the pale face is the top. His arm rests on a chair that we cannot see. This calm shape recalls the Mona Lisa. Look at the materials. The red cape shines like heavy silk, and the white sleeve has many soft folds. The contrast of red, white and dark green makes the face very strong. Who is he? Nobody is sure. There are more than ten candidates from the court of Pope Julius the Second. The museum suggests Francesco Alidosi as one of the most likely. Charles the Fourth of Spain bought the picture in Rome when he was still a prince.",
+    "image": {
+      "file": "P000299.jpg",
+      "width": 1280,
+      "height": 1667,
+      "alt": "Half-length portrait of a thin young cardinal with a red cap and a red silk cape against a dark green background",
+      "credit": "Raphael, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rafael_-_Retrato_de_um_Cardeal.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2535563"
+      },
+      {
+        "label": "Wikipedia: Portrait of a Cardinal (Raphael)",
+        "url": "https://en.wikipedia.org/wiki/Portrait_of_a_Cardinal_(Raphael)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Retrato de cardenal (Rafael)",
+        "url": "https://es.wikipedia.org/wiki/Retrato_de_cardenal_(Rafael)"
+      }
+    ]
+  },
+  {
+    "id": "P004625",
+    "roomId": "61B",
+    "artistId": "eduardo-rosales",
+    "title": "Queen Isabella the Catholic Dictating her Will",
+    "originalTitle": "Doña Isabel la Católica dictando su testamento",
+    "kind": "painting",
+    "date": "1864",
+    "medium": "Oil on canvas",
+    "dimensions": "287 × 398 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "A quiet room where a queen gives her last orders.",
+    "description": "Queen Isabella the Catholic is dying. She lies in a large bed under a canopy and dictates her last wishes. A man at a small desk writes them down. Around the bed, the members of the court listen in silence. Look at how the white of the pillows and the sheets draws your eye to her. The rest of the room stays in warm, darker colours. Rosales worked on this canvas for a year and a half. He avoided big gestures. The scene feels calm, sad and real. In 1867 he sent it to the Universal Exhibition in Paris. He was in Rome when a telegram arrived from his friends. The painting had won a gold medal for foreign artists. It became his best-known work.",
+    "image": {
+      "file": "P004625.jpg",
+      "width": 1280,
+      "height": 921,
+      "alt": "A dying queen lies in a canopied bed and dictates to a scribe at a desk while courtiers stand around her",
+      "credit": "Eduardo Rosales, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Do%C3%B1a_Isabel_la_Cat%C3%B3lica_dictando_su_testamento_(Rosales).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3155095"
+      },
+      {
+        "label": "Wikipedia (Spanish): Doña Isabel la Católica dictando su testamento",
+        "url": "https://es.wikipedia.org/wiki/Do%C3%B1a_Isabel_la_Cat%C3%B3lica_dictando_su_testamento"
+      }
+    ]
+  },
+  {
+    "id": "P002179",
+    "roomId": "55B",
+    "artistId": "albrecht-durer",
+    "title": "Self-Portrait at 26",
+    "originalTitle": "Autorretrato",
+    "kind": "painting",
+    "date": "1498",
+    "medium": "Oil on panel",
+    "dimensions": "52 × 41 cm",
+    "priority": 2,
+    "minutes": 3,
+    "summary": "A young painter presents himself as a gentleman.",
+    "description": "Albrecht Dürer is twenty-six years old here, and he wants you to notice it. Look at the long golden curls, the striped hat and the fine shirt with its gold border. He wears soft gloves, not the working clothes of a craftsman. He had just travelled to Italy, and his clothes follow Italian fashion. His look is calm, cool and very sure of itself. Through the window you can see a lake and mountains with snow. They may be a memory of his journey. In Germany at that time, many people still saw painters as simple workers. With this picture Dürer claims a higher place. The city of Nuremberg later gave it to Charles the First of England. In 1654 it came to Philip the Fourth of Spain.",
+    "image": {
+      "file": "P002179.jpg",
+      "width": 1280,
+      "height": 1616,
+      "alt": "A young man with long golden curls, a striped black and white hat and gloves sits by a window with a mountain view",
+      "credit": "Albrecht Dürer, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Selbstportr%C3%A4t,_by_Albrecht_D%C3%BCrer,_from_Prado_in_Google_Earth.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2388965"
+      },
+      {
+        "label": "Wikipedia: Self-Portrait (Dürer, Madrid)",
+        "url": "https://en.wikipedia.org/wiki/Self-Portrait_(D%C3%BCrer,_Madrid)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Autorretrato de Durero (Prado)",
+        "url": "https://es.wikipedia.org/wiki/Autorretrato_de_Durero_(Prado)"
+      }
+    ]
+  },
+  {
+    "id": "P002177",
+    "roomId": "55B",
+    "artistId": "albrecht-durer",
+    "title": "Adam",
+    "originalTitle": "Adán",
+    "kind": "painting",
+    "date": "1507",
+    "medium": "Oil on panel",
+    "dimensions": "209 × 81 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "The first man, as tall as a real person.",
+    "description": "Adam comes out of the dark with his lips open, as if he wanted to speak. In his hand he holds a branch with an apple. Dürer painted him in 1507, when he had just come back from Venice. In Italy he had studied the art of the ancient world and new ways to show the human body. Here he puts those lessons into practice. The figure is life-size. Adam and his partner, Eve, were the first nudes of this size in German painting. They are on two separate panels, so look at them together. Adam turns towards her, and his hair seems to move in the wind. The wood had bent with time. Restorers made it flat again and cleaned the old varnish, and now the colours are clear.",
+    "image": {
+      "file": "P002177.jpg",
+      "width": 1131,
+      "height": 2921,
+      "alt": "Life-size nude Adam with wind-blown hair holds a branch with an apple against a black background",
+      "credit": "Albrecht Dürer, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Adam.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q27697307"
+      },
+      {
+        "label": "Wikipedia: Adam and Eve (Dürer)",
+        "url": "https://en.wikipedia.org/wiki/Adam_and_Eve_(D%C3%BCrer)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Adán y Eva (Durero)",
+        "url": "https://es.wikipedia.org/wiki/Ad%C3%A1n_y_Eva_(Durero)"
+      }
+    ]
+  },
+  {
+    "id": "P002178",
+    "roomId": "55B",
+    "artistId": "albrecht-durer",
+    "title": "Eve",
+    "originalTitle": "Eva",
+    "kind": "painting",
+    "date": "1507",
+    "medium": "Oil on panel",
+    "dimensions": "209 × 80 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "A quiet step towards the apple.",
+    "description": "Eve stands beside the tree, and the serpent brings her the apple. She seems to walk and to stand still at the same time, with one foot behind the other. Look at the small sign that hangs from the branch near her hand. It is in Latin. Dürer writes that he, a German, made this in the year 1507. The panels had a long journey. Swedish soldiers took them in 1648, during the Thirty Years' War, and carried them to Stockholm. Queen Christina of Sweden gave them to Philip the Fourth in 1654. Later, their nudity became a problem. They came to the Prado in 1827, but they stayed out of public view until 1838. Today you can stand in front of them for as long as you like.",
+    "image": {
+      "file": "P002178.jpg",
+      "width": 1175,
+      "height": 2952,
+      "alt": "Life-size nude Eve stands beside a tree and takes an apple from a serpent, with a small written sign on a branch",
+      "credit": "Albrecht Dürer, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Eva.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q27697311"
+      },
+      {
+        "label": "Wikipedia: Adam and Eve (Dürer)",
+        "url": "https://en.wikipedia.org/wiki/Adam_and_Eve_(D%C3%BCrer)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Adán y Eva (Durero)",
+        "url": "https://es.wikipedia.org/wiki/Ad%C3%A1n_y_Eva_(Durero)"
+      }
+    ]
+  },
+  {
+    "id": "P000015",
+    "roomId": "56B",
+    "artistId": "fra-angelico",
+    "title": "The Annunciation",
+    "originalTitle": "La Anunciación",
+    "kind": "painting",
+    "date": "1425-1426",
+    "medium": "Tempera on panel",
+    "dimensions": "162.3 × 191.5 cm",
+    "priority": 2,
+    "minutes": 4,
+    "summary": "A ray of gold crosses the garden and changes the story of the world.",
+    "description": "An angel in pink bows to Mary under a light, open porch. She crosses her hands and accepts his message. Follow the golden ray from the top left corner. It carries a dove, the Holy Spirit, towards her. Now look at the garden on the left. Adam and Eve leave Eden in shame. The painter puts the beginning of sin and its solution in one picture. Every plant in the garden is painted with great care. Look for the red roses, which recall the blood of Christ. Below, five small scenes tell the life of Mary. Fra Angelico was a friar, and he painted this for his own convent in Fiesole, near Florence. It stayed there until 1611, when it was sold and sent to Spain.",
+    "image": {
+      "file": "P000015.jpg",
+      "width": 1121,
+      "height": 1100,
+      "alt": "An angel in pink bows to the Virgin Mary under blue vaults, with Adam and Eve in a garden on the left and five small scenes below",
+      "credit": "Fra Angelico, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fra_Angelico_-_The_Annunciation_-_WGA0454.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2378567"
+      },
+      {
+        "label": "Wikipedia: Annunciation (Fra Angelico, Madrid)",
+        "url": "https://en.wikipedia.org/wiki/Annunciation_(Fra_Angelico,_Madrid)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Anunciación (Fra Angelico, Madrid)",
+        "url": "https://es.wikipedia.org/wiki/Anunciaci%C3%B3n_(Fra_Angelico,_Madrid)"
+      }
+    ]
+  },
+  {
+    "id": "P000248",
+    "roomId": "56B",
+    "artistId": "andrea-mantegna",
+    "title": "The Death of the Virgin",
+    "originalTitle": "El Tránsito de la Virgen",
+    "kind": "painting",
+    "date": "c. 1462",
+    "medium": "Tempera on panel",
+    "dimensions": "54.5 × 42 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "A sacred farewell in front of a real lake in Mantua.",
+    "description": "Mary lies on her bed at the end of her life. The apostles stand around her with candles and sing or pray. Look at the floor first. The pink and white squares lead your eyes to the bed, and then to the window. Mantegna was a master of perspective, and he guides you step by step. Through the window you see a lake with a long bridge. It is not an invented place. It shows the bridge of San Giorgio at Mantua, the city where the painter worked for the Gonzaga family. The panel was once taller. The pillars at the top stop suddenly, as if something were missing. The upper part was probably a scene of Christ with the soul of Mary, which is now in Ferrara.",
+    "image": {
+      "file": "P000248.jpg",
+      "width": 1280,
+      "height": 1547,
+      "alt": "Apostles with candles stand around the bed of the Virgin Mary in a tall room with a window that opens onto a lake and a bridge",
+      "credit": "Andrea Mantegna, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:1462_Mantegna_Der_Tod_Mariens_Museo_del_Prado_anagoria.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q959537"
+      },
+      {
+        "label": "Wikipedia: Death of the Virgin (Mantegna)",
+        "url": "https://en.wikipedia.org/wiki/Death_of_the_Virgin_(Mantegna)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Tránsito de la Virgen (Mantegna)",
+        "url": "https://es.wikipedia.org/wiki/Tr%C3%A1nsito_de_la_Virgen_(Mantegna)"
+      }
+    ]
+  },
+  {
+    "id": "P003092",
+    "roomId": "56B",
+    "artistId": "antonello-da-messina",
+    "title": "The Dead Christ Supported by an Angel",
+    "originalTitle": "Cristo muerto, sostenido por un ángel",
+    "kind": "painting",
+    "date": "1475-1476",
+    "medium": "Mixed technique on panel",
+    "dimensions": "74 × 51 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "The smallest figure in the picture carries the greatest pain.",
+    "description": "Christ is dead, but his face is peaceful. The sorrow is in the angel. He is like a small child, and he cries as he holds the heavy body. Look at the two skins side by side. The angel is pink and warm. Christ is pale. The wound in his side sends a stream of blood down his body. Now look at the landscape. In front there are skulls and a dry tree. They remind us of Calvary, the place of the skull. Further back, the fields are green and a bright city shines in the sun. Death is near, but life waits behind it. This panel was almost unknown until about 1965, when it was found in a private collection in Irún. Then the Prado bought it.",
+    "image": {
+      "file": "P003092.jpg",
+      "width": 1280,
+      "height": 1888,
+      "alt": "A weeping child angel holds the seated dead body of Christ in front of a landscape with skulls, trees and a bright city",
+      "credit": "Antonello da Messina, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cristo_muerto,_sostenido_por_un_%C3%A1ngel_(Antonello_da_Messina).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q16545736"
+      },
+      {
+        "label": "Wikipedia (Spanish): Cristo muerto sostenido por un ángel (Antonello da Messina)",
+        "url": "https://es.wikipedia.org/wiki/Cristo_muerto_sostenido_por_un_%C3%A1ngel_(Antonello_da_Messina)"
+      }
+    ]
+  },
+  {
+    "id": "P001036",
+    "roomId": "55",
+    "artistId": "sofonisba-anguissola",
+    "title": "Philip II",
+    "originalTitle": "Felipe II",
+    "kind": "painting",
+    "date": "1565, changed in 1573",
+    "medium": "Oil on canvas",
+    "dimensions": "88 × 72 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "For a long time, a man got the credit for this portrait.",
+    "description": "One of the most powerful kings of his time looks at you quietly. Philip the Second wears black, with white lace at his neck and wrists. On his chest hangs the Golden Fleece, and in his left hand he holds a rosary. Nothing else tells you that he is a king. The painter was Sofonisba Anguissola, an Italian woman. She came to Spain as a lady of Queen Elisabeth of Valois, and she gave the queen painting lessons. In 1573 she changed some details, probably so that the portrait would match one of the king's fourth wife, Anna. For a long time people said that Sánchez Coello had painted it. Then dark varnish was removed, and her soft, fine touch became visible. In 1989 a scholar confirmed that it was hers.",
+    "image": {
+      "file": "P001036.jpg",
+      "width": 1280,
+      "height": 1575,
+      "alt": "King Philip II in black with a tall black hat, the Golden Fleece on his chest and a rosary in his hand",
+      "credit": "Sofonisba Anguissola, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q23011453"
+      },
+      {
+        "label": "Wikipedia (Spanish): Retrato de Felipe II (Sofonisba Anguissola)",
+        "url": "https://es.wikipedia.org/wiki/Retrato_de_Felipe_II_(Sofonisba_Anguissola)"
+      }
+    ]
+  },
+  {
+    "id": "P001137",
+    "roomId": "55",
+    "artistId": "alonso-sanchez-coello",
+    "title": "The Infanta Isabella Clara Eugenia",
+    "originalTitle": "La infanta Isabel Clara Eugenia",
+    "kind": "painting",
+    "date": "1579",
+    "medium": "Oil on canvas",
+    "dimensions": "116 × 102 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "Thirteen years old, and already a public figure.",
+    "description": "Isabella Clara Eugenia was the favourite daughter of Philip the Second. Here she is thirteen. She stands very straight, with one arm on the back of a chair and a handkerchief in her other hand. Her white silk dress is covered with gold and precious stones. Look at the pearls in her hair and the three rings on her hand. Sánchez Coello paints every material with patience. He had studied the portraits of Antonis Mor and the paintings of Titian. Her face is different from all that detail. She looks at us, but she tells us nothing. That distance was part of a royal portrait. Years later she governed the Low Countries. Other court painters followed this kind of portrait for a long time, until Velázquez.",
+    "image": {
+      "file": "P001137.jpg",
+      "width": 1280,
+      "height": 1472,
+      "alt": "A girl in a white silk dress with gold and jewels stands with one arm on a red chair and a handkerchief in her hand",
+      "credit": "Alonso Sánchez Coello, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alonso_S%C3%A1nchez_Coello_001.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q6106782"
+      },
+      {
+        "label": "Wikipedia (Spanish): Retrato de la infanta Isabel Clara Eugenia",
+        "url": "https://es.wikipedia.org/wiki/Retrato_de_la_infanta_Isabel_Clara_Eugenia"
+      }
+    ]
+  },
+  {
+    "id": "P000415",
+    "roomId": "56",
+    "artistId": "titian",
+    "title": "The Empress Isabella of Portugal",
+    "originalTitle": "La emperatriz Isabel de Portugal",
+    "kind": "painting",
+    "date": "1548",
+    "medium": "Oil on canvas",
+    "dimensions": "117 × 98 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "A portrait of love, made after her death.",
+    "description": "Isabella of Portugal was the wife of the emperor Charles the Fifth. She died in 1539, and Titian painted this portrait after that. He had only a picture by another artist to work from. Look at what he did with it. She sits beside a window, with an open book in her hand. Her dress is red and gold, and the pearls shine on her chest. Outside, the mountains are blue and cool. Her eyes do not meet ours. She looks far away, as if she belonged to another place. The emperor first saw the portrait in 1545 and asked for some changes, and in 1548 Titian worked on it again. Charles loved this picture. He took it on his travels, and it went with him to his last home, at Yuste.",
+    "image": {
+      "file": "P000415.jpg",
+      "width": 1280,
+      "height": 1551,
+      "alt": "A pale woman in a red and gold dress with pearls sits by a window with a mountain view and holds a small book",
+      "credit": "Titian, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Isabella_of_Portugal_by_Titian.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q7232280"
+      },
+      {
+        "label": "Wikipedia: Portrait of Isabella of Portugal (Titian)",
+        "url": "https://en.wikipedia.org/wiki/Portrait_of_Isabella_of_Portugal_(Titian)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Retrato de Isabel de Portugal (Tiziano)",
+        "url": "https://es.wikipedia.org/wiki/Retrato_de_Isabel_de_Portugal_(Tiziano)"
+      }
+    ]
+  },
+  {
+    "id": "P001541",
+    "roomId": "56",
+    "artistId": "jan-sanders-van-hemessen",
+    "title": "The Surgeon",
+    "originalTitle": "El cirujano",
+    "kind": "painting",
+    "date": "1550-1555",
+    "medium": "Oil on panel",
+    "dimensions": "100 × 141 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "Never trust a smiling man with a knife.",
+    "description": "A man cries out while another man cuts his forehead. The surgeon smiles. He is taking out the stone of madness. In the Middle Ages, some people believed that madness came from stones inside the head. Cheats and barber surgeons used this belief to earn money. Hemessen paints the scene with dark humour. Look at the hands first. They hold, push and cut. Then look at the faces, so close to us that we almost stand in the crowd. The man on the right lifts his arms and turns up his eyes. Behind them, life in the town goes on as usual. The painting was in the palace of El Pardo in 1614, in the collection of the Spanish kings. Would you sit in that chair?",
+    "image": {
+      "file": "P001541.jpg",
+      "width": 1280,
+      "height": 897,
+      "alt": "A smiling man in a red hat cuts the forehead of a patient who cries out while other people watch and help",
+      "credit": "Jan Sanders van Hemessen, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hemessen-cirujano-prado.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q5853603"
+      },
+      {
+        "label": "Wikipedia: The Surgeon (painting)",
+        "url": "https://en.wikipedia.org/wiki/The_Surgeon_(painting)"
+      },
+      {
+        "label": "Wikipedia (Spanish): El cirujano (Jan Sanders van Hemessen)",
+        "url": "https://es.wikipedia.org/wiki/El_cirujano_(Jan_Sanders_van_Hemessen)"
+      }
+    ]
+  },
+  {
+    "id": "P002108",
+    "roomId": "56",
+    "artistId": "antonis-mor",
+    "title": "Mary Tudor, Queen of England",
+    "originalTitle": "María Tudor, reina de Inglaterra",
+    "kind": "painting",
+    "date": "1554",
+    "medium": "Oil on panel",
+    "dimensions": "109 × 84 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "A queen with a rose and a very steady look.",
+    "description": "Mary Tudor was queen of England, and she married Philip, the future king of Spain. It was a marriage of politics. Her husband's father, the emperor Charles the Fifth, ordered this portrait from Antonis Mor. She sits upright in a red chair and looks at us without a smile. In her hand she holds a red rose, a symbol of her family. Look at the jewel on her chest, with a square diamond and a large pearl. For a long time people thought that it was a gift from Philip. New research says that it already belonged to the Tudors. Her coat was once purple. The blue in the paint has changed with time, and now it looks brown. The marriage lasted only four years, until her death.",
+    "image": {
+      "file": "P002108.jpg",
+      "width": 1280,
+      "height": 1700,
+      "alt": "Queen Mary Tudor sits in a red armchair in a dark coat, with a red rose in her hand and a large jewel on her chest",
+      "credit": "Antonis Mor, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anthonis_Mor_001.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q6106764"
+      },
+      {
+        "label": "Wikipedia (Spanish): Retrato de María Tudor",
+        "url": "https://es.wikipedia.org/wiki/Retrato_de_Mar%C3%ADa_Tudor"
+      }
+    ]
+  },
+  {
+    "id": "P002825",
+    "roomId": "58",
+    "artistId": "rogier-van-der-weyden",
+    "title": "The Descent from the Cross",
+    "originalTitle": "El Descendimiento",
+    "kind": "painting",
+    "date": "Before 1443",
+    "medium": "Oil on panel",
+    "dimensions": "204.5 × 261.5 cm",
+    "priority": 1,
+    "minutes": 5,
+    "summary": "Grief in a narrow golden box, and a mother who falls like her son.",
+    "description": "The body of Christ comes down from the cross. Two men hold him: Joseph of Arimathea and Nicodemus. Below, Mary faints. Compare the two bodies. Her arms and her fall repeat the shape of her son. The painter makes her pain visible without a word. Now look closely at the faces. The tears look like small pearls. The figures seem to stand in a narrow gilded box, almost like painted sculpture. The archers' guild of Leuven ordered this work for its chapel. Christ's curved body may recall a crossbow, the weapon of the guild. Rogier van der Weyden was near the start of his career, and this picture made his name. It was copied again and again for two centuries.",
+    "image": {
+      "file": "P002825.jpg",
+      "width": 1280,
+      "height": 993,
+      "alt": "The dead body of Christ is lowered from the cross by a group of mourners while the Virgin Mary faints in a blue dress",
+      "credit": "Rogier van der Weyden, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Descendimiento,_by_Rogier_van_der_Weyden,_from_Prado_in_Google_Earth.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q568847"
+      },
+      {
+        "label": "Wikipedia: The Descent from the Cross (van der Weyden)",
+        "url": "https://en.wikipedia.org/wiki/The_Descent_from_the_Cross_(van_der_Weyden)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Descendimiento de la cruz (Rogier van der Weyden)",
+        "url": "https://es.wikipedia.org/wiki/Descendimiento_de_la_cruz_(Rogier_van_der_Weyden)"
+      }
+    ]
+  },
+  {
+    "id": "P000864",
+    "roomId": "62A",
+    "artistId": "vicente-lopez",
+    "title": "The Painter Francisco de Goya",
+    "originalTitle": "El pintor Francisco de Goya",
+    "kind": "painting",
+    "date": "1826",
+    "medium": "Oil on canvas",
+    "dimensions": "100 × 78 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "Goya at eighty, with the brushes still in his hand.",
+    "description": "This is Goya, but he is not the painter this time. He is the model. In 1826 he was eighty years old and lived in France, far from the court. That year he made a trip to Madrid, from May to July. Vicente López, the court painter of Ferdinand the Seventh, used the chance to paint him. Look at the face. The mouth is firm, the hair is grey and the eyes are still sharp. He holds his brushes and his palette, and he seems ready to begin again. The grey coat and the green background are simple. They leave all the attention to the head. Next to him there is an easel with a few words on it. López wrote there that the picture was for his friend Goya.",
+    "image": {
+      "file": "P000864.jpg",
+      "width": 1280,
+      "height": 1579,
+      "alt": "The old painter Goya in a grey coat sits with brushes and a palette in his hands against a green background",
+      "credit": "Vicente López, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vicente_L%C3%B3pez_Porta%C3%B1a_-_el_pintor_Francisco_de_Goya.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q6106800"
+      },
+      {
+        "label": "Wikipedia (Spanish): El pintor Francisco de Goya",
+        "url": "https://es.wikipedia.org/wiki/El_pintor_Francisco_de_Goya"
+      }
+    ]
+  },
+  {
+    "id": "P004648",
+    "roomId": "60A",
+    "artistId": "joaquin-sorolla",
+    "title": "Boys on the Beach",
+    "originalTitle": "Chicos en la playa",
+    "kind": "painting",
+    "date": "1909",
+    "medium": "Oil on canvas",
+    "dimensions": "118 × 185 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "Three boys, wet sand and the light of the sea.",
+    "description": "Three boys lie on the wet sand, just where the waves end. They are naked, as children used to swim at that time. The one nearest to us is blond, and he looks towards his friends. One of them smiles back at him. The third does not notice. Sorolla was not interested in a big story. He painted light. Look at the water: it is full of violet, blue and brown. Look at the reflections below the bodies. Then compare the boys. The blond one has clear outlines. The other two seem to sink into the sand, and their edges become soft. Sorolla painted this in 1909 and later gave it to the Museum of Modern Art in Madrid. From there it came to the Prado.",
+    "image": {
+      "file": "P004648.jpg",
+      "width": 1280,
+      "height": 779,
+      "alt": "Three naked boys lie face down on wet sand at the edge of the sea in bright sunlight",
+      "credit": "Joaquín Sorolla, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Chicos_en_la_playa,_por_Joaqu%C3%ADn_Sorolla.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q6043567"
+      },
+      {
+        "label": "Wikipedia (Spanish): Chicos en la playa",
+        "url": "https://es.wikipedia.org/wiki/Chicos_en_la_playa"
+      }
+    ]
+  },
+  {
+    "id": "P001393",
+    "roomId": "55A",
+    "artistId": "pieter-bruegel-the-elder",
+    "title": "The Triumph of Death",
+    "originalTitle": "El triunfo de la Muerte",
+    "kind": "painting",
+    "date": "c. 1562",
+    "medium": "Oil on panel",
+    "dimensions": "117 × 162 cm",
+    "priority": 2,
+    "minutes": 5,
+    "summary": "An army of skeletons against everyone, rich or poor.",
+    "description": "Nobody wins in this picture. An army of skeletons crosses a burnt land, and the living cannot stop it. Fires burn far away and ships sink in the sea. Begin at the bottom left. A king in armour falls, and a skeleton takes his gold. Near him, another skeleton helps a cardinal to his end. A hungry dog comes close to a dead child. Then move to the right, where people run into a great box marked with crosses. It is a trap. In the bottom corner, two lovers still make music and do not see what happens behind them. Bruegel mixes peasants, soldiers, nobles and kings. His message is simple: death treats all of them the same. Look for the cart full of skulls, and for the bells in the top left corner.",
+    "image": {
+      "file": "P001393.jpg",
+      "width": 1280,
+      "height": 913,
+      "alt": "A burnt landscape where an army of skeletons attacks people of every class, with fires, carts and dead bodies",
+      "credit": "Pieter Bruegel the Elder, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Triumph_of_Death_by_Pieter_Bruegel_the_Elder.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q644856"
+      },
+      {
+        "label": "Wikipedia: The Triumph of Death",
+        "url": "https://en.wikipedia.org/wiki/The_Triumph_of_Death"
+      },
+      {
+        "label": "Wikipedia (Spanish): El triunfo de la Muerte",
+        "url": "https://es.wikipedia.org/wiki/El_triunfo_de_la_Muerte"
+      }
+    ]
+  },
+  {
+    "id": "P001616",
+    "roomId": "55A",
+    "artistId": "joachim-patinir",
+    "title": "Landscape with Charon Crossing the Styx",
+    "originalTitle": "El paso de la laguna Estigia",
+    "kind": "painting",
+    "date": "1520-1524",
+    "medium": "Oil on panel",
+    "dimensions": "64 × 103 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "One small boat, two shores and a choice that lasts for ever.",
+    "description": "A wide river divides the picture in two. In the middle, Charon rows his boat. In Greek and Roman myth he carries the souls of the dead. His passenger is very small, but the whole painting depends on him. He must choose. On the left is paradise, with clear water, angels and gentle hills. On the right is hell. Look for the three-headed dog, Cerberus, at the gate, and for the fires behind. An angel on the left shore calls the soul. But the soul looks to the right, where the way seems easier. Patinir mixes an ancient story with Christian ideas of heaven and hell. He also makes nature the real star. Enjoy the deep blue and green of the distance. Hell has some echoes of Bosch.",
+    "image": {
+      "file": "P001616.jpg",
+      "width": 1280,
+      "height": 792,
+      "alt": "A boat with Charon and a soul crosses a wide blue river between a green paradise on the left and a burning hell on the right",
+      "credit": "Joachim Patinir, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Crossing_the_River_Styx.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3897210"
+      },
+      {
+        "label": "Wikipedia: Landscape with Charon Crossing the Styx",
+        "url": "https://en.wikipedia.org/wiki/Landscape_with_Charon_Crossing_the_Styx"
+      },
+      {
+        "label": "Wikipedia (Spanish): El paso de la laguna Estigia",
+        "url": "https://es.wikipedia.org/wiki/El_paso_de_la_laguna_Estigia"
       }
     ]
   },
@@ -67,18 +777,18 @@
     "originalTitle": "Tríptico del jardín de las delicias",
     "kind": "painting",
     "date": "1490-1500",
-    "medium": "Oil on oak panel",
+    "medium": "Oil on panel",
     "dimensions": "205.5 × 384.9 cm",
     "priority": 1,
-    "minutes": 5,
-    "summary": "A triptych that goes from paradise to hell.",
-    "description": "Three panels show Eden on the left, a garden of pleasures in the centre and hell on the right. Dozens of small scenes reward a slow look.",
+    "minutes": 6,
+    "summary": "A triptych that travels from Eden to hell, one tiny scene at a time.",
+    "description": "Read it from left to right. The left panel is Eden, with Adam, Eve and some animals that few Europeans had seen, such as a giraffe and an elephant. The centre is a crowded garden. Naked figures ride animals, hide inside fruit and share giant strawberries. Birds swim and fish walk on land. The right panel is hell, dark and full of fire. Look there for the Tree-Man, with his hollow body and his face turned back. What does it all mean? Scholars still disagree. Some see a warning about temptation. Others see a lost paradise. When the side panels close, the outside shows the world in grey and green, on the third day of creation. Choose one small corner and stay with it for a minute.",
     "image": {
       "file": "P002823.jpg",
       "width": 1280,
       "height": 722,
-      "alt": "Triptych with paradise, a garden full of nude figures and giant fruit, and a dark hell",
-      "credit": "Wikimedia Commons",
+      "alt": "Triptych with Eden on the left, a garden full of nude figures and giant fruit in the centre, and a dark hell on the right",
+      "credit": "Hieronymus Bosch, via Wikimedia Commons",
       "license": "Public domain",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution_2.jpg"
     },
@@ -86,6 +796,1822 @@
       {
         "label": "Wikidata",
         "url": "https://www.wikidata.org/wiki/Q321303"
+      },
+      {
+        "label": "Wikipedia: The Garden of Earthly Delights",
+        "url": "https://en.wikipedia.org/wiki/The_Garden_of_Earthly_Delights"
+      },
+      {
+        "label": "Wikipedia (Spanish): El jardín de las delicias",
+        "url": "https://es.wikipedia.org/wiki/El_jard%C3%ADn_de_las_delicias"
+      }
+    ]
+  },
+  {
+    "id": "P001557",
+    "roomId": "58A",
+    "artistId": "hans-memling",
+    "title": "Triptych of the Adoration of the Magi",
+    "originalTitle": "Tríptico de la Adoración de los Magos",
+    "kind": "painting",
+    "date": "1470-1472",
+    "medium": "Oil on panel",
+    "dimensions": "95 × 271 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "Three kings, three panels and a room full of silence.",
+    "description": "Three scenes tell the first days of Jesus. On the left is his birth. In the centre, the three kings bring their gifts. On the right, Mary and Joseph present the child in the temple. Look at the old king who kneels in the middle. He has put his red hat on the floor, as a sign of respect. The youngest king comes in from the right with his hat in his hand. He is Balthasar. This is one of the early pictures that show him as a Black man. Then look through the windows behind them. There is a street with people. Memling learned from the work of Rogier van der Weyden, and you can feel it in the calm, clear figures. The triptych was once in the palace chapel of Charles the Fifth at Aranjuez.",
+    "image": {
+      "file": "P001557.jpg",
+      "width": 1280,
+      "height": 426,
+      "alt": "Triptych with the Nativity, the three kings before the Virgin and Child, and the Presentation in the Temple",
+      "credit": "Hans Memling, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Memling_-_Adoration_of_the_Magi_Triptych.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q14858463"
+      },
+      {
+        "label": "Wikipedia: Adoration of the Magi (Memling)",
+        "url": "https://en.wikipedia.org/wiki/Adoration_of_the_Magi_(Memling)"
+      },
+      {
+        "label": "Wikipedia (Spanish): La Adoración de los Magos (Memling)",
+        "url": "https://es.wikipedia.org/wiki/La_Adoraci%C3%B3n_de_los_Magos_(Memling)"
+      }
+    ]
+  },
+  {
+    "id": "P001323",
+    "roomId": "51A",
+    "artistId": "bartolome-bermejo",
+    "title": "Saint Dominic of Silos Enthroned as a Bishop",
+    "originalTitle": "Santo Domingo de Silos entronizado como obispo",
+    "kind": "painting",
+    "date": "1474-1477",
+    "medium": "Oil on panel",
+    "dimensions": "242 × 130 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "A saint of flesh and blood on a throne of gold.",
+    "description": "Everything around this man is gold, but his face is completely human. Look at the lines around his mouth and his tired, serious eyes. He is Saint Dominic, the abbot who gave his name to the monastery of Silos, in the north of Spain. He sits very still, with a book in his hands, and faces you directly. His cope is covered with figures of saints. On his head he wears a mitre with precious stones. The throne has small figures too. They represent the seven virtues. Bermejo joined two traditions in this panel. The gold belongs to medieval Spanish altars. The realism of the face comes from Flanders. The work was ordered in 1474 for the town of Daroca, in Aragon. It was the centre of a large altarpiece. Another painter, Martín Bernat, finished the side panels.",
+    "image": {
+      "file": "P001323.jpg",
+      "width": 1026,
+      "height": 1864,
+      "alt": "A bishop in a gold cope and a mitre sits facing the front on a tall Gothic gold throne with a book in his hands",
+      "credit": "Bartolomé Bermejo, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Santo_Domingo_de_Silos_entronizado_como_obispo,_por_Bartolom%C3%A9_Bermejo.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q9074362"
+      },
+      {
+        "label": "Wikipedia (Spanish): Santo Domingo de Silos (Bartolomé Bermejo)",
+        "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_Silos_(Bartolom%C3%A9_Bermejo)"
+      }
+    ]
+  },
+  {
+    "id": "P001260",
+    "roomId": "51A",
+    "artistId": "unknown",
+    "title": "The Virgin of the Catholic Monarchs",
+    "originalTitle": "La Virgen de los Reyes Católicos",
+    "kind": "painting",
+    "date": "1491-1493",
+    "medium": "Mixed technique on panel",
+    "dimensions": "123 × 112 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "The most powerful couple in Spain, on their knees.",
+    "description": "Mary sits on a high throne with her child. Below her, a king and a queen pray. They are Ferdinand and Isabella, the Catholic Monarchs. Their son Juan kneels on one side, and a daughter, probably Isabella, kneels on the other. Two saints stand beside the throne in black and white. The one with a small building in his hand is Thomas Aquinas. It is a model of his monastery in Ávila, where this picture hung. The other is Dominic, with a white lily. Now find the friar near the king. He is Tomás de Torquemada, the head of the Inquisition in Castile. The landscape in the windows follows the fashion of Flanders. We do not know the name of the painter. More than one artist may have worked on it.",
+    "image": {
+      "file": "P001260.jpg",
+      "width": 1280,
+      "height": 1409,
+      "alt": "The Virgin and Child on a throne with two saints, and King Ferdinand and Queen Isabella with two children in prayer below",
+      "credit": "Unknown artist, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Virgen_de_los_Reyes_Cat%C3%B3licos.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q5989563"
+      },
+      {
+        "label": "Wikipedia (Spanish): La Virgen de los Reyes Católicos",
+        "url": "https://es.wikipedia.org/wiki/La_Virgen_de_los_Reyes_Cat%C3%B3licos"
+      }
+    ]
+  },
+  {
+    "id": "P000742",
+    "roomId": "38",
+    "artistId": "francisco-de-goya",
+    "title": "The Naked Maja",
+    "originalTitle": "La maja desnuda",
+    "kind": "painting",
+    "date": "1795-1800",
+    "medium": "Oil on canvas",
+    "dimensions": "98 × 191 cm",
+    "priority": 2,
+    "minutes": 3,
+    "summary": "A real woman, not a goddess, who looks straight back at you.",
+    "description": "She lies on white sheets and pillows, with her arms behind her head. Look at her eyes first. She does not look away, and she does not pretend to be Venus. That was new and bold in Spain. Goya also painted the same woman in the same pose with her clothes on. That picture is The Clothed Maja. We do not know who she was. The first record of the paintings is from 1800, in the house of Manuel Godoy, the powerful minister of Charles the Fourth. He kept them in a private room with other nudes. In 1808 the Inquisition found them there and began to ask questions. Compare the cool white of the cloth with the warm light of the skin.",
+    "image": {
+      "file": "P000742.jpg",
+      "width": 1280,
+      "height": 649,
+      "alt": "A nude woman lies on white pillows and a green couch with her arms behind her head and looks at the viewer",
+      "credit": "Francisco de Goya, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maja_desnuda_(museo_del_Prado).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q152867"
+      },
+      {
+        "label": "Wikipedia: La maja desnuda",
+        "url": "https://en.wikipedia.org/wiki/La_maja_desnuda"
+      },
+      {
+        "label": "Wikipedia (Spanish): La maja desnuda",
+        "url": "https://es.wikipedia.org/wiki/La_maja_desnuda"
+      }
+    ]
+  },
+  {
+    "id": "P000418",
+    "roomId": "42",
+    "artistId": "titian",
+    "title": "The Bacchanal of the Andrians",
+    "originalTitle": "La bacanal de los andrios",
+    "kind": "painting",
+    "date": "1523-1526",
+    "medium": "Oil on canvas",
+    "dimensions": "175 × 193 cm",
+    "priority": 3,
+    "minutes": 4,
+    "summary": "An island party where the wine never stops.",
+    "description": "Welcome to the island of Andros, where a river of wine runs through the grass. The people drink, sing, dance and fall asleep. Follow the wine. A man lifts a glass jug against the sky. Another pours wine into a plate. On the left, a heavy man drinks straight from a jug. Now look at the sheet of music on the ground. Its French words say: who drinks and does not drink again, does not know what drinking is. Where is Bacchus, the god of wine? Perhaps he is on the ship that sails away in the distance. At the front on the right, a nude woman sleeps with one arm behind her head. Titian made this for the Duke of Ferrara. Rubens admired it so much that he copied it.",
+    "image": {
+      "file": "P000418.jpg",
+      "width": 1280,
+      "height": 1158,
+      "alt": "Men and women drink, dance and sleep in a green landscape by the sea, with a nude woman asleep at the lower right",
+      "credit": "Titian, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bacanal_de_los_andrios.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3632485"
+      },
+      {
+        "label": "Wikipedia: The Bacchanal of the Andrians",
+        "url": "https://en.wikipedia.org/wiki/The_Bacchanal_of_the_Andrians"
+      },
+      {
+        "label": "Wikipedia (Spanish): La bacanal de los andrios",
+        "url": "https://es.wikipedia.org/wiki/La_bacanal_de_los_andrios"
+      }
+    ]
+  },
+  {
+    "id": "P000363",
+    "roomId": "23",
+    "artistId": "giovanni-battista-tiepolo",
+    "title": "The Immaculate Conception",
+    "originalTitle": "La Inmaculada Concepción",
+    "kind": "painting",
+    "date": "1767-1769",
+    "medium": "Oil on canvas",
+    "dimensions": "281 × 155 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "Mary floats in the sky, calm and tall, above a defeated snake.",
+    "description": "Mary stands on a globe among clouds, and a circle of stars surrounds her head. She does not look at us. Her eyes go down, and her hands come together in prayer. The painting is about a Catholic belief: Mary was conceived without original sin. Each object helps to explain it. The dove above her is the Holy Spirit. The snake under her foot is the devil, and she has won. The lilies and the rose speak of purity and love. Look at the angels who turn and play around her. Tiepolo came from Venice to work for Charles the Third. The king ordered this and six more altarpieces for a church in Aranjuez. They did not stay there long. Soon the paintings of Mengs, in a cooler style, took their place.",
+    "image": {
+      "file": "P000363.jpg",
+      "width": 1280,
+      "height": 2352,
+      "alt": "The Virgin Mary in white and blue stands on a globe with a snake under her foot, with angels and a white dove around her",
+      "credit": "Giovanni Battista Tiepolo, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Immaculate_Conception,_by_Giovanni_Battista_Tiepolo,_from_Prado_in_Google_Earth.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q5916308"
+      },
+      {
+        "label": "Wikipedia: The Immaculate Conception (Tiepolo)",
+        "url": "https://en.wikipedia.org/wiki/The_Immaculate_Conception_(Tiepolo)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Inmaculada Concepción (Tiepolo)",
+        "url": "https://es.wikipedia.org/wiki/Inmaculada_Concepci%C3%B3n_(Tiepolo)"
+      }
+    ]
+  },
+  {
+    "id": "P000065",
+    "roomId": "6",
+    "artistId": "caravaggio",
+    "title": "David and Goliath",
+    "originalTitle": "David vencedor de Goliat",
+    "kind": "painting",
+    "date": "c. 1600",
+    "medium": "Oil on canvas",
+    "dimensions": "110.4 × 91.3 cm",
+    "priority": 2,
+    "minutes": 3,
+    "summary": "The victory is over, and nobody is cheering.",
+    "description": "David is only a boy. He kneels on the body of the giant and ties his hair with a cord. He works quietly, and you can hardly see his face. Caravaggio lets the light fall on an arm, a leg and the head of Goliath. Everything else stays in the dark. There are no soldiers and no trumpets. Look at the wound on the giant's forehead. That is where the stone hit him. At first Caravaggio painted Goliath with an open mouth and wild eyes. Then he changed his mind and made the scene calmer. The drama moved from the dead giant to the quiet boy. The picture came to Spain soon after it was painted. Artists copied it often, and its strong light and shadow left a deep mark here.",
+    "image": {
+      "file": "P000065.jpg",
+      "width": 1280,
+      "height": 1444,
+      "alt": "The boy David bends over the severed head of Goliath and ties its hair, lit against a black background",
+      "credit": "Caravaggio, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:David_and_Goliath_by_Caravaggio.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2270955"
+      },
+      {
+        "label": "Wikipedia: David and Goliath (Caravaggio)",
+        "url": "https://en.wikipedia.org/wiki/David_and_Goliath_(Caravaggio)"
+      },
+      {
+        "label": "Wikipedia (Spanish): David vencedor de Goliat (Caravaggio)",
+        "url": "https://es.wikipedia.org/wiki/David_vencedor_de_Goliat_(Caravaggio)"
+      }
+    ]
+  },
+  {
+    "id": "P002313",
+    "roomId": "3",
+    "artistId": "nicolas-poussin",
+    "title": "Parnassus",
+    "originalTitle": "El Parnaso",
+    "kind": "painting",
+    "date": "1630-1633",
+    "medium": "Oil on canvas",
+    "dimensions": "145 × 197 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "The god of the arts receives a new guest.",
+    "description": "We are on Mount Parnassus, the home of poetry. Apollo sits among the trees, and the nine Muses stand around him. In front of him a poet kneels and receives a crown of laurel. It may be Homer, or it may be Marino, an Italian poet who helped Poussin in Rome. Other poets already wear their crowns and wait on both sides. At the centre a nude woman lies beside the water. She is not a Muse. She is the Castalian spring, and those who drink from her water find ideas. Small boys fly above with more crowns. Poussin took the idea from a famous fresco by Raphael in the Vatican. Everything has its place here. Compare the order on the two sides of the picture.",
+    "image": {
+      "file": "P002313.jpg",
+      "width": 1280,
+      "height": 947,
+      "alt": "Apollo, the Muses and crowned poets gather in a wood around a nude woman who lies beside a spring",
+      "credit": "Nicolas Poussin, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Parnaso_(Poussin).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q14914880"
+      },
+      {
+        "label": "Wikipedia: Parnassus (Poussin)",
+        "url": "https://en.wikipedia.org/wiki/Parnassus_(Poussin)"
+      },
+      {
+        "label": "Wikipedia (Spanish): El Parnaso (Poussin)",
+        "url": "https://es.wikipedia.org/wiki/El_Parnaso_(Poussin)"
+      }
+    ]
+  },
+  {
+    "id": "P002254",
+    "roomId": "2",
+    "artistId": "claude-lorrain",
+    "title": "Landscape with the Embarkation of Saint Paula at Ostia",
+    "originalTitle": "El embarco de santa Paula Romana",
+    "kind": "painting",
+    "date": "1639-1640",
+    "medium": "Oil on canvas",
+    "dimensions": "211 × 145 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "A saint says goodbye, but the sun steals the scene.",
+    "description": "Let your eyes go straight to the light. The sun is low over the sea, and it turns the air into gold. This light is typical of Claude Lorrain. The tall buildings on both sides work like the scenery of a theatre. They lead you towards the horizon. Now come back to the small people at the front. Saint Paula says goodbye to her children. She leaves the Roman port of Ostia and sails to the Holy Land. The buildings are not Roman, though. They look like the Renaissance. The story seems to be an excuse to paint the landscape. Philip the Fourth ordered this canvas for his palace in Madrid, the Buen Retiro. It shows the sunrise. Its partner, also in the Prado, shows the end of the day.",
+    "image": {
+      "file": "P002254.jpg",
+      "width": 1280,
+      "height": 1891,
+      "alt": "A seaport at sunrise between tall buildings, with small figures who say goodbye beside the water",
+      "credit": "Claude Lorrain, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paisaje_con_el_embarco_en_Ostia_de_Santa_Paula_Romana_(Gell%C3%A9e).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q6057325"
+      },
+      {
+        "label": "Wikipedia: Landscape with St Paula of Rome Embarking at Ostia",
+        "url": "https://en.wikipedia.org/wiki/Landscape_with_St_Paula_of_Rome_Embarking_at_Ostia"
+      },
+      {
+        "label": "Wikipedia (Spanish): Paisaje con el embarque en Ostia de Santa Paula Romana",
+        "url": "https://es.wikipedia.org/wiki/Paisaje_con_el_embarque_en_Ostia_de_Santa_Paula_Romana"
+      }
+    ]
+  },
+  {
+    "id": "P000726",
+    "roomId": "32",
+    "artistId": "francisco-de-goya",
+    "title": "The Family of Charles IV",
+    "originalTitle": "La familia de Carlos IV",
+    "kind": "painting",
+    "date": "1800-1801",
+    "medium": "Oil on canvas",
+    "dimensions": "280 × 336 cm",
+    "priority": 2,
+    "minutes": 5,
+    "summary": "A royal family poses in silk and medals, and the painter watches from the shadow.",
+    "description": "Goya had just become First Court Painter, the top post for an artist in Spain. This was his great royal portrait. The queen, Maria Luisa, stands in the centre and holds the hand of her youngest son. The king, Charles the Fourth, stands to her right as you look. On the left, in blue, is the future Ferdinand the Seventh. Now look for the woman who turns her head away. She may stand for his future wife, who had not yet married him. In the shadow on the left you can find Goya at his easel. He is thinking of Las Meninas. But there is no story here: they simply pose. Some people have called the picture a cruel joke. The critic Robert Hughes disagreed. For him it was close to flattery.",
+    "image": {
+      "file": "P000726.jpg",
+      "width": 1280,
+      "height": 1068,
+      "alt": "The Spanish royal family in silk, sashes and medals stands in a row in a palace room, with Goya in the shadow at the left",
+      "credit": "Francisco de Goya, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_familia_de_Carlos_IV,_por_Francisco_de_Goya.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q920030"
+      },
+      {
+        "label": "Wikipedia: Charles IV of Spain and His Family",
+        "url": "https://en.wikipedia.org/wiki/Charles_IV_of_Spain_and_His_Family"
+      },
+      {
+        "label": "Wikipedia (Spanish): La familia de Carlos IV",
+        "url": "https://es.wikipedia.org/wiki/La_familia_de_Carlos_IV"
+      }
+    ]
+  },
+  {
+    "id": "P001670",
+    "roomId": "29",
+    "artistId": "peter-paul-rubens",
+    "title": "The Three Graces",
+    "originalTitle": "Las tres Gracias",
+    "kind": "painting",
+    "date": "1630-1635",
+    "medium": "Oil on panel",
+    "dimensions": "220.5 × 182 cm",
+    "priority": 2,
+    "minutes": 4,
+    "summary": "Three sisters joined by arms, glances and one thin veil.",
+    "description": "The three Graces were daughters of Zeus and companions of Venus. Ancient artists often showed them as a group of three nudes, with the middle one seen from behind. Rubens keeps that idea and gives it life. Follow the arms from one woman to the next. Then follow their eyes. A thin, transparent veil also links them. Their bodies are soft and real, very far from cold marble. The skin seems to give light to the whole picture. Above them hangs a garland of flowers. On the right, a golden horn pours water. Behind them opens a calm landscape. Rubens kept this painting until he died. After that, Philip the Fourth of Spain bought it. Step back, and watch how the group turns like a slow dance.",
+    "image": {
+      "file": "P001670.jpg",
+      "width": 1280,
+      "height": 1560,
+      "alt": "Three nude women stand in a circle and hold each other under a garland of flowers, with a landscape behind them",
+      "credit": "Peter Paul Rubens, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Three_Graces,_by_Peter_Paul_Rubens,_from_Prado_in_Google_Earth.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2268524"
+      },
+      {
+        "label": "Wikipedia: The Three Graces (Rubens, Madrid)",
+        "url": "https://en.wikipedia.org/wiki/The_Three_Graces_(Rubens,_Madrid)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Las tres Gracias (Rubens)",
+        "url": "https://es.wikipedia.org/wiki/Las_tres_Gracias_(Rubens)"
+      }
+    ]
+  },
+  {
+    "id": "P000482",
+    "roomId": "26",
+    "artistId": "paolo-veronese",
+    "title": "Venus and Adonis",
+    "originalTitle": "Venus y Adonis",
+    "kind": "painting",
+    "date": "c. 1580",
+    "medium": "Oil on canvas",
+    "dimensions": "162 × 191 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "The last quiet nap before a tragedy.",
+    "description": "Adonis sleeps with his head on the lap of Venus. She holds a small fan, shaped like a flag. It seems a warm, peaceful day. But the goddess knows something. She has foreseen that he will die on a hunt. Now look at the left. Little Cupid holds a dog with both arms. The dog wants to run and hunt, and he tries to stop it. That small fight tells us the end of the story. Veronese took the tale from the Roman poet Ovid. Enjoy the colours too: the orange clothes of the hunter, the violet and gold cloth, the bright blue sky. In the eighteenth century someone added a strip of canvas at the top. It was removed in 1988, and the picture has its first shape again.",
+    "image": {
+      "file": "P000482.jpg",
+      "width": 1280,
+      "height": 1048,
+      "alt": "Adonis in orange sleeps on the lap of Venus, who holds a fan, while Cupid holds back a dog",
+      "credit": "Paolo Veronese, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Venus_y_Adonis_(Veronese).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q1988152"
+      },
+      {
+        "label": "Wikipedia: Venus and Adonis (Veronese, Madrid)",
+        "url": "https://en.wikipedia.org/wiki/Venus_and_Adonis_(Veronese,_Madrid)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Venus y Adonis (Veronés)",
+        "url": "https://es.wikipedia.org/wiki/Venus_y_Adonis_(Veron%C3%A9s)"
+      }
+    ]
+  },
+  {
+    "id": "P003090",
+    "roomId": "26",
+    "artistId": "guido-reni",
+    "title": "Hippomenes and Atalanta",
+    "originalTitle": "Hipómenes y Atalanta",
+    "kind": "painting",
+    "date": "1618-1619",
+    "medium": "Oil on canvas",
+    "dimensions": "206 × 297 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "A race that is won with golden apples.",
+    "description": "Nobody could run faster than Atalanta. Any man who wanted to marry her had to race against her, and those who lost had to die. Hippomenes had a plan. The goddess of love gave him golden apples. During the race he threw them on the ground. Look at what happens. Atalanta bends down to pick up an apple, and he runs past her. The two bodies make a great cross. She goes down to the left, and he turns to the right. It looks more like a dance than a sport. The pale skin shines against the dark land and sky. For many years people thought that this canvas was only a copy, and it was sent to Granada. In 1963 a new study proved that Reni painted it.",
+    "image": {
+      "file": "P003090.jpg",
+      "width": 1280,
+      "height": 905,
+      "alt": "Two pale nude runners cross in a dark landscape as the woman bends down to pick up a golden apple",
+      "credit": "Guido Reni, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hip%C3%B3menes_y_Atalanta_(Reni).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q16327457"
+      },
+      {
+        "label": "Wikipedia (Spanish): Atalanta e Hipómenes (Guido Reni)",
+        "url": "https://es.wikipedia.org/wiki/Atalanta_e_Hip%C3%B3menes_(Guido_Reni)"
+      }
+    ]
+  },
+  {
+    "id": "P000492",
+    "roomId": "26",
+    "artistId": "paolo-veronese",
+    "title": "Christ and the Centurion",
+    "originalTitle": "Jesús y el centurión",
+    "kind": "painting",
+    "date": "c. 1571",
+    "medium": "Oil on canvas",
+    "dimensions": "192 × 297 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "A Roman officer goes down on his knees to ask for help.",
+    "description": "A Roman officer, a centurion, commands many soldiers, but here he kneels. His servant is ill, and he asks Jesus to heal him. He does not even ask Jesus to come to his house. A word is enough, he says. Jesus is surprised by such strong faith. Now look at how Veronese tells the story. The picture has two halves. On the left, Jesus stands with his followers in long, simple clothes. On the right there are helmets, spears and shining armour. The space between them is very small, and all the meaning is there. Look at the hands of the two men. The centurion opens his arms. Two soldiers bend over him, as if they wanted to help him up. A boy waits with his helmet. Behind them, tall columns and a white balcony turn the scene into a theatre.",
+    "image": {
+      "file": "P000492.jpg",
+      "width": 1280,
+      "height": 820,
+      "alt": "A Roman officer in red and armour kneels before Christ, with soldiers on the right and the disciples on the left",
+      "credit": "Paolo Veronese, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jes%C3%BAs_y_el_centuri%C3%B3n_(El_Veron%C3%A9s).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q27698554"
+      },
+      {
+        "label": "Wikipedia: Healing of the centurion's servant",
+        "url": "https://en.wikipedia.org/wiki/Healing_of_the_centurion's_servant"
+      }
+    ]
+  },
+  {
+    "id": "P002824",
+    "roomId": "25",
+    "artistId": "jacopo-tintoretto",
+    "title": "Christ Washing the Disciples' Feet",
+    "originalTitle": "El Lavatorio",
+    "kind": "painting",
+    "date": "1548-1549",
+    "medium": "Oil on canvas",
+    "dimensions": "210 × 533 cm",
+    "priority": 3,
+    "minutes": 4,
+    "summary": "A painting that changes when you walk.",
+    "description": "Do not stand in front of it yet. Go to the right end first, and look from there. Tintoretto planned this picture with the space of a church in Venice in mind. From the front, the figures look scattered. From the right, the empty spaces close, and the long table leads you into the distance. Jesus kneels on the right, in an apron, and washes the feet of Saint Peter. Peter does not want to accept it. The other disciples take off their shoes and stockings, and some of them struggle. It is almost funny. A dog lies calmly near the middle. The painting later belonged to the Duke of Mantua and to Charles the First of England. Then it came to Philip the Fourth of Spain.",
+    "image": {
+      "file": "P002824.jpg",
+      "width": 1280,
+      "height": 497,
+      "alt": "A wide hall with a long table where the disciples take off their shoes, while Christ washes the feet of Peter on the right",
+      "credit": "Tintoretto, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Lavatorio_(Tintoretto).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q75846"
+      },
+      {
+        "label": "Wikipedia: The Washing of the Feet",
+        "url": "https://en.wikipedia.org/wiki/The_Washing_of_the_Feet"
+      },
+      {
+        "label": "Wikipedia (Spanish): El Lavatorio (Tintoretto)",
+        "url": "https://es.wikipedia.org/wiki/El_Lavatorio_(Tintoretto)"
+      }
+    ]
+  },
+  {
+    "id": "P000417",
+    "roomId": "25",
+    "artistId": "titian",
+    "title": "The Marquis of Vasto Addressing his Troops",
+    "originalTitle": "Alocución del marqués del Vasto",
+    "kind": "painting",
+    "date": "1540-1541",
+    "medium": "Oil on canvas",
+    "dimensions": "223 × 165 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "A general stops a mutiny with words.",
+    "description": "The soldiers have not been paid, and they are angry. It is 1537, in Milan. Alfonso d'Avalos, the Marquis of Vasto, stands above them and speaks. His right arm is up, just as the ancient books on public speaking advised. Beside him stands a boy with a helmet. He is his son. The marquis left him with the troops as a promise that the money would come. Titian took the idea from ancient Rome. He looked at coins and at the reliefs of the Arch of Constantine. Look at the forest of spears behind. You cannot count the men, but you feel that there are many. The marquis ordered the painting himself. It was shown in Milan in 1541, when the emperor Charles the Fifth came to visit.",
+    "image": {
+      "file": "P000417.jpg",
+      "width": 1280,
+      "height": 1750,
+      "alt": "A general in armour with a red cloak raises his arm to speak to a crowd of soldiers, with a boy at his side",
+      "credit": "Titian, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Marquis_of_Vasto_addressing_his_troops.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q4722116"
+      },
+      {
+        "label": "Wikipedia: Alfonso d'Avalos Addressing his Troops",
+        "url": "https://en.wikipedia.org/wiki/Alfonso_d'Avalos_Addressing_his_Troops"
+      },
+      {
+        "label": "Wikipedia (Spanish): Alocución del Marqués del Vasto",
+        "url": "https://es.wikipedia.org/wiki/Alocuci%C3%B3n_del_Marqu%C3%A9s_del_Vasto"
+      }
+    ]
+  },
+  {
+    "id": "P000429",
+    "roomId": "25",
+    "artistId": "titian",
+    "title": "Adam and Eve",
+    "originalTitle": "Adán y Eva",
+    "kind": "painting",
+    "date": "c. 1550",
+    "medium": "Oil on canvas",
+    "dimensions": "240 × 186 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "One hand takes the apple, and another tries to stop it.",
+    "description": "This is the moment before everything changes. Eve reaches up to take the apple. Adam, who sits on the left, puts a hand on her to stop her. He is afraid, but he will also eat. Look at who offers the fruit. The serpent has the body of a small child, and it hides among the leaves. At the feet of Eve there is a fox, a sign of evil. Titian had learned from others. A seated Adam and a standing Eve appear in a fresco by Raphael in the Vatican, and some details come from a print by Dürer. Later it was his turn to teach. Rubens copied this painting in 1628 and 1629. That copy also belongs to the Prado.",
+    "image": {
+      "file": "P000429.jpg",
+      "width": 1280,
+      "height": 1653,
+      "alt": "Adam sits and tries to stop Eve, who takes an apple from a child-like serpent in a tree",
+      "credit": "Titian, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tizian_091.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q9140602"
+      },
+      {
+        "label": "Wikipedia: The Fall of Man (Titian)",
+        "url": "https://en.wikipedia.org/wiki/The_Fall_of_Man_(Titian)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Adán y Eva en el Paraíso terrenal (Tiziano)",
+        "url": "https://es.wikipedia.org/wiki/Ad%C3%A1n_y_Eva_en_el_Para%C3%ADso_terrenal_(Tiziano)"
+      }
+    ]
+  },
+  {
+    "id": "P000430",
+    "roomId": "24",
+    "artistId": "titian",
+    "title": "Religion Saved by Spain",
+    "originalTitle": "La Religión socorrida por España",
+    "kind": "painting",
+    "date": "1572-1575",
+    "medium": "Oil on canvas",
+    "dimensions": "168 × 168 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "A battle at sea, told with three women.",
+    "description": "In this picture, countries and ideas have bodies. The woman on the left, with the spear and the shield, is Spain. Behind her stands Justice with a sword. The woman on the right, who bends down, is Religion. There are snakes behind her. They stand for the Protestants. Out at sea, a man with a turban drives a chariot with two horses. He stands for the Turks. Titian painted this after the Battle of Lepanto, in 1571. There the fleet of Spain, Venice and the Pope defeated the Ottoman navy. The picture is also political propaganda, and it was sent to Philip the Second. His coat of arms is on the shield. This is one of Titian's late works. Look at the loose, open brushwork in the sky and in the trees.",
+    "image": {
+      "file": "P000430.jpg",
+      "width": 1280,
+      "height": 1269,
+      "alt": "An armed woman with a spear and a shield comes to help a half-nude woman who bends beside a tree with snakes",
+      "credit": "Titian, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Religion_saved_by_Spain.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2883671"
+      },
+      {
+        "label": "Wikipedia: Religion saved by Spain",
+        "url": "https://en.wikipedia.org/wiki/Religion_saved_by_Spain"
+      },
+      {
+        "label": "Wikipedia (Spanish): La Religión socorrida por España",
+        "url": "https://es.wikipedia.org/wiki/La_Religi%C3%B3n_socorrida_por_Espa%C3%B1a"
+      }
+    ]
+  },
+  {
+    "id": "P000432",
+    "roomId": "24",
+    "artistId": "titian",
+    "title": "La Gloria",
+    "originalTitle": "La Gloria",
+    "kind": "painting",
+    "date": "1551-1554",
+    "medium": "Oil on canvas",
+    "dimensions": "346 × 240 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "An emperor asks for a place in heaven.",
+    "description": "The emperor Charles the Fifth ordered this great vision of heaven. Look up first. The Father and the Son sit in golden light, with the dove between them. The figure in blue is Mary. Below them turns a great circle of people from the Bible. Noah, Moses and King David are there. Now search on the right, a little below the Trinity. You will see some people in white shrouds. They are Charles, his wife Isabella, his son Philip and other members of his family. They pray like everyone else. A little lower, an old man with a beard may be Titian himself. When Charles gave up his power, he went to live at the monastery of Yuste. He took this painting with him. Later it went to El Escorial.",
+    "image": {
+      "file": "P000432.jpg",
+      "width": 1280,
+      "height": 1872,
+      "alt": "A crowd of saints and prophets rises in a circle towards the Trinity in golden light, with an emperor in a white shroud",
+      "credit": "Titian, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Gloria_(Tiziano).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q5963585"
+      },
+      {
+        "label": "Wikipedia: La Gloria (Titian)",
+        "url": "https://en.wikipedia.org/wiki/La_Gloria_(Titian)"
+      },
+      {
+        "label": "Wikipedia (Spanish): La Gloria (Tiziano)",
+        "url": "https://es.wikipedia.org/wiki/La_Gloria_(Tiziano)"
+      }
+    ]
+  },
+  {
+    "id": "P001489",
+    "roomId": "16B",
+    "artistId": "anthony-van-dyck",
+    "title": "Sir Endymion Porter and Anthony van Dyck",
+    "originalTitle": "Sir Endymion Porter y Anton van Dyck",
+    "kind": "painting",
+    "date": "c. 1635",
+    "medium": "Oil on canvas",
+    "dimensions": "119 × 144 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "The only self-portrait where Van Dyck shares the space with a friend.",
+    "description": "Two men share an oval frame. The one in shining white is Sir Endymion Porter, who bought art for King Charles the First of England. The one in black is the painter, Anthony van Dyck. He turns and looks at us over his shoulder. They had met in London in 1620, and they became friends. This is the only time that Van Dyck painted himself with another person. Notice how equal they seem. Porter has the central place and the brighter clothes, but the painter is just as elegant. That was a strong message in a time when many people saw artists as servants. Now look at the hands. Both men rest a hand on the same rock. It may be a sign of a friendship that is solid. Van Dyck gave the picture to Porter.",
+    "image": {
+      "file": "P001489.jpg",
+      "width": 1280,
+      "height": 1057,
+      "alt": "Oval double portrait of a man in shining white silk and a younger man in black who looks over his shoulder",
+      "credit": "Anthony van Dyck, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anthony_van_Dyck_-_Sir_Endymion_Porter_and_van_Dyck.png"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3630749"
+      },
+      {
+        "label": "Wikipedia: Self-portrait with Sir Endymion Porter",
+        "url": "https://en.wikipedia.org/wiki/Self-portrait_with_Sir_Endymion_Porter"
+      },
+      {
+        "label": "Wikipedia (Spanish): Sir Endymion Porter y Anton van Dyck",
+        "url": "https://es.wikipedia.org/wiki/Sir_Endymion_Porter_y_Anton_van_Dyck"
+      }
+    ]
+  },
+  {
+    "id": "P000809",
+    "roomId": "9B",
+    "artistId": "el-greco",
+    "title": "The Nobleman with his Hand on his Chest",
+    "originalTitle": "El caballero de la mano en el pecho",
+    "kind": "painting",
+    "date": "c. 1580",
+    "medium": "Oil on canvas",
+    "dimensions": "81.8 × 66.1 cm",
+    "priority": 2,
+    "minutes": 3,
+    "summary": "A face, a hand and a sword come out of the dark.",
+    "description": "We see only a few things: a face, a white ruff, a hand and the hilt of a sword. The rest is black cloth and shadow. The man looks straight at you. His hand rests on his chest, with the fingers spread in an unusual way. It may be the gesture of someone who takes an oath. Who is he? The picture has no name on it. The museum thinks that the best answer is Juan de Silva, a nobleman who commanded the fortress of Toledo. Others have seen the writer Cervantes, or El Greco himself, but there is no proof. El Greco painted it around 1580, soon after he arrived in Spain. Move slowly from side to side and keep your eyes on his.",
+    "image": {
+      "file": "P000809.jpg",
+      "width": 1280,
+      "height": 1640,
+      "alt": "Half-length portrait of a bearded man in black with a white ruff, his right hand on his chest and a gold sword hilt below",
+      "credit": "El Greco, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_caballero_de_la_mano_en_el_pecho,_by_El_Greco,_from_Prado_in_Google_Earth.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q6402081"
+      },
+      {
+        "label": "Wikipedia: The Nobleman with his Hand on his Chest",
+        "url": "https://en.wikipedia.org/wiki/The_Nobleman_with_his_Hand_on_his_Chest"
+      },
+      {
+        "label": "Wikipedia (Spanish): El caballero de la mano en el pecho",
+        "url": "https://es.wikipedia.org/wiki/El_caballero_de_la_mano_en_el_pecho"
+      }
+    ]
+  },
+  {
+    "id": "P000827",
+    "roomId": "8B",
+    "artistId": "el-greco",
+    "title": "The Annunciation",
+    "originalTitle": "La Anunciación",
+    "kind": "painting",
+    "date": "1570-1572",
+    "medium": "Oil on panel",
+    "dimensions": "26.7 × 20 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "A small panel from El Greco's years in Italy.",
+    "description": "This panel is less than twenty-seven centimetres high, so come close. El Greco painted it in Italy, before he came to Spain. The angel Gabriel arrives from the right on a cloud, dressed in yellow. Mary turns from her desk to look at him. She wears pink and blue. Follow the line between their eyes. It crosses the whole picture. Above them the sky opens, and small angels fall and turn in the light. The floor tiles and the tall buildings lead you into the distance. All this comes from Venice. Mary recalls the women of Titian, and the composition recalls Tintoretto. Now compare this panel with his portrait of the nobleman, which is very near on the plan. About ten years separate the two.",
+    "image": {
+      "file": "P000827.jpg",
+      "width": 1280,
+      "height": 1668,
+      "alt": "The angel Gabriel in yellow arrives on a cloud before the Virgin Mary at her desk, with small angels in the sky above",
+      "credit": "El Greco, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Annunciation_by_El_Greco_(1570-1575,_Prado).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q5965726"
+      },
+      {
+        "label": "Wikipedia: Annunciation (El Greco, Prado, 1570)",
+        "url": "https://en.wikipedia.org/wiki/Annunciation_(El_Greco,_Prado,_1570)"
+      },
+      {
+        "label": "Wikipedia (Spanish): La Anunciación (El Greco, Museo del Prado, 1570)",
+        "url": "https://es.wikipedia.org/wiki/La_Anunciaci%C3%B3n_(El_Greco,_Museo_del_Prado,_1570)"
+      }
+    ]
+  },
+  {
+    "id": "P002809",
+    "roomId": "16",
+    "artistId": "bartolome-esteban-murillo",
+    "title": "The Immaculate Conception of Los Venerables",
+    "originalTitle": "La Inmaculada Concepción de los Venerables",
+    "kind": "painting",
+    "date": "1660-1665",
+    "medium": "Oil on canvas",
+    "dimensions": "274 × 190 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "A painting that went to Paris and came back.",
+    "description": "Mary rises through golden light. Her dress is white, her cloak is blue and her hands cross over her chest. Dozens of small angels turn around her. Under her feet there is a thin moon. Follow the movement: it starts in the lower part on the right and goes up to the left. Nothing feels heavy. Murillo painted this subject about two dozen times, and this is one of his most joyful versions. It also had an adventurous life. It was in the hospital of Los Venerables in Seville. In 1813 the French marshal Soult took it to France. After his death, the Louvre paid a huge price for it: more than six hundred thousand francs. In 1941 France and Spain exchanged several works of art, and Mary came home to Spain.",
+    "image": {
+      "file": "P002809.jpg",
+      "width": 1280,
+      "height": 1878,
+      "alt": "The Virgin Mary in white and blue rises on a crescent moon among golden clouds and many small angels",
+      "credit": "Bartolomé Esteban Murillo, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Murillo_immaculate_conception.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2456003"
+      },
+      {
+        "label": "Wikipedia: The Immaculate Conception of Los Venerables",
+        "url": "https://en.wikipedia.org/wiki/The_Immaculate_Conception_of_Los_Venerables"
+      },
+      {
+        "label": "Wikipedia (Spanish): Inmaculada de Soult",
+        "url": "https://es.wikipedia.org/wiki/Inmaculada_de_Soult"
+      }
+    ]
+  },
+  {
+    "id": "P001118",
+    "roomId": "9",
+    "artistId": "jusepe-de-ribera",
+    "title": "Isaac and Jacob",
+    "originalTitle": "Isaac y Jacob",
+    "kind": "painting",
+    "date": "1637",
+    "medium": "Oil on canvas",
+    "dimensions": "110 × 291.5 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "A son cheats his blind father, and only a hand can tell.",
+    "description": "This is a story from the Book of Genesis. Isaac is old and blind. He wants to bless his elder son, Esau, who has hairy arms. But Jacob, the younger son, comes in his place. He has covered his arm with sheepskin. Look at the centre of the picture. The old man's hand moves over the fur, and everything depends on that touch. Behind Jacob, his mother Rebecca pushes him on. She helped to plan the trick. Now look at the far left, in the distance. Esau comes back from the hunt, too late. Ribera lets you feel each surface: the fur, the red cloth, the old skin. On the right there is a small still life. The long shape suggests that the canvas hung high, perhaps above a door.",
+    "image": {
+      "file": "P001118.jpg",
+      "width": 1280,
+      "height": 473,
+      "alt": "A blind old man in bed touches the fur-covered arm of a young man while an old woman stands behind him",
+      "credit": "Jusepe de Ribera, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ribera_-_Isaac_y_Jacob,_P001118.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q15906986"
+      },
+      {
+        "label": "Wikipedia: Isaac and Jacob",
+        "url": "https://en.wikipedia.org/wiki/Isaac_and_Jacob"
+      },
+      {
+        "label": "Wikipedia (Spanish): Isaac y Jacob (Ribera)",
+        "url": "https://es.wikipedia.org/wiki/Isaac_y_Jacob_(Ribera)"
+      }
+    ]
+  },
+  {
+    "id": "P002803",
+    "roomId": "8A",
+    "artistId": "francisco-de-zurbaran",
+    "title": "Still Life with Pots",
+    "originalTitle": "Bodegón con cacharros",
+    "kind": "painting",
+    "date": "c. 1650",
+    "medium": "Oil on canvas",
+    "dimensions": "46 × 84 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "Four simple vessels, and a deep silence.",
+    "description": "There is no fruit here, no flowers and no food. Zurbarán shows only four vessels and two metal plates on a shelf. Yet they seem important, almost sacred. Go slowly from left to right. First a golden cup, then a white jar, then a small red vessel, and at the end another white jar. Each one has its own place and its own light. They do not stand in a perfect line. The painter may have studied them one by one. These were not cheap objects. The cup and the red vessel belonged in wealthy homes. Zurbarán is best known for his pictures of monks, and something of that quiet life is here too. There is an almost identical version in Barcelona.",
+    "image": {
+      "file": "P002803.jpg",
+      "width": 1280,
+      "height": 694,
+      "alt": "A golden cup, two white jars and a red vessel in a row on a dark shelf, two of them on metal plates",
+      "credit": "Francisco de Zurbarán, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bodeg%C3%B3n_de_recipientes_(Zurbar%C3%A1n).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q6038780"
+      },
+      {
+        "label": "Wikipedia (Spanish): Bodegón con cacharros (Zurbarán)",
+        "url": "https://es.wikipedia.org/wiki/Bodeg%C3%B3n_con_cacharros_(Zurbar%C3%A1n)"
+      }
+    ]
+  },
+  {
+    "id": "P000886",
+    "roomId": "7A",
+    "artistId": "juan-bautista-maino",
+    "title": "The Adoration of the Magi",
+    "originalTitle": "La Adoración de los Magos",
+    "kind": "painting",
+    "date": "1612-1614",
+    "medium": "Oil on canvas",
+    "dimensions": "315 × 174.5 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "Silk, gold and strong light in a tall, crowded scene.",
+    "description": "The three kings have found the child, and the whole picture climbs like a staircase. Begin at the bottom, with the king who kneels in a golden cloak. Go up to the kings above him, with their turbans and bright clothes. At the top a star sends its light through a hole in the ruins. On the right, Mary holds the baby, who looks very real. Maíno had lived in Italy, and he knew the work of Caravaggio. You can see it in the strong light and the solid bodies. But his colours are brighter and cleaner. Now find the man on the left with a pilgrim's hat. He points to the child. He may be the painter himself. The picture was made for the main altar of a convent in Toledo. Maíno became a friar there.",
+    "image": {
+      "file": "P000886.jpg",
+      "width": 1280,
+      "height": 2343,
+      "alt": "Three kings in rich bright clothes kneel and stand before the Virgin and Child among ruins, under the light of a star",
+      "credit": "Juan Bautista Maíno, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Maino-adoracion_reyes.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q27699409"
+      },
+      {
+        "label": "Wikipedia: Adoration of the Magi (Maino)",
+        "url": "https://en.wikipedia.org/wiki/Adoration_of_the_Magi_(Maino)"
+      },
+      {
+        "label": "Wikipedia: Juan Bautista Maíno",
+        "url": "https://en.wikipedia.org/wiki/Juan_Bautista_Ma%C3%ADno"
+      }
+    ]
+  },
+  {
+    "id": "P001174",
+    "roomId": "12",
+    "artistId": "diego-velazquez",
+    "title": "Las Meninas",
+    "originalTitle": "Las meninas",
+    "kind": "painting",
+    "date": "1656",
+    "medium": "Oil on canvas",
+    "dimensions": "318 × 276 cm",
+    "priority": 1,
+    "minutes": 6,
+    "summary": "A royal portrait that puts you in the place of the king and queen.",
+    "description": "Start with the little girl in the pale dress. She is the Infanta Margarita, five years old, the daughter of Philip the Fourth. Her maids of honour, the meninas, lean towards her. On the right, Nicolasito Pertusato puts a foot on a sleepy dog. On the left, behind a huge canvas, stands Velázquez himself, brush in hand. Now find the mirror on the back wall. It shows the king and queen. They seem to stand where you stand now. Is he painting them? Nobody knows for certain. Look also at the man on the bright stairs. He is José Nieto, the queen's chamberlain, and he pauses between two steps. Last, notice the red cross on the painter's chest. Velázquez received that honour in 1659, three years after he finished the picture.",
+    "image": {
+      "file": "P001174.jpg",
+      "width": 1280,
+      "height": 1473,
+      "alt": "The Infanta Margarita with her maids of honour in a large dark room, with Velázquez at his easel and a mirror at the back",
+      "credit": "Diego Velázquez, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Las_Meninas,_by_Diego_Vel%C3%A1zquez,_from_Prado_in_Google_Earth.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q208758"
+      },
+      {
+        "label": "Wikipedia: Las Meninas",
+        "url": "https://en.wikipedia.org/wiki/Las_Meninas"
+      },
+      {
+        "label": "Wikipedia (Spanish): Las meninas",
+        "url": "https://es.wikipedia.org/wiki/Las_meninas"
+      }
+    ]
+  },
+  {
+    "id": "P001180",
+    "roomId": "12",
+    "artistId": "diego-velazquez",
+    "title": "Prince Baltasar Carlos on Horseback",
+    "originalTitle": "El príncipe Baltasar Carlos, a caballo",
+    "kind": "painting",
+    "date": "1634-1635",
+    "medium": "Oil on canvas",
+    "dimensions": "211.5 × 177 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "A five-year-old general on a jumping pony.",
+    "description": "The prince is five or six years old, but he sits like a commander. He holds a baton, and a sash crosses his chest. His pony jumps towards us, and its belly looks very round. Remember where it hung. Its place was high above a door in the Hall of Realms, in the Buen Retiro palace, so people saw it from below. On one side was his father, Philip the Fourth, and on the other his mother, Elisabeth. Now look at the face. Velázquez used thin, light touches, and the skin seems alive. The pale face and the fair hair shine against the black hat. Behind him are cold blue mountains. Look for the gold too. It is on his clothes, on the saddle and even in his hair.",
+    "image": {
+      "file": "P001180.jpg",
+      "width": 1280,
+      "height": 1542,
+      "alt": "A young prince with a black hat and a baton rides a jumping brown pony before blue mountains",
+      "credit": "Diego Velázquez, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vel%C3%A1zquez_-_Pr%C3%ADncipe_Baltasar_Carlos_(Museo_del_Prado,_1634-35).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q1133881"
+      },
+      {
+        "label": "Wikipedia: Equestrian Portrait of Prince Balthasar Charles",
+        "url": "https://en.wikipedia.org/wiki/Equestrian_Portrait_of_Prince_Balthasar_Charles"
+      },
+      {
+        "label": "Wikipedia (Spanish): El príncipe Baltasar Carlos a caballo",
+        "url": "https://es.wikipedia.org/wiki/El_pr%C3%ADncipe_Baltasar_Carlos_a_caballo"
+      },
+      {
+        "label": "Wikipedia: Hall of Realms",
+        "url": "https://en.wikipedia.org/wiki/Hall_of_Realms"
+      }
+    ]
+  },
+  {
+    "id": "P001176",
+    "roomId": "12",
+    "artistId": "diego-velazquez",
+    "title": "Philip III on Horseback",
+    "originalTitle": "Felipe III, a caballo",
+    "kind": "painting",
+    "date": "1634-1635",
+    "medium": "Oil on canvas",
+    "dimensions": "300 × 212 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "A portrait of a king who had died more than ten years before.",
+    "description": "Philip the Third was already dead when this picture was painted. He died in 1621. His son, Philip the Fourth, wanted him in the Hall of Realms, with the rest of the family. The horse rises on its back legs, and its long mane falls in curls. Look at the king's hat. He wears a famous pearl there, called La Peregrina. The workshop of Velázquez did a large part of the painting. Then the master came back to it. He worked again on the horse and added quick touches of light to the king's clothes. Later, somebody added a strip on each side, so that the picture would have the same size as another one. In 2011 it was shown without the strips, and the portrait has its tall shape again.",
+    "image": {
+      "file": "P001176.jpg",
+      "width": 1280,
+      "height": 1896,
+      "alt": "Philip III in armour with a red sash and a feathered hat rides a rearing grey horse in a wide landscape",
+      "credit": "Diego Velázquez, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Velazquez-felipeIII.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3380043"
+      },
+      {
+        "label": "Wikipedia: Equestrian Portrait of Philip III",
+        "url": "https://en.wikipedia.org/wiki/Equestrian_Portrait_of_Philip_III"
+      },
+      {
+        "label": "Wikipedia (Spanish): Felipe III a caballo",
+        "url": "https://es.wikipedia.org/wiki/Felipe_III_a_caballo"
+      },
+      {
+        "label": "Wikipedia: Hall of Realms",
+        "url": "https://en.wikipedia.org/wiki/Hall_of_Realms"
+      }
+    ]
+  },
+  {
+    "id": "P001177",
+    "roomId": "12",
+    "artistId": "diego-velazquez",
+    "title": "Queen Margaret of Austria on Horseback",
+    "originalTitle": "La reina Margarita de Austria, a caballo",
+    "kind": "painting",
+    "date": "1634-1635",
+    "medium": "Oil on canvas",
+    "dimensions": "297 × 212 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "Jewels, dark silk and a very calm horse.",
+    "description": "Margaret of Austria was the wife of Philip the Third and the mother of Philip the Fourth. Her horse walks slowly to the left. Her husband, in the partner of this picture, looks to the right. So the two of them face each other. Look at the jewels on her chest. One is the pearl La Peregrina. The other is a square diamond called El Estanque, the pond. Both belonged to the royal family. Her dark dress has a careful pattern all over the skirt. Much of this work comes from the workshop of Velázquez. He then went over some parts with loose, quick strokes, above all the harness of the horse. Try this: look at the harness from close by, and then take three steps back.",
+    "image": {
+      "file": "P001177.jpg",
+      "width": 1280,
+      "height": 1836,
+      "alt": "Queen Margaret in a dark patterned dress and a white ruff rides a brown horse that walks to the left",
+      "credit": "Diego Velázquez, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Margarita-austria_velazquez_extended.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3212195"
+      },
+      {
+        "label": "Wikipedia: Equestrian Portrait of Margarita of Austria",
+        "url": "https://en.wikipedia.org/wiki/Equestrian_Portrait_of_Margarita_of_Austria"
+      },
+      {
+        "label": "Wikipedia (Spanish): La reina Margarita de Austria a caballo",
+        "url": "https://es.wikipedia.org/wiki/La_reina_Margarita_de_Austria_a_caballo"
+      },
+      {
+        "label": "Wikipedia: Hall of Realms",
+        "url": "https://en.wikipedia.org/wiki/Hall_of_Realms"
+      }
+    ]
+  },
+  {
+    "id": "P001178",
+    "roomId": "12",
+    "artistId": "diego-velazquez",
+    "title": "Philip IV on Horseback",
+    "originalTitle": "Felipe IV, a caballo",
+    "kind": "painting",
+    "date": "1634-1635",
+    "medium": "Oil on canvas",
+    "dimensions": "303 × 317 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "A king in full control, with one hand on the reins.",
+    "description": "Philip the Fourth rides in profile, calm and straight. His horse rises on its back legs, but the king does not seem to notice. He holds the reins with one hand and a general's baton with the other. He looks natural and noble at the same time. Look at the dark armour, with its small touches of gold, and at the red sash that flies behind him. Velázquez had to deliver five royal portraits on horseback for the Hall of Realms, in the Buen Retiro palace. This one and the portrait of the little prince are the finest, because he painted them himself. The other three show the hand of another artist. You can compare them in this guide. Which horse has the most life?",
+    "image": {
+      "file": "P001178.jpg",
+      "width": 1280,
+      "height": 1222,
+      "alt": "Philip IV in dark armour and a feathered hat rides a rearing brown horse in profile in a wide landscape",
+      "credit": "Diego Velázquez, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_053.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3076680"
+      },
+      {
+        "label": "Wikipedia: Equestrian Portrait of Philip IV",
+        "url": "https://en.wikipedia.org/wiki/Equestrian_Portrait_of_Philip_IV"
+      },
+      {
+        "label": "Wikipedia (Spanish): Felipe IV, a caballo",
+        "url": "https://es.wikipedia.org/wiki/Felipe_IV,_a_caballo"
+      },
+      {
+        "label": "Wikipedia: Hall of Realms",
+        "url": "https://en.wikipedia.org/wiki/Hall_of_Realms"
+      }
+    ]
+  },
+  {
+    "id": "P001179",
+    "roomId": "12",
+    "artistId": "diego-velazquez",
+    "title": "Queen Elisabeth of France on Horseback",
+    "originalTitle": "La reina Isabel de Francia, a caballo",
+    "kind": "painting",
+    "date": "c. 1635",
+    "medium": "Oil on canvas",
+    "dimensions": "301 × 314 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "A white horse and a skirt that covers half of it.",
+    "description": "Elisabeth of France was the first wife of Philip the Fourth. She rides slowly on a pale horse towards the left. In the portrait of her husband, he rides to the right, so the two pictures work as a pair. Now look at her long skirt. It is full of gold embroidery, with her initials. Who had the patience to paint all that? Probably not Velázquez. X-rays show another picture below, with a simpler dress. It seems that a more patient painter worked on the embroidery, and that Velázquez finished the head of the queen and the legs of the horse. So this canvas is the work of a team. Can you see the difference between the free touches and the careful ones?",
+    "image": {
+      "file": "P001179.jpg",
+      "width": 1280,
+      "height": 1227,
+      "alt": "Queen Elisabeth in a long embroidered brown skirt rides a white horse that walks to the left",
+      "credit": "Diego Velázquez, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_reina_Isabel_de_Borb%C3%B3n_a_caballo.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q288380"
+      },
+      {
+        "label": "Wikipedia: Equestrian Portrait of Elisabeth of France",
+        "url": "https://en.wikipedia.org/wiki/Equestrian_Portrait_of_Elisabeth_of_France"
+      },
+      {
+        "label": "Wikipedia (Spanish): La reina Isabel de Francia a caballo",
+        "url": "https://es.wikipedia.org/wiki/La_reina_Isabel_de_Francia_a_caballo"
+      },
+      {
+        "label": "Wikipedia: Hall of Realms",
+        "url": "https://en.wikipedia.org/wiki/Hall_of_Realms"
+      }
+    ]
+  },
+  {
+    "id": "P001181",
+    "roomId": "12",
+    "artistId": "diego-velazquez",
+    "title": "The Count-Duke of Olivares on Horseback",
+    "originalTitle": "Gaspar de Guzmán, conde-duque de Olivares, a caballo",
+    "kind": "painting",
+    "date": "c. 1636",
+    "medium": "Oil on canvas",
+    "dimensions": "313 × 239 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "He was not a king, but he rides like one.",
+    "description": "Portraits on horseback were usually for kings. This man was a minister. Gaspar de Guzmán, the Count-Duke of Olivares, was the right hand of Philip the Fourth, and he had enormous power. Here he turns and looks at us over his shoulder. His horse rises on its back legs, and he points to the battle with his baton. We see him from below, so he looks even bigger. The picture may celebrate the victory of Fuenterrabía, in 1638. People gave him the credit for it, but he was not there. Look at the armour, the sash and the wide hat with feathers. Velázquez used stronger movement and colour than in most of his portraits. Find the smoke in the distance, near the legs of the horse.",
+    "image": {
+      "file": "P001181.jpg",
+      "width": 1280,
+      "height": 1690,
+      "alt": "A man in armour and a wide feathered hat looks back from a rearing brown horse, with smoke in the distance",
+      "credit": "Diego Velázquez, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vel%C3%A1zquez_-_Conde_Duque_de_Olivares_(Museo_del_Prado,_1634-35).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q1113824"
+      },
+      {
+        "label": "Wikipedia: Equestrian Portrait of the Count-Duke of Olivares",
+        "url": "https://en.wikipedia.org/wiki/Equestrian_Portrait_of_the_Count-Duke_of_Olivares"
+      },
+      {
+        "label": "Wikipedia (Spanish): Gaspar de Guzmán, conde-duque de Olivares, a caballo",
+        "url": "https://es.wikipedia.org/wiki/Gaspar_de_Guzm%C3%A1n,_conde-duque_de_Olivares,_a_caballo"
+      }
+    ]
+  },
+  {
+    "id": "P001182",
+    "roomId": "12",
+    "artistId": "diego-velazquez",
+    "title": "Philip IV in Black",
+    "originalTitle": "Felipe IV",
+    "kind": "painting",
+    "date": "1623-1628",
+    "medium": "Oil on canvas",
+    "dimensions": "198 × 101.5 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "Two portraits on one canvas, one under the other.",
+    "description": "Velázquez came to Madrid in 1623, and within weeks he was painting the king. This is one of his first royal portraits. Philip the Fourth stands in black, very still. There is no crown and no throne. A paper in one hand, a table and a sword are enough to suggest that he governs. But there is a secret under the paint. X-rays show an earlier portrait below this one. Around 1628, Velázquez painted almost all of it again. He put the legs closer together, made the face thinner and changed the cloak. The king became more slender and more elegant. Look near the feet. Some of the changes can be seen with the naked eye, like a shadow of the first picture.",
+    "image": {
+      "file": "P001182.jpg",
+      "width": 1280,
+      "height": 2568,
+      "alt": "The young King Philip IV stands in black clothes with a paper in one hand and the other on a table",
+      "credit": "Diego Velázquez, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diego_Rodr%C3%ADguez_Vel%C3%A1zquez_-_Felipe_IV_Rey_de_Espa%C3%B1a_(Prado,_Madrid).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3380049"
+      },
+      {
+        "label": "Wikipedia (Spanish): Felipe IV (1623-1628)",
+        "url": "https://es.wikipedia.org/wiki/Felipe_IV_(1623-1628)"
+      }
+    ]
+  },
+  {
+    "id": "P001185",
+    "roomId": "12",
+    "artistId": "diego-velazquez",
+    "title": "Philip IV in Old Age",
+    "originalTitle": "Felipe IV",
+    "kind": "painting",
+    "date": "1653-1655",
+    "medium": "Oil on canvas",
+    "dimensions": "69.3 × 56.5 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "A tired face, and nothing to hide behind.",
+    "description": "Compare this face with the young king in black. About twenty-five years have passed. Philip the Fourth is close to fifty. His eyelids are heavy, and his skin is pale and soft. There is no gold here and no horse. Velázquez painted the head from life, and he only suggested the body with a few dark strokes. It was probably a study, a model for official portraits. Many copies were made. Some people see in these eyes the sadness of a defeated king. The historian Jonathan Brown did not agree. So many copies suggest that this was an official image, not a private confession. So be careful with what you see, and with what you already know. This was the last portrait of the king that Velázquez painted from life.",
+    "image": {
+      "file": "P001185.jpg",
+      "width": 1280,
+      "height": 1528,
+      "alt": "Head and shoulders of an older King Philip IV with fair hair and a moustache, in plain dark clothes",
+      "credit": "Diego Velázquez, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vel%C3%A1zquez_-_Felipe_IV_(Museo_del_Prado,_1653-55).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2423345"
+      },
+      {
+        "label": "Wikipedia (Spanish): Felipe IV (1653-1655)",
+        "url": "https://es.wikipedia.org/wiki/Felipe_IV_(1653-1655)"
+      }
+    ]
+  },
+  {
+    "id": "P001186",
+    "roomId": "12",
+    "artistId": "diego-velazquez",
+    "title": "The Cardinal-Infante Ferdinand of Austria as a Hunter",
+    "originalTitle": "El cardenal infante Fernando de Austria, cazador",
+    "kind": "painting",
+    "date": "1632-1634",
+    "medium": "Oil on canvas",
+    "dimensions": "191 × 107 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "A cardinal in hunting clothes, with a patient dog.",
+    "description": "This young man was a cardinal, but nothing here tells you so. Ferdinand was the brother of Philip the Fourth. He wears dark hunting clothes, a cap and leather gloves. He holds his gun with both hands and looks straight at us. Next to him sits a dog the colour of cinnamon. Notice how quiet and alert it is. In 1633 Ferdinand left Spain. He went to govern the Low Countries after his aunt Isabella, and so he must have posed before that journey. The portrait was made for the Torre de la Parada, a hunting lodge near Madrid where only the court could enter. Three hunters hung there: the king, the prince and this one. All three pictures are tall and narrow, and each hunter holds a gun.",
+    "image": {
+      "file": "P001186.jpg",
+      "width": 1280,
+      "height": 2284,
+      "alt": "A young man in dark hunting clothes and a cap holds a gun beside a seated cinnamon-coloured dog",
+      "credit": "Diego Velázquez, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_-_Retrato_del_Cardinal-Infante_Fernando_de_Austria.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3220830"
+      },
+      {
+        "label": "Wikipedia (Spanish): El cardenal infante don Fernando de Austria cazador",
+        "url": "https://es.wikipedia.org/wiki/El_cardenal_infante_don_Fernando_de_Austria_cazador"
+      }
+    ]
+  },
+  {
+    "id": "P001188",
+    "roomId": "12",
+    "artistId": "diego-velazquez",
+    "title": "The Infante Don Carlos",
+    "originalTitle": "El infante don Carlos",
+    "kind": "painting",
+    "date": "1626-1627",
+    "medium": "Oil on canvas",
+    "dimensions": "209 × 125 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "The art of holding a glove by one finger.",
+    "description": "Don Carlos was the brother of Philip the Fourth. He was born in 1607 and died young, in 1632. Here he stands in black, with a thick gold chain across his chest. From the chain hangs the Golden Fleece, the sign of a high order of knights. Now look at his right hand. He lets a glove hang from one finger, as if he had forgotten it. In the other hand he holds his hat. It seems casual, but it is very elegant. There is almost nothing around him: no curtain, no table, no column. Only one line separates the wall from the floor. Velázquez was still new in Madrid, and he was already trying something bold. He uses empty space to make a person important.",
+    "image": {
+      "file": "P001188.jpg",
+      "width": 1150,
+      "height": 1920,
+      "alt": "A young man in black with a thick gold chain stands in an empty space and holds a glove by one finger",
+      "credit": "Diego Velázquez, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carlos_de_Austria,_infante_de_Espa%C3%B1a.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3399483"
+      },
+      {
+        "label": "Wikipedia: Portrait of the Infante Don Carlos",
+        "url": "https://en.wikipedia.org/wiki/Portrait_of_the_Infante_Don_Carlos"
+      },
+      {
+        "label": "Wikipedia (Spanish): Retrato del infante Don Carlos",
+        "url": "https://es.wikipedia.org/wiki/Retrato_del_infante_Don_Carlos"
+      }
+    ]
+  },
+  {
+    "id": "P001189",
+    "roomId": "12",
+    "artistId": "diego-velazquez",
+    "title": "Prince Baltasar Carlos as a Hunter",
+    "originalTitle": "El príncipe Baltasar Carlos, cazador",
+    "kind": "painting",
+    "date": "1635-1636",
+    "medium": "Oil on canvas",
+    "dimensions": "191 × 103 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "A small boy, a small gun and a very big dog.",
+    "description": "The prince is dressed for the hunt. He has a dark cape, a lace collar and tall boots. His gun is the right size for a child. Beside him lies a huge dog, fast asleep. Velázquez had a good reason to paint it on the ground. A standing dog of that size would take our attention away from the little prince. On the right you can see another dog, a thin greyhound with lively eyes. Most of it is outside the picture. An oak tree rises behind the boy, and far away are the woods of El Pardo. This painting was for a hunting lodge called the Torre de la Parada. The king and his brother Ferdinand were painted for the same place, in the same kind of clothes.",
+    "image": {
+      "file": "P001189.jpg",
+      "width": 1041,
+      "height": 1887,
+      "alt": "A small boy in hunting clothes holds a gun under an oak tree, with a large dog asleep beside him",
+      "credit": "Diego Velázquez, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:0Vel%C3%A1zquez_-_El_pr%C3%ADncipe_Baltasar_Carlos,_cazador.jpeg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3076965"
+      },
+      {
+        "label": "Wikipedia: Prince Balthasar Charles as a Hunter",
+        "url": "https://en.wikipedia.org/wiki/Prince_Balthasar_Charles_as_a_Hunter"
+      },
+      {
+        "label": "Wikipedia (Spanish): El príncipe Baltasar Carlos cazador",
+        "url": "https://es.wikipedia.org/wiki/El_pr%C3%ADncipe_Baltasar_Carlos_cazador"
+      }
+    ]
+  },
+  {
+    "id": "P001191",
+    "roomId": "12",
+    "artistId": "diego-velazquez",
+    "title": "Queen Mariana of Austria",
+    "originalTitle": "La reina Mariana de Austria",
+    "kind": "painting",
+    "date": "1652-1653",
+    "medium": "Oil on canvas",
+    "dimensions": "234.2 × 132 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "A nineteen-year-old queen inside a very wide dress.",
+    "description": "Mariana was nineteen when Velázquez finished this portrait. She had first been promised to Prince Baltasar Carlos, the boy on the pony. He died at sixteen. Three years later she married his father, Philip the Fourth, who was also her uncle. Look at her face. People said that she was lively and liked fun, but here she looks unhappy. The dress is enormous. It is black with silver bands, and it forms a wide bell around her. Her right hand rests on the back of a chair. In her left hand she holds a large handkerchief. Behind her, on the red cloth, there is a clock. It is a sign of her rank. A few years later you can find her again, in the mirror of Las Meninas.",
+    "image": {
+      "file": "P001191.jpg",
+      "width": 1066,
+      "height": 1920,
+      "alt": "A young queen in a very wide black and silver dress rests one hand on a chair and holds a large white handkerchief",
+      "credit": "Diego Velázquez, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mariana_of_Austria_by_Vel%C3%A1zquez_(c._1652,_Museo_del_Prado).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q3212193"
+      },
+      {
+        "label": "Wikipedia: Portrait of Mariana of Austria",
+        "url": "https://en.wikipedia.org/wiki/Portrait_of_Mariana_of_Austria"
+      },
+      {
+        "label": "Wikipedia (Spanish): La reina Mariana de Austria",
+        "url": "https://es.wikipedia.org/wiki/La_reina_Mariana_de_Austria"
+      }
+    ]
+  },
+  {
+    "id": "P001192",
+    "roomId": "12",
+    "artistId": "juan-bautista-martinez-del-mazo",
+    "title": "The Infanta Margarita in a Pink Dress",
+    "originalTitle": "La infanta Margarita de Austria",
+    "kind": "painting",
+    "date": "c. 1665",
+    "medium": "Oil on canvas",
+    "dimensions": "212 × 147 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "The little girl of Las Meninas, some years later.",
+    "description": "You may have met this girl already. She is the Infanta Margarita, who stands at the centre of Las Meninas. Here she is older. Her silver and pink dress is so wide that it almost fills the canvas. Look at it from close by. The brush moves fast, and the silk becomes spots and lines. Then step back, and it turns into cloth again. The Impressionists admired this light touch. For a long time people believed that this was the last work of Velázquez, and that his pupil Mazo only finished it. Today the museum gives the painting to Mazo. Even the name of the girl was wrong once. Until the nineteenth century, people thought that she was her half-sister, Maria Theresa. Pictures can change their story.",
+    "image": {
+      "file": "P001192.jpg",
+      "width": 1280,
+      "height": 1858,
+      "alt": "A fair-haired girl in a very wide silver and pink dress holds a white handkerchief in front of red curtains",
+      "credit": "Juan Bautista Martínez del Mazo, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_026.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q1130759"
+      },
+      {
+        "label": "Wikipedia: Infanta Margarita Teresa in a Pink Dress",
+        "url": "https://en.wikipedia.org/wiki/Infanta_Margarita_Teresa_in_a_Pink_Dress"
+      },
+      {
+        "label": "Wikipedia (Spanish): La infanta doña Margarita de Austria (pintura)",
+        "url": "https://es.wikipedia.org/wiki/La_infanta_do%C3%B1a_Margarita_de_Austria_(pintura)"
+      }
+    ]
+  },
+  {
+    "id": "P001194",
+    "roomId": "12",
+    "artistId": "diego-velazquez",
+    "title": "The Sculptor Juan Martínez Montañés",
+    "originalTitle": "Juan Martínez Montañés",
+    "kind": "painting",
+    "date": "1635-1636",
+    "medium": "Oil on canvas",
+    "dimensions": "109 × 88 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "One artist paints another at work.",
+    "description": "This man is not a noble, but he looks like one. He is Juan Martínez Montañés, a famous sculptor from Seville, and he was sixty-seven years old. In 1635 he came to Madrid to make a head of Philip the Fourth in clay. The clay head was a model for a large bronze statue of the king on horseback. Look at the lower right corner. You can see the head of the king, but only in a few lines. Velázquez never finished it. The face of the sculptor is complete, and his eyes are full of attention. He holds a tool in his hand, ready to shape the clay. Velázquez gave him elegant black clothes. At that time many people saw artists as simple craftsmen, and this portrait does not agree.",
+    "image": {
+      "file": "P001194.jpg",
+      "width": 1280,
+      "height": 1655,
+      "alt": "An older man with a grey beard in black clothes holds a modelling tool beside an unfinished head of the king",
+      "credit": "Diego Velázquez, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vel%C3%A1zquez_-_Juan_Mart%C3%ADnez_Monta%C3%B1%C3%A9s_(Museo_del_Prado,_1635-36).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q1133853"
+      },
+      {
+        "label": "Wikipedia: Portrait of Juan Martínez Montañés",
+        "url": "https://en.wikipedia.org/wiki/Portrait_of_Juan_Mart%C3%ADnez_Monta%C3%B1%C3%A9s"
+      },
+      {
+        "label": "Wikipedia (Spanish): Retrato de Juan Martínez Montañés",
+        "url": "https://es.wikipedia.org/wiki/Retrato_de_Juan_Mart%C3%ADnez_Monta%C3%B1%C3%A9s"
+      }
+    ]
+  },
+  {
+    "id": "P001813",
+    "roomId": "77",
+    "artistId": "david-teniers-the-younger",
+    "title": "Archduke Leopold Wilhelm in his Picture Gallery in Brussels",
+    "originalTitle": "El archiduque Leopoldo Guillermo en su galería de pinturas en Bruselas",
+    "kind": "painting",
+    "date": "1647-1651",
+    "medium": "Oil on copper",
+    "dimensions": "104.8 × 130.4 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "A painting of paintings, made as a gift for a king.",
+    "description": "Imagine that you own so many pictures that they cover the walls up to the ceiling. Archduke Leopold Wilhelm did. Here he shows his Italian paintings in Brussels to some friends. David Teniers worked for him, and he painted himself here too, beside the table with the prints. He copied the pictures on a small scale, and many of them can be recognised. A large number are now in Vienna. Teniers had another great idea. He published a book with prints of the collection. It is often called the first illustrated art catalogue. The archduke ordered this painting as a gift for Philip the Fourth of Spain. Perhaps he also wanted to show how splendid his gallery was. Before you leave, find the two small dogs on the floor.",
+    "image": {
+      "file": "P001813.jpg",
+      "width": 1280,
+      "height": 1034,
+      "alt": "Men in black stand in a room whose walls are covered with paintings, with more pictures on the floor and two small dogs",
+      "credit": "David Teniers the Younger, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Teniers-galeria-prado.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q19939106"
+      },
+      {
+        "label": "Wikipedia: Archduke Leopold Wilhelm in his Painting Gallery in Brussels",
+        "url": "https://en.wikipedia.org/wiki/Archduke_Leopold_Wilhelm_in_his_Painting_Gallery_in_Brussels"
+      }
+    ]
+  },
+  {
+    "id": "P002132",
+    "roomId": "76",
+    "artistId": "rembrandt",
+    "title": "Judith at the Banquet of Holofernes",
+    "originalTitle": "Judit en el banquete de Holofernes",
+    "kind": "painting",
+    "date": "1634",
+    "medium": "Oil on canvas",
+    "dimensions": "143 × 154.7 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "For centuries, people gave this woman the wrong name.",
+    "description": "A young woman in rich clothes sits at a table. A servant girl offers her a cup. For a long time, people saw a queen here. Some said that she was Artemisia, who drank the ashes of her husband. Others said that she was Sophonisba, who drank poison. In 2009 the museum gave a new answer. She is Judith, the brave woman of the Bible. She went to the camp of the enemy general, Holofernes, and dined with him. Then she cut off his head. How can we know? Look into the darkness on the left, behind the girl. An old servant waits there with a bag. It is for the head. Rembrandt probably used his wife, Saskia, as the model. Look at how the light falls on the pale silk.",
+    "image": {
+      "file": "P002132.jpg",
+      "width": 1280,
+      "height": 1191,
+      "alt": "A richly dressed young woman sits at a table in the light while a girl offers her a cup, with an old servant in the dark",
+      "credit": "Rembrandt, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Judith_at_the_Banquet_of_Holofernes_(previously_known_as_Artemisia),_by_Rembrandt,_from_Prado_in_Google_Earth.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2479220"
+      },
+      {
+        "label": "Wikipedia: Judith at the Banquet of Holofernes",
+        "url": "https://en.wikipedia.org/wiki/Judith_at_the_Banquet_of_Holofernes"
+      },
+      {
+        "label": "Wikipedia (Spanish): Artemisa (Rembrandt)",
+        "url": "https://es.wikipedia.org/wiki/Artemisa_(Rembrandt)"
+      }
+    ]
+  },
+  {
+    "id": "P001619",
+    "roomId": "82",
+    "artistId": "clara-peeters",
+    "title": "Still Life with a Sparrowhawk, Fowl, Porcelain and Shells",
+    "originalTitle": "Bodegón con gavilán, aves, porcelana y conchas",
+    "kind": "painting",
+    "date": "1611",
+    "medium": "Oil on panel",
+    "dimensions": "52 × 71 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "One bird still stands, and it is the hunter.",
+    "description": "On a shelf there is a basket full of dead birds. Above them, a sparrowhawk looks at us with a bright eye. In those days, nobles and kings used birds like this one for the hunt. Clara Peeters painted every surface with great care. Compare the soft feathers, the thin beaks and the smooth shells. Beside them, a pile of white porcelain shines in the dark. Porcelain and rare shells were things that collectors loved. Infrared photographs have shown parts of her first drawing under the paint. We also know that she added the head of one bird later, after she had painted the basket. In 2016 the Prado showed her work in an exhibition. It was the museum's first exhibition about a woman artist.",
+    "image": {
+      "file": "P001619.jpg",
+      "width": 1236,
+      "height": 884,
+      "alt": "A sparrowhawk sits above a basket of dead birds beside a stack of porcelain bowls and some shells on a shelf",
+      "credit": "Clara Peeters, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Clara_Peeters_-_Bodeg%C3%B3n_(Prado)_01.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q19318473"
+      },
+      {
+        "label": "Wikipedia (Spanish): Bodegón con gavilán, aves, porcelana y conchas",
+        "url": "https://es.wikipedia.org/wiki/Bodeg%C3%B3n_con_gavil%C3%A1n,_aves,_porcelana_y_conchas"
+      },
+      {
+        "label": "Wikipedia: Clara Peeters",
+        "url": "https://en.wikipedia.org/wiki/Clara_Peeters"
+      }
+    ]
+  },
+  {
+    "id": "P001394",
+    "roomId": "83",
+    "artistId": "jan-brueghel-and-rubens",
+    "title": "The Sense of Sight",
+    "originalTitle": "La Vista",
+    "kind": "painting",
+    "date": "1617",
+    "medium": "Oil on panel",
+    "dimensions": "64.7 × 109.5 cm",
+    "priority": 3,
+    "minutes": 4,
+    "summary": "A whole museum inside one small painting.",
+    "description": "How many things can you find? There are paintings, marble busts, globes, flowers and scientific instruments. This room is a feast for the eyes, because the picture is about sight. It belongs to a series about the five senses. Two close friends made it together. Rubens painted the figures. Jan Brueghel painted the room and everything in it. A woman sits on the left, and Cupid shows her a picture. Look at what it shows: Christ gives sight to a blind man. Find also a double portrait of Albert and Isabella, who governed the Spanish Netherlands. The room recalls the splendour of their court. On the right there is another game. A picture of the Virgin has a garland of flowers around it. Is the garland real or painted? Here, of course, everything is paint.",
+    "image": {
+      "file": "P001394.jpg",
+      "width": 1280,
+      "height": 732,
+      "alt": "A room full of paintings, busts and instruments where Cupid shows a picture to a seated woman",
+      "credit": "Jan Brueghel the Elder and Peter Paul Rubens, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jan_Brueghel_I_%26_Peter_Paul_Rubens_-_Sight_(Museo_del_Prado).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q18642429"
+      },
+      {
+        "label": "Wikipedia (Spanish): El sentido de la vista",
+        "url": "https://es.wikipedia.org/wiki/El_sentido_de_la_vista"
+      },
+      {
+        "label": "Wikipedia: The Five Senses (series)",
+        "url": "https://en.wikipedia.org/wiki/The_Five_Senses_(series)"
+      }
+    ]
+  },
+  {
+    "id": "P000794",
+    "roomId": "85",
+    "artistId": "francisco-de-goya",
+    "title": "The Threshing Floor, or Summer",
+    "originalTitle": "La era, o El verano",
+    "kind": "painting",
+    "date": "1786-1787",
+    "medium": "Oil on canvas",
+    "dimensions": "277 × 642 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "Summer, six metres wide, in the middle of a lazy harvest.",
+    "description": "It is too hot to work. A group of farm workers rest on and around a great heap of wheat. Some sleep. Some talk. On the left, several men try to make another man drunk, and they laugh at him. The horses wait. Only a few people on the right still work. Goya was about forty when he painted this. It is a cartoon, which means a full-size model for a tapestry. The weavers of the Royal Tapestry Factory worked from pictures like this one. The tapestry was for the dining room of the future Charles the Fourth, in the palace of El Pardo. Other artists showed summer as the goddess Ceres, with a crown of wheat. Goya chose ordinary people. This is the largest cartoon he ever made.",
+    "image": {
+      "file": "P000794.jpg",
+      "width": 1280,
+      "height": 543,
+      "alt": "Farm workers rest and drink around a large heap of wheat, with horses in front and a castle behind",
+      "credit": "Francisco de Goya, via Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_era.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q5849818"
+      },
+      {
+        "label": "Wikipedia: Summer (Goya)",
+        "url": "https://en.wikipedia.org/wiki/Summer_(Goya)"
+      },
+      {
+        "label": "Wikipedia (Spanish): La era",
+        "url": "https://es.wikipedia.org/wiki/La_era"
+      }
+    ]
+  },
+  {
+    "id": "O000001",
+    "roomId": "79B",
+    "artistId": "unknown",
+    "title": "Onyx Salt Cellar with a Gold Mermaid",
+    "originalTitle": "Copa con sirena de oro",
+    "kind": "object",
+    "date": "16th century",
+    "medium": "Agate, gold, enamel, rubies and diamonds",
+    "dimensions": "17.5 × 12.5 cm",
+    "priority": 3,
+    "minutes": 2,
+    "summary": "A tiny gold mermaid lifts a bowl of stone above her head.",
+    "description": "This object is only seventeen and a half centimetres high. Come close. A gold mermaid raises her arms and holds a bowl of polished stone. Rubies and diamonds shine on her body, and enamel covers parts of the gold. What was it for? Possibly for salt. We do not know who made it. Its style is close to the French court art of the sixteenth century. It is part of the Dauphin's Treasure. The Grand Dauphin, Louis, was the heir to the French throne, and he owned many vessels of crystal and fine stone. He died in 1711 and never became king. His son, Philip the Fifth, ruled Spain and received a part of the collection. That is why it is in Madrid today.",
+    "image": {
+      "file": "O000001.jpg",
+      "width": 1044,
+      "height": 1323,
+      "alt": "A gold mermaid with raised arms supports a shallow bowl of dark polished stone on an ornate base",
+      "credit": "Carlos Reusser, retouched by Zaqarbal, via Wikimedia Commons",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salero_de_%C3%B3nice_con_sirena_de_oro_(Prado_O-1)_01b.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q6117229"
+      },
+      {
+        "label": "Wikipedia (Spanish): Tesoro del Delfín",
+        "url": "https://es.wikipedia.org/wiki/Tesoro_del_Delf%C3%ADn"
+      },
+      {
+        "label": "Wikipedia (Spanish): Salero de ónice con sirena de oro",
+        "url": "https://es.wikipedia.org/wiki/Salero_de_%C3%B3nice_con_sirena_de_oro"
+      }
+    ]
+  },
+  {
+    "id": "E000272",
+    "roomId": "cloister",
+    "artistId": "leone-and-pompeo-leoni",
+    "title": "Philip II",
+    "originalTitle": "Felipe II",
+    "kind": "sculpture",
+    "date": "1551-1553",
+    "medium": "Bronze",
+    "dimensions": "171 × 72 cm",
+    "priority": 3,
+    "minutes": 3,
+    "summary": "A young prince in bronze, dressed like a Roman hero.",
+    "description": "This is Philip the Second, a few years before he became king. The sculptors are Leone Leoni and his son Pompeo. They dress him like a hero of ancient Rome, with armour, a cloak and open sandals. In one hand he holds a commander's baton. Walk around him slowly. That is the great pleasure of a sculpture. Look at the small figures on his armour, the curls of his beard and the folds of the cloak. The metal looks like cloth, leather and skin. The Leoni family made its name with works for the Habsburgs, the family of Charles the Fifth and Philip. Pompeo moved to Spain in 1556 and stayed at the court until he died. He also worked on the great church of El Escorial.",
+    "image": {
+      "file": "E000272.jpg",
+      "width": 1280,
+      "height": 1814,
+      "alt": "Bronze statue of a bearded young man in Roman-style armour with a cloak, sandals and a commander's baton",
+      "credit": "Laci3, via Wikimedia Commons",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Felipe_II_-_Leone_Leoni_y_Pompeo_Leoni_-_Museo_del_Prado_(1).jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikipedia: Leone Leoni",
+        "url": "https://en.wikipedia.org/wiki/Leone_Leoni"
+      },
+      {
+        "label": "Wikipedia: Pompeo Leoni",
+        "url": "https://en.wikipedia.org/wiki/Pompeo_Leoni"
+      },
+      {
+        "label": "Wikimedia Commons: photo page",
+        "url": "https://commons.wikimedia.org/wiki/File:Felipe_II_-_Leone_Leoni_y_Pompeo_Leoni_-_Museo_del_Prado_(1).jpg"
       }
     ]
   }

@@ -1,32 +1,3060 @@
 [
   {
-    "id": "12",
-    "floorId": "1",
-    "number": "12",
+    "id": "71",
+    "floorId": "0",
+    "number": "71",
     "kind": "gallery",
-    "title": "Velázquez and the court",
-    "intro": "The heart of the museum. This room brings together the portraits that Velázquez painted for Philip IV and his family.",
+    "title": "Marble Friends",
+    "intro": "The Prado is famous for its paintings, but it also has a fine collection of ancient sculpture. In this room two young men in marble stand side by side, as they have done for about two thousand years. Roman artists carved them, and they used ideas from older Greek statues. A sculpture is not like a painting. It has no single point of view, so you have to move. Walk around the group if you can, and stop in three or four places. Watch how the bodies turn, how the arms meet and how the light changes. Then decide: friends, brothers or gods?",
     "polygon": [
       [
-        0,
-        0
+        3.2,
+        152.6
       ],
       [
-        24,
-        0
+        8.0,
+        152.6
       ],
       [
-        24,
-        14
+        10.3,
+        150.4
       ],
       [
-        0,
-        14
+        10.3,
+        145.1
+      ],
+      [
+        8.0,
+        142.8
+      ],
+      [
+        3.2,
+        142.8
+      ],
+      [
+        0.9,
+        145.1
+      ],
+      [
+        0.9,
+        150.4
       ]
     ],
     "sources": [
       {
-        "label": "Museum plan, January 2023",
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Castor and Pollux (Prado)",
+        "url": "https://en.wikipedia.org/wiki/Castor_and_Pollux_(Prado)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Ofrenda de Orestes y Pílades",
+        "url": "https://es.wikipedia.org/wiki/Ofrenda_de_Orestes_y_P%C3%ADlades"
+      }
+    ]
+  },
+  {
+    "id": "72",
+    "floorId": "0",
+    "number": "72",
+    "kind": "passage",
+    "title": "Room 72",
+    "intro": "",
+    "polygon": [
+      [
+        10.7,
+        152.6
+      ],
+      [
+        33.9,
+        152.6
+      ],
+      [
+        33.9,
+        143.1
+      ],
+      [
+        10.7,
+        143.1
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "73",
+    "floorId": "0",
+    "number": "73",
+    "kind": "passage",
+    "title": "Room 73",
+    "intro": "",
+    "polygon": [
+      [
+        36.5,
+        152.6
+      ],
+      [
+        41.4,
+        152.6
+      ],
+      [
+        43.7,
+        150.4
+      ],
+      [
+        43.7,
+        145.1
+      ],
+      [
+        41.4,
+        142.8
+      ],
+      [
+        36.5,
+        142.8
+      ],
+      [
+        34.2,
+        145.1
+      ],
+      [
+        34.2,
+        150.4
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "74",
+    "floorId": "0",
+    "number": "74",
+    "kind": "passage",
+    "title": "Room 74",
+    "intro": "",
+    "polygon": [
+      [
+        40.8,
+        131.6
+      ],
+      [
+        40.6,
+        130.0
+      ],
+      [
+        40.0,
+        128.5
+      ],
+      [
+        39.0,
+        127.2
+      ],
+      [
+        37.7,
+        126.2
+      ],
+      [
+        36.2,
+        125.6
+      ],
+      [
+        34.7,
+        125.4
+      ],
+      [
+        33.1,
+        125.6
+      ],
+      [
+        31.6,
+        126.2
+      ],
+      [
+        30.3,
+        127.2
+      ],
+      [
+        29.3,
+        128.5
+      ],
+      [
+        29.2,
+        130.0
+      ],
+      [
+        29.2,
+        131.6
+      ],
+      [
+        29.2,
+        133.1
+      ],
+      [
+        29.3,
+        134.6
+      ],
+      [
+        30.3,
+        135.9
+      ],
+      [
+        31.6,
+        136.9
+      ],
+      [
+        33.1,
+        137.5
+      ],
+      [
+        34.7,
+        137.7
+      ],
+      [
+        36.2,
+        137.5
+      ],
+      [
+        37.7,
+        136.9
+      ],
+      [
+        39.0,
+        135.9
+      ],
+      [
+        40.0,
+        134.6
+      ],
+      [
+        40.6,
+        133.1
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "47",
+    "floorId": "0",
+    "number": "47",
+    "kind": "passage",
+    "title": "Room 47",
+    "intro": "",
+    "polygon": [
+      [
+        105.2,
+        131.6
+      ],
+      [
+        105.0,
+        130.2
+      ],
+      [
+        104.5,
+        128.9
+      ],
+      [
+        103.7,
+        127.8
+      ],
+      [
+        102.5,
+        126.9
+      ],
+      [
+        101.3,
+        126.4
+      ],
+      [
+        99.9,
+        126.2
+      ],
+      [
+        98.5,
+        126.4
+      ],
+      [
+        97.2,
+        126.9
+      ],
+      [
+        96.1,
+        127.8
+      ],
+      [
+        95.2,
+        128.9
+      ],
+      [
+        94.7,
+        130.2
+      ],
+      [
+        94.5,
+        131.6
+      ],
+      [
+        94.7,
+        132.9
+      ],
+      [
+        95.2,
+        134.2
+      ],
+      [
+        96.1,
+        135.3
+      ],
+      [
+        97.2,
+        136.2
+      ],
+      [
+        98.5,
+        136.7
+      ],
+      [
+        99.9,
+        136.9
+      ],
+      [
+        101.3,
+        136.7
+      ],
+      [
+        102.5,
+        136.2
+      ],
+      [
+        103.7,
+        135.3
+      ],
+      [
+        104.5,
+        134.2
+      ],
+      [
+        105.0,
+        132.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "51",
+    "floorId": "0",
+    "number": "51",
+    "kind": "passage",
+    "title": "Room 51",
+    "intro": "",
+    "polygon": [
+      [
+        187.5,
+        131.4
+      ],
+      [
+        187.2,
+        128.9
+      ],
+      [
+        186.2,
+        126.5
+      ],
+      [
+        184.7,
+        124.5
+      ],
+      [
+        182.6,
+        123.0
+      ],
+      [
+        180.3,
+        122.0
+      ],
+      [
+        177.7,
+        121.6
+      ],
+      [
+        175.2,
+        122.0
+      ],
+      [
+        172.8,
+        123.0
+      ],
+      [
+        170.8,
+        124.5
+      ],
+      [
+        169.2,
+        126.5
+      ],
+      [
+        168.3,
+        128.9
+      ],
+      [
+        167.9,
+        131.4
+      ],
+      [
+        168.3,
+        134.0
+      ],
+      [
+        169.2,
+        136.3
+      ],
+      [
+        170.8,
+        138.4
+      ],
+      [
+        172.8,
+        139.9
+      ],
+      [
+        175.2,
+        140.9
+      ],
+      [
+        177.7,
+        141.2
+      ],
+      [
+        180.3,
+        140.9
+      ],
+      [
+        182.6,
+        139.9
+      ],
+      [
+        184.7,
+        138.4
+      ],
+      [
+        186.2,
+        136.3
+      ],
+      [
+        187.2,
+        134.0
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "67",
+    "floorId": "0",
+    "number": "67",
+    "kind": "passage",
+    "title": "Room 67",
+    "intro": "",
+    "polygon": [
+      [
+        0.9,
+        120.0
+      ],
+      [
+        17.6,
+        120.0
+      ],
+      [
+        17.6,
+        110.1
+      ],
+      [
+        0.9,
+        110.1
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "66",
+    "floorId": "0",
+    "number": "66",
+    "kind": "passage",
+    "title": "Room 66",
+    "intro": "",
+    "polygon": [
+      [
+        17.9,
+        120.0
+      ],
+      [
+        25.7,
+        120.0
+      ],
+      [
+        25.7,
+        110.1
+      ],
+      [
+        17.9,
+        110.1
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "65",
+    "floorId": "0",
+    "number": "65",
+    "kind": "passage",
+    "title": "Room 65",
+    "intro": "",
+    "polygon": [
+      [
+        26.0,
+        120.0
+      ],
+      [
+        34.1,
+        120.0
+      ],
+      [
+        34.1,
+        110.1
+      ],
+      [
+        26.0,
+        110.1
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "64",
+    "floorId": "0",
+    "number": "64",
+    "kind": "gallery",
+    "title": "Goya and the War",
+    "intro": "On the second of May 1808, the people of Madrid rose against the army of Napoleon. The answer came quickly. Before dawn the next day, French soldiers shot hundreds of people. Six years later, Goya painted those events. In this room the guide stops at the second part of the story, the shootings. Prepare yourself for a hard picture. It has no heroes on horses and no flags. It has a lantern, a wall of soldiers and a man in a white shirt. Stand in the centre and look at him first. Then look at the soldiers. You will notice that they have no faces.",
+    "polygon": [
+      [
+        34.2,
+        120.0
+      ],
+      [
+        42.2,
+        120.0
+      ],
+      [
+        42.2,
+        110.1
+      ],
+      [
+        34.2,
+        110.1
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Francisco Goya",
+        "url": "https://en.wikipedia.org/wiki/Francisco_Goya"
+      }
+    ]
+  },
+  {
+    "id": "75",
+    "floorId": "0",
+    "number": "75",
+    "kind": "gallery",
+    "title": "History on a Huge Canvas",
+    "intro": "One enormous painting waits here, and it is almost a political speech. The Execution of Torrijos tells the end of a general who fought for freedom in Spain. Antonio Gisbert finished it in 1888, more than half a century after the event. The government ordered it. At that time, paintings like this one taught people the history of their country. The figures are as big as real people, and they stand very close to us. Do not go near it immediately. Read the line of men from left to right, as if it were a sentence. Then lower your eyes to the sand.",
+    "polygon": [
+      [
+        47.8,
+        136.5
+      ],
+      [
+        87.2,
+        136.5
+      ],
+      [
+        87.2,
+        126.5
+      ],
+      [
+        47.8,
+        126.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Antonio Gisbert",
+        "url": "https://en.wikipedia.org/wiki/Antonio_Gisbert"
+      }
+    ]
+  },
+  {
+    "id": "49",
+    "floorId": "0",
+    "number": "49",
+    "kind": "gallery",
+    "title": "Raphael in Rome",
+    "intro": "This room takes you to Rome at the start of the sixteenth century. Popes and cardinals wanted the best artists near them, and Raphael was one of the most loved. Here the guide stops at a single face: a young cardinal in red silk. His name is lost, but his look is not. Take a moment to notice how few things the painter needs. There is a red cape, a white sleeve, a dark background and two calm eyes. Stand in the middle of the room first, and then come closer. Which version of the man do you prefer, the one from far away or the one from close by?",
+    "polygon": [
+      [
+        112.6,
+        136.5
+      ],
+      [
+        152.9,
+        136.5
+      ],
+      [
+        152.9,
+        126.4
+      ],
+      [
+        112.6,
+        126.4
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Raphael",
+        "url": "https://en.wikipedia.org/wiki/Raphael"
+      }
+    ]
+  },
+  {
+    "id": "50",
+    "floorId": "0",
+    "number": "50",
+    "kind": "passage",
+    "title": "Room 50",
+    "intro": "",
+    "polygon": [
+      [
+        157.0,
+        136.5
+      ],
+      [
+        166.1,
+        136.5
+      ],
+      [
+        166.1,
+        126.2
+      ],
+      [
+        157.0,
+        126.2
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "63B",
+    "floorId": "0",
+    "number": "63B",
+    "kind": "passage",
+    "title": "Room 63B",
+    "intro": "",
+    "polygon": [
+      [
+        43.9,
+        125.1
+      ],
+      [
+        51.5,
+        125.1
+      ],
+      [
+        51.5,
+        115.3
+      ],
+      [
+        43.9,
+        115.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "62B",
+    "floorId": "0",
+    "number": "62B",
+    "kind": "passage",
+    "title": "Room 62B",
+    "intro": "",
+    "polygon": [
+      [
+        52.0,
+        125.1
+      ],
+      [
+        59.2,
+        125.1
+      ],
+      [
+        59.2,
+        115.3
+      ],
+      [
+        52.0,
+        115.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "61B",
+    "floorId": "0",
+    "number": "61B",
+    "kind": "gallery",
+    "title": "A Queen's Last Wishes",
+    "intro": "In the nineteenth century, Spain looked back at its own past. Painters filled huge canvases with kings, queens and famous deaths, and the public loved them. The picture in this room is one of the best of that kind. Eduardo Rosales imagines the last days of Queen Isabella the Catholic. He does not shout. He uses a white bed, a dark room and a group of silent people. Look at the space between the figures. You can almost feel the air in the bedroom. Then think about the painter. He was still in his twenties when he made this, and it changed his life.",
+    "polygon": [
+      [
+        59.5,
+        125.1
+      ],
+      [
+        74.6,
+        125.1
+      ],
+      [
+        74.6,
+        115.3
+      ],
+      [
+        59.5,
+        115.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Eduardo Rosales",
+        "url": "https://en.wikipedia.org/wiki/Eduardo_Rosales"
+      }
+    ]
+  },
+  {
+    "id": "55B",
+    "floorId": "0",
+    "number": "55B",
+    "kind": "gallery",
+    "title": "Dürer, Three Times",
+    "intro": "Three works by the same man meet here. Albrecht Dürer came from Nuremberg, in Germany, and he travelled to Italy to learn. The first picture is a portrait of himself at twenty-six, with his best clothes and a very steady look. The other two are Adam and Eve, painted nine years later. They are as tall as real people. Together they show his two great interests: the place of the artist in the world, and the beauty of the human body. Look at his hands in the self-portrait. He hides them in soft gloves. Then look at how those same hands painted skin, hair and leaves.",
+    "polygon": [
+      [
+        117.6,
+        125.1
+      ],
+      [
+        125.1,
+        125.1
+      ],
+      [
+        125.1,
+        115.3
+      ],
+      [
+        117.6,
+        115.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Albrecht Dürer",
+        "url": "https://en.wikipedia.org/wiki/Albrecht_D%C3%BCrer"
+      }
+    ]
+  },
+  {
+    "id": "56B",
+    "floorId": "0",
+    "number": "56B",
+    "kind": "gallery",
+    "title": "Italy Finds a New Space",
+    "intro": "Three small worlds open in this room. All of them were painted in Italy in the fifteenth century. Fra Angelico shows an angel who brings news to Mary, under a light porch. Mantegna shows the last hours of Mary's life, in front of a real lake. Antonello da Messina shows the dead Christ in the arms of a small angel. These painters wanted to create a space that you could walk into. They used floors, columns and windows to do it. Look for the lines that go from the front to the back. Then look at the landscapes, because each one is also part of the story.",
+    "polygon": [
+      [
+        125.4,
+        125.1
+      ],
+      [
+        140.4,
+        125.1
+      ],
+      [
+        140.4,
+        115.3
+      ],
+      [
+        125.4,
+        115.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Annunciation (Fra Angelico, Madrid)",
+        "url": "https://en.wikipedia.org/wiki/Annunciation_(Fra_Angelico,_Madrid)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Anunciación (Fra Angelico, Madrid)",
+        "url": "https://es.wikipedia.org/wiki/Anunciaci%C3%B3n_(Fra_Angelico,_Madrid)"
+      },
+      {
+        "label": "Wikipedia: Death of the Virgin (Mantegna)",
+        "url": "https://en.wikipedia.org/wiki/Death_of_the_Virgin_(Mantegna)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Tránsito de la Virgen (Mantegna)",
+        "url": "https://es.wikipedia.org/wiki/Tr%C3%A1nsito_de_la_Virgen_(Mantegna)"
+      },
+      {
+        "label": "Wikipedia (Spanish): Cristo muerto sostenido por un ángel (Antonello da Messina)",
+        "url": "https://es.wikipedia.org/wiki/Cristo_muerto_sostenido_por_un_%C3%A1ngel_(Antonello_da_Messina)"
+      }
+    ]
+  },
+  {
+    "id": "57B",
+    "floorId": "0",
+    "number": "57B",
+    "kind": "passage",
+    "title": "Room 57B",
+    "intro": "",
+    "polygon": [
+      [
+        140.8,
+        125.1
+      ],
+      [
+        148.1,
+        125.1
+      ],
+      [
+        148.1,
+        115.3
+      ],
+      [
+        140.8,
+        115.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "63",
+    "floorId": "0",
+    "number": "63",
+    "kind": "passage",
+    "title": "Room 63",
+    "intro": "",
+    "polygon": [
+      [
+        43.9,
+        114.0
+      ],
+      [
+        51.5,
+        114.0
+      ],
+      [
+        51.5,
+        105.2
+      ],
+      [
+        43.9,
+        105.2
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "62",
+    "floorId": "0",
+    "number": "62",
+    "kind": "passage",
+    "title": "Room 62",
+    "intro": "",
+    "polygon": [
+      [
+        52.0,
+        114.0
+      ],
+      [
+        59.2,
+        114.0
+      ],
+      [
+        59.2,
+        105.2
+      ],
+      [
+        52.0,
+        105.2
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "61",
+    "floorId": "0",
+    "number": "61",
+    "kind": "passage",
+    "title": "Room 61",
+    "intro": "",
+    "polygon": [
+      [
+        59.5,
+        114.0
+      ],
+      [
+        74.7,
+        114.0
+      ],
+      [
+        74.7,
+        105.2
+      ],
+      [
+        59.5,
+        105.2
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "60",
+    "floorId": "0",
+    "number": "60",
+    "kind": "passage",
+    "title": "Room 60",
+    "intro": "",
+    "polygon": [
+      [
+        75.0,
+        114.0
+      ],
+      [
+        82.3,
+        114.0
+      ],
+      [
+        82.3,
+        105.2
+      ],
+      [
+        75.0,
+        105.2
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "55",
+    "floorId": "0",
+    "number": "55",
+    "kind": "gallery",
+    "title": "Portraits for a King",
+    "intro": "Philip the Second used portraits as other people use letters. They travelled, they introduced people and they showed power. The two portraits in this stop come from his court. One shows the king himself, in black. The other shows his daughter, in white silk and pearls. Put them side by side in your mind. Both people stand almost without movement, and neither of them tells you what they feel. That distance was part of the message. There is also a story about names here. One of the pictures was painted by a woman, and for a long time people gave the credit to a man.",
+    "polygon": [
+      [
+        117.6,
+        114.0
+      ],
+      [
+        125.1,
+        114.0
+      ],
+      [
+        125.1,
+        105.2
+      ],
+      [
+        117.6,
+        105.2
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Sofonisba Anguissola",
+        "url": "https://en.wikipedia.org/wiki/Sofonisba_Anguissola"
+      },
+      {
+        "label": "Wikipedia: Alonso Sánchez Coello",
+        "url": "https://en.wikipedia.org/wiki/Alonso_S%C3%A1nchez_Coello"
+      }
+    ]
+  },
+  {
+    "id": "56",
+    "floorId": "0",
+    "number": "56",
+    "kind": "gallery",
+    "title": "Faces of the Sixteenth Century",
+    "intro": "In this room you will meet two powerful women and one very bad doctor. Titian painted the empress Isabella when she was already dead, and he made her look like a memory. Antonis Mor painted Mary Tudor, the queen of England, and made her look completely present. One looks away and the other looks straight at you. Between them, the third picture changes the mood. A smiling man opens the forehead of his patient in the middle of a town. It is a joke, but a cruel one. Use this room to compare how painters build a character. Look at the eyes, the hands and the clothes.",
+    "polygon": [
+      [
+        125.4,
+        114.0
+      ],
+      [
+        140.4,
+        114.0
+      ],
+      [
+        140.4,
+        105.2
+      ],
+      [
+        125.4,
+        105.2
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Titian",
+        "url": "https://en.wikipedia.org/wiki/Titian"
+      }
+    ]
+  },
+  {
+    "id": "57",
+    "floorId": "0",
+    "number": "57",
+    "kind": "passage",
+    "title": "Room 57",
+    "intro": "",
+    "polygon": [
+      [
+        140.8,
+        114.0
+      ],
+      [
+        148.1,
+        114.0
+      ],
+      [
+        148.1,
+        105.2
+      ],
+      [
+        140.8,
+        105.2
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "58",
+    "floorId": "0",
+    "number": "58",
+    "kind": "gallery",
+    "title": "A Room for One Painting",
+    "intro": "Some paintings fill a room even when you stand far away from them. The Descent from the Cross, by Rogier van der Weyden, is one of those. It was made in the fifteenth century for a chapel in Leuven, in today's Belgium. Stay near the door for a moment. From there, look only at the shapes: the long curve of Christ and the same curve in his mother. After that, walk closer and look at the faces, one by one. You will find tears, red eyes and tired hands. People have copied and admired this picture for almost six hundred years. Give it at least five minutes of silence.",
+    "polygon": [
+      [
+        148.5,
+        114.0
+      ],
+      [
+        156.1,
+        114.0
+      ],
+      [
+        156.1,
+        105.2
+      ],
+      [
+        148.5,
+        105.2
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Rogier van der Weyden",
+        "url": "https://en.wikipedia.org/wiki/Rogier_van_der_Weyden"
+      }
+    ]
+  },
+  {
+    "id": "63A",
+    "floorId": "0",
+    "number": "63A",
+    "kind": "passage",
+    "title": "Room 63A",
+    "intro": "",
+    "polygon": [
+      [
+        43.9,
+        104.0
+      ],
+      [
+        51.5,
+        104.0
+      ],
+      [
+        51.5,
+        94.6
+      ],
+      [
+        43.9,
+        94.6
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "62A",
+    "floorId": "0",
+    "number": "62A",
+    "kind": "gallery",
+    "title": "A Portrait of Goya",
+    "intro": "You will meet the work of Francisco de Goya in several rooms of this museum. In this one you meet the man. Vicente López painted him in 1826, when Goya was eighty years old. The two artists were very different. López was careful and exact. Goya was free and often dark. But there is respect in this portrait, and friendship too. Look at the face before you look at anything else. This is the person who painted the royal family, the Majas and the shootings of the Third of May. If you see those pictures later, try to remember these eyes.",
+    "polygon": [
+      [
+        52.0,
+        104.0
+      ],
+      [
+        59.2,
+        104.0
+      ],
+      [
+        59.2,
+        94.6
+      ],
+      [
+        52.0,
+        94.6
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Vicente López Portaña",
+        "url": "https://en.wikipedia.org/wiki/Vicente_L%C3%B3pez_Porta%C3%B1a"
+      },
+      {
+        "label": "Wikipedia: Francisco Goya",
+        "url": "https://en.wikipedia.org/wiki/Francisco_Goya"
+      }
+    ]
+  },
+  {
+    "id": "61A",
+    "floorId": "0",
+    "number": "61A",
+    "kind": "passage",
+    "title": "Room 61A",
+    "intro": "",
+    "polygon": [
+      [
+        59.6,
+        104.0
+      ],
+      [
+        74.7,
+        104.0
+      ],
+      [
+        74.7,
+        94.6
+      ],
+      [
+        59.6,
+        94.6
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "60A",
+    "floorId": "0",
+    "number": "60A",
+    "kind": "gallery",
+    "title": "Sorolla and the Sea",
+    "intro": "Here the museum fills with sun. Joaquín Sorolla was born in Valencia, beside the Mediterranean, and the beach became one of his great subjects. He often worked outside, in front of the real thing, because light changes very fast. The picture in this stop shows three boys at the edge of the water. It dates from 1909, so it is one of the most modern works of the route. If you have just seen dark rooms with kings and saints, wait for your eyes to change. Then look for the colours inside the shadows. They are not black at all.",
+    "polygon": [
+      [
+        75.0,
+        104.0
+      ],
+      [
+        82.3,
+        104.0
+      ],
+      [
+        82.3,
+        94.6
+      ],
+      [
+        75.0,
+        94.6
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Joaquín Sorolla",
+        "url": "https://en.wikipedia.org/wiki/Joaqu%C3%ADn_Sorolla"
+      }
+    ]
+  },
+  {
+    "id": "55A",
+    "floorId": "0",
+    "number": "55A",
+    "kind": "gallery",
+    "title": "Two Visions of Death",
+    "intro": "Two painters from the Low Countries think about death in this room, and they could not be more different. Patinir gives us a wide, quiet river and one small boat. A single soul must choose where to go. Bruegel gives us noise, fire and an army of skeletons, and nobody can choose anything. About forty years separate the two pictures. Both are full of tiny details, so do not hurry. Begin with the calm one. Look at its blue distance and find the boat. Then turn to the other and let your eyes move from group to group. Which of the two stays with you for longer?",
+    "polygon": [
+      [
+        117.6,
+        104.0
+      ],
+      [
+        125.1,
+        104.0
+      ],
+      [
+        125.1,
+        94.6
+      ],
+      [
+        117.6,
+        94.6
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Pieter Bruegel the Elder",
+        "url": "https://en.wikipedia.org/wiki/Pieter_Bruegel_the_Elder"
+      },
+      {
+        "label": "Wikipedia: Joachim Patinir",
+        "url": "https://en.wikipedia.org/wiki/Joachim_Patinir"
+      }
+    ]
+  },
+  {
+    "id": "56A",
+    "floorId": "0",
+    "number": "56A",
+    "kind": "gallery",
+    "title": "Bosch and his Strange World",
+    "intro": "Very few rooms ask for so much patience, and very few give so much back. Here hangs The Garden of Earthly Delights, by Hieronymus Bosch. He lived in the Low Countries around the year 1500. His pictures were already famous then, and the Spanish king Philip the Second loved them. Do not try to understand everything at once. Nobody can. Choose one panel and one corner. Look for an animal, a fruit or a machine, and ask yourself what it is doing there. Then take three steps back and look at the whole. The room can be busy, so wait for a place near the front.",
+    "polygon": [
+      [
+        125.4,
+        104.0
+      ],
+      [
+        140.4,
+        104.0
+      ],
+      [
+        140.4,
+        94.6
+      ],
+      [
+        125.4,
+        94.6
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Hieronymus Bosch",
+        "url": "https://en.wikipedia.org/wiki/Hieronymus_Bosch"
+      }
+    ]
+  },
+  {
+    "id": "57A",
+    "floorId": "0",
+    "number": "57A",
+    "kind": "passage",
+    "title": "Room 57A",
+    "intro": "",
+    "polygon": [
+      [
+        140.8,
+        104.0
+      ],
+      [
+        148.1,
+        104.0
+      ],
+      [
+        148.1,
+        94.6
+      ],
+      [
+        140.8,
+        94.6
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "58A",
+    "floorId": "0",
+    "number": "58A",
+    "kind": "gallery",
+    "title": "Memling's Quiet Kings",
+    "intro": "After strong emotions, here is some calm. Hans Memling worked in the Low Countries in the fifteenth century. He learned from the art of Rogier van der Weyden, but his voice is softer. His triptych tells three moments from the first days of Jesus. A triptych is a picture in three parts, and the side parts can usually close like doors. Look at the buildings. The stable, the walls and the church give each scene its own room. Then look at the people. Nobody shouts and nobody runs. Walk slowly from left to right, and let the story happen at its own speed.",
+    "polygon": [
+      [
+        148.5,
+        104.0
+      ],
+      [
+        156.1,
+        104.0
+      ],
+      [
+        156.1,
+        94.6
+      ],
+      [
+        148.5,
+        94.6
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Hans Memling",
+        "url": "https://en.wikipedia.org/wiki/Hans_Memling"
+      }
+    ]
+  },
+  {
+    "id": "52C",
+    "floorId": "0",
+    "number": "52C",
+    "kind": "passage",
+    "title": "Room 52C",
+    "intro": "",
+    "polygon": [
+      [
+        156.9,
+        152.6
+      ],
+      [
+        173.2,
+        152.6
+      ],
+      [
+        173.2,
+        142.8
+      ],
+      [
+        156.9,
+        142.8
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "52B",
+    "floorId": "0",
+    "number": "52B",
+    "kind": "passage",
+    "title": "Room 52B",
+    "intro": "",
+    "polygon": [
+      [
+        173.5,
+        152.6
+      ],
+      [
+        181.6,
+        152.6
+      ],
+      [
+        181.6,
+        142.8
+      ],
+      [
+        173.5,
+        142.8
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "52A",
+    "floorId": "0",
+    "number": "52A",
+    "kind": "passage",
+    "title": "Room 52A",
+    "intro": "",
+    "polygon": [
+      [
+        182.1,
+        152.6
+      ],
+      [
+        198.9,
+        152.6
+      ],
+      [
+        198.9,
+        142.8
+      ],
+      [
+        182.1,
+        142.8
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "51C",
+    "floorId": "0",
+    "number": "51C",
+    "kind": "passage",
+    "title": "Room 51C",
+    "intro": "",
+    "polygon": [
+      [
+        157.0,
+        119.9
+      ],
+      [
+        173.4,
+        119.9
+      ],
+      [
+        173.4,
+        110.1
+      ],
+      [
+        157.0,
+        110.1
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "51B",
+    "floorId": "0",
+    "number": "51B",
+    "kind": "passage",
+    "title": "Room 51B",
+    "intro": "",
+    "polygon": [
+      [
+        173.7,
+        119.9
+      ],
+      [
+        181.5,
+        119.9
+      ],
+      [
+        181.5,
+        110.1
+      ],
+      [
+        173.7,
+        110.1
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "51A",
+    "floorId": "0",
+    "number": "51A",
+    "kind": "gallery",
+    "title": "Gold and Faith in Spain",
+    "intro": "Two large religious pictures wait for you here. Both were made in Spain in the last part of the fifteenth century, and both put one figure on a throne. In the first, a saint sits among towers of gold. In the second, Mary receives the visit of a king and a queen. Spanish painters of that time looked north, to Flanders. From there they learned to paint skin, cloth and light with great care. At the same time, their clients still loved gold. Look for both things in each picture: the shine of the surface and the truth of the faces. Then compare the two thrones.",
+    "polygon": [
+      [
+        181.9,
+        119.9
+      ],
+      [
+        199.0,
+        119.9
+      ],
+      [
+        199.0,
+        110.1
+      ],
+      [
+        181.9,
+        110.1
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia (Spanish): Santo Domingo de Silos (Bartolomé Bermejo)",
+        "url": "https://es.wikipedia.org/wiki/Santo_Domingo_de_Silos_(Bartolom%C3%A9_Bermejo)"
+      },
+      {
+        "label": "Wikipedia (Spanish): La Virgen de los Reyes Católicos",
+        "url": "https://es.wikipedia.org/wiki/La_Virgen_de_los_Reyes_Cat%C3%B3licos"
+      }
+    ]
+  },
+  {
+    "id": "muses",
+    "floorId": "0",
+    "number": "Muses",
+    "kind": "passage",
+    "title": "Room of the Muses",
+    "intro": "",
+    "polygon": [
+      [
+        92.6,
+        123.3
+      ],
+      [
+        107.3,
+        123.3
+      ],
+      [
+        107.3,
+        112.7
+      ],
+      [
+        116.9,
+        112.7
+      ],
+      [
+        116.9,
+        104.0
+      ],
+      [
+        110.4,
+        104.0
+      ],
+      [
+        107.7,
+        99.8
+      ],
+      [
+        103.7,
+        97.2
+      ],
+      [
+        99.9,
+        96.7
+      ],
+      [
+        96.0,
+        97.2
+      ],
+      [
+        92.0,
+        99.8
+      ],
+      [
+        89.5,
+        104.0
+      ],
+      [
+        83.2,
+        104.0
+      ],
+      [
+        83.2,
+        112.7
+      ],
+      [
+        92.6,
+        112.7
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "jeronimos",
+    "floorId": "0",
+    "number": "Hall",
+    "kind": "passage",
+    "title": "Jerónimos Hall",
+    "intro": "",
+    "polygon": [
+      [
+        83.2,
+        104.0
+      ],
+      [
+        88.6,
+        104.0
+      ],
+      [
+        88.6,
+        88.0
+      ],
+      [
+        111.5,
+        88.0
+      ],
+      [
+        111.5,
+        104.0
+      ],
+      [
+        116.9,
+        104.0
+      ],
+      [
+        116.9,
+        93.8
+      ],
+      [
+        147.1,
+        93.8
+      ],
+      [
+        147.1,
+        88.4
+      ],
+      [
+        142.7,
+        88.4
+      ],
+      [
+        142.7,
+        80.4
+      ],
+      [
+        145.9,
+        80.4
+      ],
+      [
+        145.9,
+        75.0
+      ],
+      [
+        136.9,
+        75.0
+      ],
+      [
+        127.2,
+        65.5
+      ],
+      [
+        124.8,
+        55.9
+      ],
+      [
+        120.3,
+        25.9
+      ],
+      [
+        107.7,
+        25.1
+      ],
+      [
+        112.9,
+        62.1
+      ],
+      [
+        108.1,
+        63.0
+      ],
+      [
+        107.7,
+        68.7
+      ],
+      [
+        31.0,
+        80.4
+      ],
+      [
+        31.0,
+        87.3
+      ],
+      [
+        55.1,
+        87.3
+      ],
+      [
+        55.1,
+        93.8
+      ],
+      [
+        83.2,
+        93.8
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "corridor-0a",
+    "floorId": "0",
+    "number": "Corridor",
+    "kind": "passage",
+    "title": "Corridor",
+    "intro": "",
+    "polygon": [
+      [
+        0.9,
+        141.7
+      ],
+      [
+        40.0,
+        141.7
+      ],
+      [
+        40.0,
+        139.7
+      ],
+      [
+        15.5,
+        139.7
+      ],
+      [
+        15.5,
+        136.7
+      ],
+      [
+        0.9,
+        136.7
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "corridor-0b",
+    "floorId": "0",
+    "number": "Corridor",
+    "kind": "passage",
+    "title": "Corridor",
+    "intro": "",
+    "polygon": [
+      [
+        13.6,
+        123.2
+      ],
+      [
+        35.0,
+        123.2
+      ],
+      [
+        35.0,
+        121.4
+      ],
+      [
+        13.6,
+        121.4
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "corridor-0c",
+    "floorId": "0",
+    "number": "Corridor",
+    "kind": "passage",
+    "title": "Corridor",
+    "intro": "",
+    "polygon": [
+      [
+        44.6,
+        141.9
+      ],
+      [
+        90.3,
+        141.9
+      ],
+      [
+        90.3,
+        145.2
+      ],
+      [
+        94.3,
+        145.2
+      ],
+      [
+        94.3,
+        137.5
+      ],
+      [
+        46.9,
+        137.5
+      ],
+      [
+        46.9,
+        125.1
+      ],
+      [
+        44.6,
+        125.1
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "corridor-0d",
+    "floorId": "0",
+    "number": "Corridor",
+    "kind": "passage",
+    "title": "Corridor",
+    "intro": "",
+    "polygon": [
+      [
+        88.2,
+        137.5
+      ],
+      [
+        90.4,
+        137.5
+      ],
+      [
+        90.4,
+        115.3
+      ],
+      [
+        83.2,
+        115.3
+      ],
+      [
+        83.2,
+        125.1
+      ],
+      [
+        88.2,
+        125.1
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "corridor-0e",
+    "floorId": "0",
+    "number": "Corridor",
+    "kind": "passage",
+    "title": "Corridor",
+    "intro": "",
+    "polygon": [
+      [
+        109.6,
+        137.5
+      ],
+      [
+        111.7,
+        137.5
+      ],
+      [
+        111.7,
+        125.1
+      ],
+      [
+        114.9,
+        125.1
+      ],
+      [
+        114.9,
+        115.3
+      ],
+      [
+        109.6,
+        115.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "corridor-0f",
+    "floorId": "0",
+    "number": "Corridor",
+    "kind": "passage",
+    "title": "Corridor",
+    "intro": "",
+    "polygon": [
+      [
+        105.7,
+        145.2
+      ],
+      [
+        109.8,
+        145.2
+      ],
+      [
+        109.8,
+        141.9
+      ],
+      [
+        156.0,
+        141.9
+      ],
+      [
+        156.0,
+        115.1
+      ],
+      [
+        148.3,
+        115.1
+      ],
+      [
+        148.3,
+        125.1
+      ],
+      [
+        153.8,
+        125.1
+      ],
+      [
+        153.8,
+        137.5
+      ],
+      [
+        105.7,
+        137.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "stairs-0a",
+    "floorId": "0",
+    "number": "Stairs",
+    "kind": "passage",
+    "title": "Stairs",
+    "intro": "",
+    "polygon": [
+      [
+        157.0,
+        141.7
+      ],
+      [
+        168.5,
+        141.7
+      ],
+      [
+        168.5,
+        137.6
+      ],
+      [
+        157.0,
+        137.6
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "stairs-0b",
+    "floorId": "0",
+    "number": "Stairs",
+    "kind": "passage",
+    "title": "Stairs",
+    "intro": "",
+    "polygon": [
+      [
+        157.0,
+        125.1
+      ],
+      [
+        168.5,
+        125.1
+      ],
+      [
+        168.5,
+        120.8
+      ],
+      [
+        157.0,
+        120.8
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "38",
+    "floorId": "1",
+    "number": "38",
+    "kind": "gallery",
+    "title": "The Maja",
+    "intro": "Who was she? People have asked this question for more than two hundred years, and there is still no sure answer. In this room Goya shows us a woman without clothes and without a story. She is not Venus and she is not a nymph. She is just a person who looks back at us. That was dangerous in Spain at that time, and the Inquisition wanted to know more about it. Think about the first place where the picture hung: a private room in the house of a powerful man. Then think about this one, where everybody can see it. The painting is the same, but its life is not.",
+    "polygon": [
+      [
+        0.8,
+        152.6
+      ],
+      [
+        9.4,
+        152.6
+      ],
+      [
+        9.4,
+        142.9
+      ],
+      [
+        0.8,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Francisco Goya",
+        "url": "https://en.wikipedia.org/wiki/Francisco_Goya"
+      }
+    ]
+  },
+  {
+    "id": "37",
+    "floorId": "1",
+    "number": "37",
+    "kind": "passage",
+    "title": "Room 37",
+    "intro": "",
+    "polygon": [
+      [
+        9.9,
+        152.6
+      ],
+      [
+        17.3,
+        152.6
+      ],
+      [
+        17.3,
+        142.9
+      ],
+      [
+        9.9,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "36",
+    "floorId": "1",
+    "number": "36",
+    "kind": "passage",
+    "title": "Room 36",
+    "intro": "",
+    "polygon": [
+      [
+        17.7,
+        152.6
+      ],
+      [
+        25.4,
+        152.6
+      ],
+      [
+        25.4,
+        142.9
+      ],
+      [
+        17.7,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "35",
+    "floorId": "1",
+    "number": "35",
+    "kind": "passage",
+    "title": "Room 35",
+    "intro": "",
+    "polygon": [
+      [
+        25.9,
+        152.6
+      ],
+      [
+        33.7,
+        152.6
+      ],
+      [
+        33.7,
+        142.9
+      ],
+      [
+        25.9,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "34",
+    "floorId": "1",
+    "number": "34",
+    "kind": "passage",
+    "title": "Room 34",
+    "intro": "",
+    "polygon": [
+      [
+        34.2,
+        152.6
+      ],
+      [
+        43.1,
+        152.6
+      ],
+      [
+        43.1,
+        142.9
+      ],
+      [
+        34.2,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "44",
+    "floorId": "1",
+    "number": "44",
+    "kind": "passage",
+    "title": "Room 44",
+    "intro": "",
+    "polygon": [
+      [
+        156.8,
+        152.6
+      ],
+      [
+        164.6,
+        152.6
+      ],
+      [
+        164.6,
+        142.9
+      ],
+      [
+        156.8,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "43",
+    "floorId": "1",
+    "number": "43",
+    "kind": "passage",
+    "title": "Room 43",
+    "intro": "",
+    "polygon": [
+      [
+        165.1,
+        152.6
+      ],
+      [
+        173.2,
+        152.6
+      ],
+      [
+        173.2,
+        142.9
+      ],
+      [
+        165.1,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "42",
+    "floorId": "1",
+    "number": "42",
+    "kind": "gallery",
+    "title": "Titian's River of Wine",
+    "intro": "You can almost hear this room before you see it. Titian painted a party on the island of Andros, where a river of wine runs through the grass. The Duke of Ferrara wanted pictures of the ancient gods for a private room in his palace. Artists fell in love with them. Rubens made his own copy to learn from it. Look for singers, dancers, people who drink and people who cannot drink any more. Then look at the trees, the sea and the clouds. They are as alive as the people are. Do not forget the sheet of music on the ground.",
+    "polygon": [
+      [
+        173.6,
+        152.6
+      ],
+      [
+        181.7,
+        152.6
+      ],
+      [
+        181.7,
+        142.9
+      ],
+      [
+        173.6,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Titian",
+        "url": "https://en.wikipedia.org/wiki/Titian"
+      }
+    ]
+  },
+  {
+    "id": "41",
+    "floorId": "1",
+    "number": "41",
+    "kind": "passage",
+    "title": "Room 41",
+    "intro": "",
+    "polygon": [
+      [
+        182.1,
+        152.6
+      ],
+      [
+        189.7,
+        152.6
+      ],
+      [
+        189.7,
+        142.9
+      ],
+      [
+        182.1,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "40",
+    "floorId": "1",
+    "number": "40",
+    "kind": "passage",
+    "title": "Room 40",
+    "intro": "",
+    "polygon": [
+      [
+        190.3,
+        152.6
+      ],
+      [
+        198.9,
+        152.6
+      ],
+      [
+        198.9,
+        142.9
+      ],
+      [
+        190.3,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "23",
+    "floorId": "1",
+    "number": "23",
+    "kind": "gallery",
+    "title": "Tiepolo, from Venice to Madrid",
+    "intro": "Giovanni Battista Tiepolo was one of the great painters of Venice in the eighteenth century. He worked in Italy, in Germany and, at the end of his life, in Spain, for King Charles the Third. He died in Madrid in 1770. The picture in this room comes from those last years. It shows Mary on a globe, tall and serious among the clouds. Notice how cool and clear the light is, and how the figures seem to have no weight. Stand below her and look up. That is how people saw her above the altar.",
+    "polygon": [
+      [
+        0.8,
+        119.9
+      ],
+      [
+        9.0,
+        119.9
+      ],
+      [
+        9.0,
+        110.3
+      ],
+      [
+        0.8,
+        110.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Giovanni Battista Tiepolo",
+        "url": "https://en.wikipedia.org/wiki/Giovanni_Battista_Tiepolo"
+      }
+    ]
+  },
+  {
+    "id": "22",
+    "floorId": "1",
+    "number": "22",
+    "kind": "passage",
+    "title": "Room 22",
+    "intro": "",
+    "polygon": [
+      [
+        9.3,
+        119.9
+      ],
+      [
+        17.4,
+        119.9
+      ],
+      [
+        17.4,
+        110.3
+      ],
+      [
+        9.3,
+        110.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "21",
+    "floorId": "1",
+    "number": "21",
+    "kind": "passage",
+    "title": "Room 21",
+    "intro": "",
+    "polygon": [
+      [
+        17.8,
+        119.9
+      ],
+      [
+        25.7,
+        119.9
+      ],
+      [
+        25.7,
+        110.3
+      ],
+      [
+        17.8,
+        110.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "20",
+    "floorId": "1",
+    "number": "20",
+    "kind": "passage",
+    "title": "Room 20",
+    "intro": "",
+    "polygon": [
+      [
+        26.1,
+        119.9
+      ],
+      [
+        33.9,
+        119.9
+      ],
+      [
+        33.9,
+        110.3
+      ],
+      [
+        26.1,
+        110.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "floorId": "1",
+    "number": "19",
+    "kind": "passage",
+    "title": "Room 19",
+    "intro": "",
+    "polygon": [
+      [
+        34.4,
+        119.9
+      ],
+      [
+        42.5,
+        119.9
+      ],
+      [
+        42.5,
+        110.3
+      ],
+      [
+        34.4,
+        110.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "floorId": "1",
+    "number": "6",
+    "kind": "gallery",
+    "title": "Caravaggio's Darkness",
+    "intro": "Around the year 1600, a painter in Rome turned off the lights. Caravaggio put his figures in dark spaces, and then he let one strong light fall on them. He worked quickly and with real people as models. Many artists in Europe learned from him. In this room you can see David and Goliath, a small canvas with a big effect. You do not see a battle, only what comes after it. Let your eyes get used to the dark parts first. Then follow the light from place to place. It shows you exactly what the painter wants you to see, and nothing more.",
+    "polygon": [
+      [
+        156.9,
+        119.9
+      ],
+      [
+        164.8,
+        119.9
+      ],
+      [
+        164.8,
+        110.3
+      ],
+      [
+        156.9,
+        110.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Caravaggio",
+        "url": "https://en.wikipedia.org/wiki/Caravaggio"
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "floorId": "1",
+    "number": "5",
+    "kind": "passage",
+    "title": "Room 5",
+    "intro": "",
+    "polygon": [
+      [
+        165.2,
+        119.9
+      ],
+      [
+        173.2,
+        119.9
+      ],
+      [
+        173.2,
+        110.3
+      ],
+      [
+        165.2,
+        110.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "floorId": "1",
+    "number": "4",
+    "kind": "passage",
+    "title": "Room 4",
+    "intro": "",
+    "polygon": [
+      [
+        173.7,
+        119.9
+      ],
+      [
+        181.7,
+        119.9
+      ],
+      [
+        181.7,
+        110.3
+      ],
+      [
+        173.7,
+        110.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "floorId": "1",
+    "number": "3",
+    "kind": "gallery",
+    "title": "Poussin and the Poets",
+    "intro": "Nicolas Poussin liked order. He was a French painter who worked in Rome, and he loved the ancient world and the art of Raphael. His pictures are planned like buildings, and every figure has its place and its reason. In this room he takes us to Mount Parnassus, where Apollo and the Muses live. The scene looks like a party, but nobody is really moving. Count the figures if you like, and look for the crowns of laurel. Then notice the colours: blue, yellow and red come back again and again, like notes in a song. This is painting for people who also love books.",
+    "polygon": [
+      [
+        182.2,
+        119.9
+      ],
+      [
+        189.7,
+        119.9
+      ],
+      [
+        189.7,
+        110.3
+      ],
+      [
+        182.2,
+        110.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Nicolas Poussin",
+        "url": "https://en.wikipedia.org/wiki/Nicolas_Poussin"
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "floorId": "1",
+    "number": "2",
+    "kind": "gallery",
+    "title": "Claude's Golden Light",
+    "intro": "Claude Lorrain came from Lorraine, today a part of France, but he spent most of his life in Italy. Landscape was his great subject. He put the sun itself in many of his paintings, and before him that was rare. In this room you can see one of them, a port at sunrise. Philip the Fourth ordered it for the Buen Retiro, his palace in Madrid. In pictures like this, the people are small and the light is the main character. Stand a little far away and half close your eyes. The sun is still there, in the middle of everything.",
+    "polygon": [
+      [
+        190.3,
+        119.9
+      ],
+      [
+        198.9,
+        119.9
+      ],
+      [
+        198.9,
+        110.3
+      ],
+      [
+        190.3,
+        110.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Claude Lorrain",
+        "url": "https://en.wikipedia.org/wiki/Claude_Lorrain"
+      }
+    ]
+  },
+  {
+    "id": "39",
+    "floorId": "1",
+    "number": "39",
+    "kind": "passage",
+    "title": "Room 39",
+    "intro": "",
+    "polygon": [
+      [
+        0.8,
+        136.3
+      ],
+      [
+        12.3,
+        136.3
+      ],
+      [
+        12.3,
+        126.9
+      ],
+      [
+        0.8,
+        126.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "32",
+    "floorId": "1",
+    "number": "32",
+    "kind": "gallery",
+    "title": "Goya and the Royal Family",
+    "intro": "By 1800 Goya was the most important painter at the Spanish court. He was also deaf, after an illness some years before. In this room the whole family of Charles the Fourth stands in front of him, and in front of us. They are dressed in silk and covered with medals. It should be a perfect image of power, but the faces are surprisingly human. Take your time with each one. Who looks at you? Who looks away? Who seems to be lost in their own thoughts? When you have finished, search in the shadow on the left. The painter is there, and he is watching too.",
+    "polygon": [
+      [
+        31.8,
+        138.3
+      ],
+      [
+        37.1,
+        138.3
+      ],
+      [
+        41.0,
+        134.5
+      ],
+      [
+        41.0,
+        129.3
+      ],
+      [
+        37.1,
+        125.4
+      ],
+      [
+        31.8,
+        125.4
+      ],
+      [
+        27.9,
+        129.3
+      ],
+      [
+        27.9,
+        134.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Francisco Goya",
+        "url": "https://en.wikipedia.org/wiki/Francisco_Goya"
+      }
+    ]
+  },
+  {
+    "id": "1",
+    "floorId": "1",
+    "number": "1",
+    "kind": "passage",
+    "title": "Room 1",
+    "intro": "",
+    "polygon": [
+      [
+        187.6,
+        132.0
+      ],
+      [
+        187.2,
+        129.4
+      ],
+      [
+        186.2,
+        126.9
+      ],
+      [
+        184.6,
+        124.8
+      ],
+      [
+        182.5,
+        123.2
+      ],
+      [
+        180.1,
+        122.2
+      ],
+      [
+        177.5,
+        121.9
+      ],
+      [
+        174.9,
+        122.2
+      ],
+      [
+        172.4,
+        123.2
+      ],
+      [
+        170.3,
+        124.8
+      ],
+      [
+        168.7,
+        126.9
+      ],
+      [
+        167.7,
+        129.4
+      ],
+      [
+        167.4,
+        132.0
+      ],
+      [
+        167.7,
+        134.6
+      ],
+      [
+        168.7,
+        137.0
+      ],
+      [
+        170.3,
+        139.1
+      ],
+      [
+        172.4,
+        140.7
+      ],
+      [
+        174.9,
+        141.7
+      ],
+      [
+        177.5,
+        142.1
+      ],
+      [
+        180.1,
+        141.7
+      ],
+      [
+        182.5,
+        140.7
+      ],
+      [
+        184.6,
+        139.1
+      ],
+      [
+        186.2,
+        137.0
+      ],
+      [
+        187.2,
+        134.6
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
       }
     ]
@@ -36,61 +3064,2325 @@
     "floorId": "1",
     "number": "29",
     "kind": "gallery",
-    "title": "Rubens",
-    "intro": "Large mythological paintings by Rubens, full of movement, colour and flesh.",
+    "title": "Rubens and the Joy of Painting",
+    "intro": "Peter Paul Rubens was a painter, a diplomat and a great traveller. He came to Madrid, studied the Titians of the king and never forgot them. The Prado owns a very large group of his works. In this stop we look at one of the most personal, The Three Graces. He did not paint it for a client. He kept it at home until the end of his life. Everything in it speaks of pleasure: the flowers, the water, the soft skin and the three sisters who hold each other. Let your eyes go around the circle, and enjoy how easily one form leads to the next.",
     "polygon": [
       [
-        24,
-        2
+        44.2,
+        137.4
       ],
       [
-        42,
-        2
+        65.3,
+        137.4
       ],
       [
-        42,
-        12
+        65.3,
+        126.5
       ],
       [
-        24,
-        12
+        44.2,
+        126.5
       ]
     ],
     "sources": [
       {
-        "label": "Museum plan, January 2023",
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Peter Paul Rubens",
+        "url": "https://en.wikipedia.org/wiki/Peter_Paul_Rubens"
+      }
+    ]
+  },
+  {
+    "id": "28",
+    "floorId": "1",
+    "number": "28",
+    "kind": "passage",
+    "title": "Room 28",
+    "intro": "",
+    "polygon": [
+      [
+        65.4,
+        137.4
+      ],
+      [
+        88.6,
+        137.4
+      ],
+      [
+        88.6,
+        126.5
+      ],
+      [
+        65.4,
+        126.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
       }
     ]
   },
   {
-    "id": "56A",
-    "floorId": "0",
-    "number": "56A",
-    "kind": "gallery",
-    "title": "Bosch",
-    "intro": "The imagination of Hieronymus Bosch, collected with passion by Philip II.",
+    "id": "27",
+    "floorId": "1",
+    "number": "27",
+    "kind": "passage",
+    "title": "Room 27",
+    "intro": "",
     "polygon": [
       [
-        4,
-        -6
+        88.7,
+        137.4
       ],
       [
-        16,
-        -6
+        110.1,
+        137.4
       ],
       [
-        16,
-        4
+        110.1,
+        126.5
       ],
       [
-        4,
-        4
+        88.7,
+        126.5
       ]
     ],
     "sources": [
       {
-        "label": "Museum plan, January 2023",
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "26",
+    "floorId": "1",
+    "number": "26",
+    "kind": "gallery",
+    "title": "Myths and Miracles",
+    "intro": "A race, a nap and a request for help: that is what happens in this room. Two of the pictures are by Paolo Veronese, who worked in Venice and loved rich cloth and bright skies. One tells the story of Venus and Adonis, and the other shows a Roman officer on his knees. The third is by Guido Reni, from Bologna. His two runners cross in the night like dancers. The stories are very different, but all three painters choose the same kind of moment. It is the second before something changes. In front of each picture, ask yourself what will happen next.",
+    "polygon": [
+      [
+        110.3,
+        137.4
+      ],
+      [
+        132.5,
+        137.4
+      ],
+      [
+        132.5,
+        126.5
+      ],
+      [
+        110.3,
+        126.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Paolo Veronese",
+        "url": "https://en.wikipedia.org/wiki/Paolo_Veronese"
+      },
+      {
+        "label": "Wikipedia: Guido Reni",
+        "url": "https://en.wikipedia.org/wiki/Guido_Reni"
+      }
+    ]
+  },
+  {
+    "id": "25",
+    "floorId": "1",
+    "number": "25",
+    "kind": "gallery",
+    "title": "Venice on a Grand Scale",
+    "intro": "Welcome to Venice, or at least to its painters. In the sixteenth century they loved colour, light and big stories. Tintoretto brings us a long hall where the disciples take off their shoes. Titian brings us a general in front of his soldiers, and then Adam and Eve under a tree. Try to see how each picture uses space. Tintoretto pulls you into the distance. Titian puts the bodies close to you. This is also a good room to move around. Look at the long painting from its right end, and you will find that everything in it changes place.",
+    "polygon": [
+      [
+        132.6,
+        137.4
+      ],
+      [
+        156.0,
+        137.4
+      ],
+      [
+        156.0,
+        126.5
+      ],
+      [
+        132.6,
+        126.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Tintoretto",
+        "url": "https://en.wikipedia.org/wiki/Tintoretto"
+      },
+      {
+        "label": "Wikipedia: Titian",
+        "url": "https://en.wikipedia.org/wiki/Titian"
+      }
+    ]
+  },
+  {
+    "id": "24",
+    "floorId": "1",
+    "number": "24",
+    "kind": "gallery",
+    "title": "Titian for the Emperor",
+    "intro": "Titian was from the region of Venice, but few painters are more important for this museum. He worked for the emperor Charles the Fifth, and then for his son, Philip the Second. This stop shows two sides of that work. In La Gloria, the emperor prays in front of the Trinity, like any other man. In Religion Saved by Spain, painting becomes a political message after a victory at sea. One picture looks to heaven, and the other looks to the world. Compare the way they are painted too. In the later one the brush moves with more freedom, and the edges begin to melt.",
+    "polygon": [
+      [
+        156.9,
+        137.4
+      ],
+      [
+        165.1,
+        137.4
+      ],
+      [
+        165.1,
+        126.5
+      ],
+      [
+        156.9,
+        126.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Titian",
+        "url": "https://en.wikipedia.org/wiki/Titian"
+      }
+    ]
+  },
+  {
+    "id": "16B",
+    "floorId": "1",
+    "number": "16B",
+    "kind": "gallery",
+    "title": "Van Dyck and his Friend",
+    "intro": "Anthony van Dyck was born in Antwerp and became the favourite portrait painter of the English court. Everybody looks elegant in his pictures, and so does he. In this room he stands beside Sir Endymion Porter, a friend who bought art for King Charles the First. The frame is oval, and the two men fill it. It is a portrait of a friendship, but also a portrait of success. Compare their clothes, their hair and the way they look at us. Then ask yourself a question. If you did not know their names, could you tell which one was the artist?",
+    "polygon": [
+      [
+        43.4,
+        125.2
+      ],
+      [
+        73.7,
+        125.2
+      ],
+      [
+        73.7,
+        115.5
+      ],
+      [
+        43.4,
+        115.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Anthony van Dyck",
+        "url": "https://en.wikipedia.org/wiki/Anthony_van_Dyck"
+      }
+    ]
+  },
+  {
+    "id": "10B",
+    "floorId": "1",
+    "number": "10B",
+    "kind": "passage",
+    "title": "Room 10B",
+    "intro": "",
+    "polygon": [
+      [
+        118.4,
+        125.2
+      ],
+      [
+        124.4,
+        125.2
+      ],
+      [
+        124.4,
+        115.5
+      ],
+      [
+        118.4,
+        115.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "9B",
+    "floorId": "1",
+    "number": "9B",
+    "kind": "gallery",
+    "title": "El Greco's Nobleman",
+    "intro": "One man is waiting for you in this room, and he has been looking at visitors for a very long time. El Greco painted him soon after he arrived in Spain, around 1580. We do not know for certain who he was. But this face became, for many people, the image of a Spanish gentleman of that age: serious, proud and quiet. El Greco uses very little. He gives us black clothes, white lace, the gold of a sword and one strange hand. Begin with the hand, and then go up to the eyes. If other visitors stand in front of him, wait. He is worth it.",
+    "polygon": [
+      [
+        124.9,
+        125.2
+      ],
+      [
+        140.2,
+        125.2
+      ],
+      [
+        140.2,
+        115.5
+      ],
+      [
+        124.9,
+        115.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: El Greco",
+        "url": "https://en.wikipedia.org/wiki/El_Greco"
+      }
+    ]
+  },
+  {
+    "id": "8B",
+    "floorId": "1",
+    "number": "8B",
+    "kind": "gallery",
+    "title": "El Greco before Spain",
+    "intro": "His real name was Domenikos Theotokopoulos, but in Spain everybody called him El Greco, the Greek. He was born in Crete, and he lived in Venice and Rome before he came to Toledo. This stop shows a very small picture from his time in Italy. It is an Annunciation, and it is full of Venetian colour. It can be a surprise if you know his later works, with their long, thin figures like flames. Think of it as the beginning of a journey. Come close, because the panel is smaller than a sheet of paper. Then look for the line between the angel and Mary.",
+    "polygon": [
+      [
+        140.7,
+        125.2
+      ],
+      [
+        147.6,
+        125.2
+      ],
+      [
+        147.6,
+        115.5
+      ],
+      [
+        140.7,
+        115.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: El Greco",
+        "url": "https://en.wikipedia.org/wiki/El_Greco"
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "floorId": "1",
+    "number": "18",
+    "kind": "passage",
+    "title": "Room 18",
+    "intro": "",
+    "polygon": [
+      [
+        43.4,
+        114.2
+      ],
+      [
+        51.0,
+        114.2
+      ],
+      [
+        51.0,
+        105.3
+      ],
+      [
+        43.4,
+        105.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "17",
+    "floorId": "1",
+    "number": "17",
+    "kind": "passage",
+    "title": "Room 17",
+    "intro": "",
+    "polygon": [
+      [
+        51.4,
+        114.2
+      ],
+      [
+        58.6,
+        114.2
+      ],
+      [
+        58.6,
+        105.3
+      ],
+      [
+        51.4,
+        105.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "floorId": "1",
+    "number": "16",
+    "kind": "gallery",
+    "title": "Murillo's Sky",
+    "intro": "Bartolomé Esteban Murillo was the great painter of Seville in the second half of the seventeenth century. His religious pictures are soft, warm and full of light. They are very far from the dark world of Caravaggio. In this room Mary floats in a golden sky with a crowd of small angels. The subject is the Immaculate Conception, a belief that was very important in Spain. Murillo painted it many times, and this version also has a long story of travel. It left Seville, spent more than a century in Paris and came back. Look up, and follow the movement of the clouds.",
+    "polygon": [
+      [
+        59.0,
+        114.2
+      ],
+      [
+        73.8,
+        114.2
+      ],
+      [
+        73.8,
+        105.3
+      ],
+      [
+        59.0,
+        105.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Bartolomé Esteban Murillo",
+        "url": "https://en.wikipedia.org/wiki/Bartolom%C3%A9_Esteban_Murillo"
+      }
+    ]
+  },
+  {
+    "id": "15",
+    "floorId": "1",
+    "number": "15",
+    "kind": "passage",
+    "title": "Room 15",
+    "intro": "",
+    "polygon": [
+      [
+        74.3,
+        114.2
+      ],
+      [
+        81.8,
+        114.2
+      ],
+      [
+        81.8,
+        105.3
+      ],
+      [
+        74.3,
+        105.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "floorId": "1",
+    "number": "14",
+    "kind": "passage",
+    "title": "Room 14",
+    "intro": "",
+    "polygon": [
+      [
+        82.2,
+        114.2
+      ],
+      [
+        90.8,
+        114.2
+      ],
+      [
+        90.8,
+        105.3
+      ],
+      [
+        82.2,
+        105.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "floorId": "1",
+    "number": "11",
+    "kind": "passage",
+    "title": "Room 11",
+    "intro": "",
+    "polygon": [
+      [
+        109.0,
+        114.2
+      ],
+      [
+        117.2,
+        114.2
+      ],
+      [
+        117.2,
+        105.3
+      ],
+      [
+        109.0,
+        105.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "floorId": "1",
+    "number": "10",
+    "kind": "passage",
+    "title": "Room 10",
+    "intro": "",
+    "polygon": [
+      [
+        117.6,
+        114.2
+      ],
+      [
+        124.6,
+        114.2
+      ],
+      [
+        124.6,
+        105.3
+      ],
+      [
+        117.6,
+        105.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "floorId": "1",
+    "number": "9",
+    "kind": "gallery",
+    "title": "Ribera and the Sense of Touch",
+    "intro": "Jusepe de Ribera was born in Spain, near Valencia, but he lived in Naples, in the south of Italy. The people there called him the little Spaniard. He learned from the strong light of Caravaggio, and he loved old faces, rough cloth and tired hands. In this room he tells a story from the Bible about a trick. A blind man touches an arm and makes a mistake. It is a painting about touch, and Ribera makes us feel every surface with our eyes. Try to name five different materials in the picture. Then look again at the hand of the old man.",
+    "polygon": [
+      [
+        124.9,
+        114.2
+      ],
+      [
+        140.3,
+        114.2
+      ],
+      [
+        140.3,
+        105.3
+      ],
+      [
+        124.9,
+        105.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Jusepe de Ribera",
+        "url": "https://en.wikipedia.org/wiki/Jusepe_de_Ribera"
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "floorId": "1",
+    "number": "8",
+    "kind": "passage",
+    "title": "Room 8",
+    "intro": "",
+    "polygon": [
+      [
+        140.8,
+        114.2
+      ],
+      [
+        147.9,
+        114.2
+      ],
+      [
+        147.9,
+        105.3
+      ],
+      [
+        140.8,
+        105.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "floorId": "1",
+    "number": "7",
+    "kind": "passage",
+    "title": "Room 7",
+    "intro": "",
+    "polygon": [
+      [
+        148.3,
+        114.2
+      ],
+      [
+        156.1,
+        114.2
+      ],
+      [
+        156.1,
+        105.3
+      ],
+      [
+        148.3,
+        105.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "18A",
+    "floorId": "1",
+    "number": "18A",
+    "kind": "passage",
+    "title": "Room 18A",
+    "intro": "",
+    "polygon": [
+      [
+        43.4,
+        104.1
+      ],
+      [
+        51.0,
+        104.1
+      ],
+      [
+        51.0,
+        95.0
+      ],
+      [
+        43.4,
+        95.0
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "17A",
+    "floorId": "1",
+    "number": "17A",
+    "kind": "passage",
+    "title": "Room 17A",
+    "intro": "",
+    "polygon": [
+      [
+        51.4,
+        104.1
+      ],
+      [
+        58.6,
+        104.1
+      ],
+      [
+        58.6,
+        95.0
+      ],
+      [
+        51.4,
+        95.0
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "16A",
+    "floorId": "1",
+    "number": "16A",
+    "kind": "passage",
+    "title": "Room 16A",
+    "intro": "",
+    "polygon": [
+      [
+        59.0,
+        104.1
+      ],
+      [
+        73.8,
+        104.1
+      ],
+      [
+        73.8,
+        95.0
+      ],
+      [
+        59.0,
+        95.0
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "15A",
+    "floorId": "1",
+    "number": "15A",
+    "kind": "passage",
+    "title": "Room 15A",
+    "intro": "",
+    "polygon": [
+      [
+        74.3,
+        104.1
+      ],
+      [
+        81.8,
+        104.1
+      ],
+      [
+        81.8,
+        95.0
+      ],
+      [
+        74.3,
+        95.0
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "10A",
+    "floorId": "1",
+    "number": "10A",
+    "kind": "passage",
+    "title": "Room 10A",
+    "intro": "",
+    "polygon": [
+      [
+        117.6,
+        104.1
+      ],
+      [
+        124.6,
+        104.1
+      ],
+      [
+        124.6,
+        95.0
+      ],
+      [
+        117.6,
+        95.0
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "9A",
+    "floorId": "1",
+    "number": "9A",
+    "kind": "passage",
+    "title": "Room 9A",
+    "intro": "",
+    "polygon": [
+      [
+        124.9,
+        104.1
+      ],
+      [
+        140.3,
+        104.1
+      ],
+      [
+        140.3,
+        95.0
+      ],
+      [
+        124.9,
+        95.0
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "8A",
+    "floorId": "1",
+    "number": "8A",
+    "kind": "gallery",
+    "title": "Zurbarán's Silence",
+    "intro": "After so many kings, battles and miracles, this room offers almost nothing: four vessels on a shelf. But stay with them for a moment. Francisco de Zurbarán worked mostly for convents in Seville and its region. He painted monks and saints with great calm, and he gave the same attention to a simple cup. This kind of picture is called a still life. It shows objects, not people. It is a good place to train your eyes. Look at one vessel, then close your eyes and try to remember its shape and its shadow. Open them again, and see what you forgot.",
+    "polygon": [
+      [
+        140.8,
+        104.1
+      ],
+      [
+        147.9,
+        104.1
+      ],
+      [
+        147.9,
+        95.0
+      ],
+      [
+        140.8,
+        95.0
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Francisco de Zurbarán",
+        "url": "https://en.wikipedia.org/wiki/Francisco_de_Zurbar%C3%A1n"
+      }
+    ]
+  },
+  {
+    "id": "7A",
+    "floorId": "1",
+    "number": "7A",
+    "kind": "gallery",
+    "title": "Maíno, a Friar with Bright Colours",
+    "intro": "Juan Bautista Maíno is not as famous as other painters in this building, but many visitors discover him here and remember him. His father was from Milan and his mother was Portuguese. He travelled to Italy as a young man and then worked in Toledo. There he painted the altar of a convent, and later he became a friar in that same place. In this room you can see one part of that altar, The Adoration of the Magi. It is tall and full of people. Look for strong light, clean colours and very solid bodies. Then look for the faces that seem to be real portraits.",
+    "polygon": [
+      [
+        148.3,
+        104.1
+      ],
+      [
+        156.1,
+        104.1
+      ],
+      [
+        156.1,
+        95.0
+      ],
+      [
+        148.3,
+        95.0
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Juan Bautista Maíno",
+        "url": "https://en.wikipedia.org/wiki/Juan_Bautista_Ma%C3%ADno"
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "floorId": "1",
+    "number": "12",
+    "kind": "gallery",
+    "title": "Velázquez and the Court",
+    "intro": "This large room is the heart of the museum. Diego Velázquez worked for King Philip the Fourth for almost forty years, and here you can meet the people around him. There are kings and queens on horseback, princes with guns, a powerful minister and a sculptor at work. Las Meninas brings many of those worlds together in one picture. Start in the middle of the room and turn around slowly. Look for the same faces at different ages. Then use one simple trick with every painting. Go very close, until you see only spots of paint, and step back until they become silk, hair or air.",
+    "polygon": [
+      [
+        96.9,
+        125.3
+      ],
+      [
+        102.9,
+        125.3
+      ],
+      [
+        106.5,
+        121.2
+      ],
+      [
+        107.5,
+        118.5
+      ],
+      [
+        107.5,
+        106.6
+      ],
+      [
+        106.8,
+        103.8
+      ],
+      [
+        102.9,
+        99.9
+      ],
+      [
+        97.0,
+        99.9
+      ],
+      [
+        92.9,
+        103.8
+      ],
+      [
+        92.2,
+        106.6
+      ],
+      [
+        92.2,
+        118.5
+      ],
+      [
+        93.3,
+        121.2
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Diego Velázquez",
+        "url": "https://en.wikipedia.org/wiki/Diego_Vel%C3%A1zquez"
+      },
+      {
+        "label": "Wikipedia: Juan Bautista Martínez del Mazo",
+        "url": "https://en.wikipedia.org/wiki/Juan_Bautista_Mart%C3%ADnez_del_Mazo"
+      }
+    ]
+  },
+  {
+    "id": "C",
+    "floorId": "1",
+    "number": "C",
+    "kind": "passage",
+    "title": "Temporary exhibitions, room C",
+    "intro": "",
+    "polygon": [
+      [
+        122.3,
+        25.5
+      ],
+      [
+        143.7,
+        22.3
+      ],
+      [
+        140.7,
+        1.1
+      ],
+      [
+        119.3,
+        4.2
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "D",
+    "floorId": "1",
+    "number": "D",
+    "kind": "passage",
+    "title": "Temporary exhibitions, room D",
+    "intro": "",
+    "polygon": [
+      [
+        137.0,
+        47.3
+      ],
+      [
+        147.4,
+        45.8
+      ],
+      [
+        146.1,
+        36.8
+      ],
+      [
+        135.9,
+        38.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "corridor-1a",
+    "floorId": "1",
+    "number": "Corridor",
+    "kind": "passage",
+    "title": "Corridor",
+    "intro": "",
+    "polygon": [
+      [
+        0.8,
+        142.1
+      ],
+      [
+        42.8,
+        142.1
+      ],
+      [
+        42.8,
+        135.3
+      ],
+      [
+        41.0,
+        135.3
+      ],
+      [
+        41.0,
+        140.0
+      ],
+      [
+        15.3,
+        140.0
+      ],
+      [
+        15.3,
+        123.5
+      ],
+      [
+        41.0,
+        123.5
+      ],
+      [
+        41.0,
+        128.5
+      ],
+      [
+        42.8,
+        128.5
+      ],
+      [
+        42.8,
+        121.5
+      ],
+      [
+        0.8,
+        121.5
+      ],
+      [
+        0.8,
+        125.9
+      ],
+      [
+        13.2,
+        125.9
+      ],
+      [
+        13.2,
+        137.3
+      ],
+      [
+        0.8,
+        137.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "corridor-1b",
+    "floorId": "1",
+    "number": "Corridor",
+    "kind": "passage",
+    "title": "Corridor",
+    "intro": "",
+    "polygon": [
+      [
+        44.1,
+        141.4
+      ],
+      [
+        89.1,
+        141.4
+      ],
+      [
+        89.1,
+        144.7
+      ],
+      [
+        92.2,
+        144.7
+      ],
+      [
+        92.2,
+        138.5
+      ],
+      [
+        44.1,
+        138.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "corridor-1c",
+    "floorId": "1",
+    "number": "Corridor",
+    "kind": "passage",
+    "title": "Corridor",
+    "intro": "",
+    "polygon": [
+      [
+        107.4,
+        144.7
+      ],
+      [
+        110.5,
+        144.7
+      ],
+      [
+        110.5,
+        141.4
+      ],
+      [
+        156.0,
+        141.4
+      ],
+      [
+        156.0,
+        138.5
+      ],
+      [
+        107.4,
+        138.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "corridor-1d",
+    "floorId": "1",
+    "number": "Corridor",
+    "kind": "passage",
+    "title": "Corridor",
+    "intro": "",
+    "polygon": [
+      [
+        82.0,
+        125.2
+      ],
+      [
+        89.6,
+        125.2
+      ],
+      [
+        89.6,
+        115.5
+      ],
+      [
+        82.0,
+        115.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "corridor-1e",
+    "floorId": "1",
+    "number": "Corridor",
+    "kind": "passage",
+    "title": "Corridor",
+    "intro": "",
+    "polygon": [
+      [
+        110.1,
+        125.2
+      ],
+      [
+        115.5,
+        125.2
+      ],
+      [
+        115.5,
+        115.5
+      ],
+      [
+        110.1,
+        115.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "stairs-1a",
+    "floorId": "1",
+    "number": "Stairs",
+    "kind": "passage",
+    "title": "Stairs",
+    "intro": "",
+    "polygon": [
+      [
+        156.9,
+        142.4
+      ],
+      [
+        168.0,
+        142.4
+      ],
+      [
+        168.0,
+        138.6
+      ],
+      [
+        156.9,
+        138.6
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "stairs-1b",
+    "floorId": "1",
+    "number": "Stairs",
+    "kind": "passage",
+    "title": "Stairs",
+    "intro": "",
+    "polygon": [
+      [
+        156.9,
+        125.5
+      ],
+      [
+        168.0,
+        125.5
+      ],
+      [
+        168.0,
+        121.5
+      ],
+      [
+        156.9,
+        121.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "86",
+    "floorId": "2",
+    "number": "86",
+    "kind": "passage",
+    "title": "Room 86",
+    "intro": "",
+    "polygon": [
+      [
+        0.8,
+        152.6
+      ],
+      [
+        9.5,
+        152.6
+      ],
+      [
+        9.5,
+        142.9
+      ],
+      [
+        0.8,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "87",
+    "floorId": "2",
+    "number": "87",
+    "kind": "passage",
+    "title": "Room 87",
+    "intro": "",
+    "polygon": [
+      [
+        9.9,
+        152.6
+      ],
+      [
+        17.5,
+        152.6
+      ],
+      [
+        17.5,
+        142.9
+      ],
+      [
+        9.9,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "88",
+    "floorId": "2",
+    "number": "88",
+    "kind": "passage",
+    "title": "Room 88",
+    "intro": "",
+    "polygon": [
+      [
+        17.9,
+        152.6
+      ],
+      [
+        25.6,
+        152.6
+      ],
+      [
+        25.6,
+        142.9
+      ],
+      [
+        17.9,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "89",
+    "floorId": "2",
+    "number": "89",
+    "kind": "passage",
+    "title": "Room 89",
+    "intro": "",
+    "polygon": [
+      [
+        26.0,
+        152.6
+      ],
+      [
+        43.3,
+        152.6
+      ],
+      [
+        43.3,
+        142.9
+      ],
+      [
+        26.0,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "79",
+    "floorId": "2",
+    "number": "79",
+    "kind": "passage",
+    "title": "Room 79",
+    "intro": "",
+    "polygon": [
+      [
+        155.7,
+        152.6
+      ],
+      [
+        174.0,
+        152.6
+      ],
+      [
+        174.0,
+        142.9
+      ],
+      [
+        155.7,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "78",
+    "floorId": "2",
+    "number": "78",
+    "kind": "passage",
+    "title": "Room 78",
+    "intro": "",
+    "polygon": [
+      [
+        174.5,
+        152.6
+      ],
+      [
+        181.8,
+        152.6
+      ],
+      [
+        181.8,
+        142.9
+      ],
+      [
+        174.5,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "77",
+    "floorId": "2",
+    "number": "77",
+    "kind": "gallery",
+    "title": "A Museum inside the Museum",
+    "intro": "What did a great collection look like before there were museums? This small room gives you the answer. David Teniers worked in Brussels for an archduke who loved Italian painting. He looked after the pictures, and he also painted them, all together, on the walls of the gallery. The result is a portrait of a collection. You can play a game here. Choose one of the tiny paintings, and try to say what it shows and who might have painted it. Then look at the people in black. They talk, point and compare, just like the visitors around you today.",
+    "polygon": [
+      [
+        182.2,
+        152.6
+      ],
+      [
+        189.4,
+        152.6
+      ],
+      [
+        189.4,
+        142.9
+      ],
+      [
+        182.2,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: David Teniers the Younger",
+        "url": "https://en.wikipedia.org/wiki/David_Teniers_the_Younger"
+      }
+    ]
+  },
+  {
+    "id": "76",
+    "floorId": "2",
+    "number": "76",
+    "kind": "gallery",
+    "title": "Rembrandt in the Prado",
+    "intro": "The Prado has only about a hundred Dutch paintings, a small part of its collection. This is its only work by Rembrandt, and he signed it in 1634. King Charles the Third bought it in 1768. A woman in pale silk sits in a circle of light. Around her there is a brown darkness that seems empty. It is not. Wait until your eyes get used to it, and you will find somebody else. The picture also has a mystery about its name. For a long time people read the story in the wrong way. Come close, and look for the clues yourself.",
+    "polygon": [
+      [
+        189.8,
+        152.6
+      ],
+      [
+        198.9,
+        152.6
+      ],
+      [
+        198.9,
+        142.9
+      ],
+      [
+        189.8,
+        142.9
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Rembrandt",
+        "url": "https://en.wikipedia.org/wiki/Rembrandt"
+      },
+      {
+        "label": "Wikipedia (Spanish): Museo del Prado",
+        "url": "https://es.wikipedia.org/wiki/Museo_del_Prado"
+      }
+    ]
+  },
+  {
+    "id": "90",
+    "floorId": "2",
+    "number": "90",
+    "kind": "passage",
+    "title": "Room 90",
+    "intro": "",
+    "polygon": [
+      [
+        1.0,
+        120.1
+      ],
+      [
+        9.4,
+        120.1
+      ],
+      [
+        9.4,
+        110.5
+      ],
+      [
+        1.0,
+        110.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "91",
+    "floorId": "2",
+    "number": "91",
+    "kind": "passage",
+    "title": "Room 91",
+    "intro": "",
+    "polygon": [
+      [
+        9.8,
+        120.1
+      ],
+      [
+        17.7,
+        120.1
+      ],
+      [
+        17.7,
+        110.5
+      ],
+      [
+        9.8,
+        110.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "92",
+    "floorId": "2",
+    "number": "92",
+    "kind": "passage",
+    "title": "Room 92",
+    "intro": "",
+    "polygon": [
+      [
+        18.0,
+        120.1
+      ],
+      [
+        25.8,
+        120.1
+      ],
+      [
+        25.8,
+        110.5
+      ],
+      [
+        18.0,
+        110.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "93",
+    "floorId": "2",
+    "number": "93",
+    "kind": "passage",
+    "title": "Room 93",
+    "intro": "",
+    "polygon": [
+      [
+        26.2,
+        120.1
+      ],
+      [
+        34.0,
+        120.1
+      ],
+      [
+        34.0,
+        110.5
+      ],
+      [
+        26.2,
+        110.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "94",
+    "floorId": "2",
+    "number": "94",
+    "kind": "passage",
+    "title": "Room 94",
+    "intro": "",
+    "polygon": [
+      [
+        34.3,
+        120.1
+      ],
+      [
+        43.3,
+        120.1
+      ],
+      [
+        43.3,
+        110.5
+      ],
+      [
+        34.3,
+        110.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "80",
+    "floorId": "2",
+    "number": "80",
+    "kind": "passage",
+    "title": "Room 80",
+    "intro": "",
+    "polygon": [
+      [
+        155.8,
+        120.1
+      ],
+      [
+        174.1,
+        120.1
+      ],
+      [
+        174.1,
+        110.5
+      ],
+      [
+        155.8,
+        110.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "81",
+    "floorId": "2",
+    "number": "81",
+    "kind": "passage",
+    "title": "Room 81",
+    "intro": "",
+    "polygon": [
+      [
+        174.6,
+        120.1
+      ],
+      [
+        181.8,
+        120.1
+      ],
+      [
+        181.8,
+        110.5
+      ],
+      [
+        174.6,
+        110.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "82",
+    "floorId": "2",
+    "number": "82",
+    "kind": "gallery",
+    "title": "Clara Peeters and Things on a Table",
+    "intro": "Clara Peeters worked in Antwerp at the beginning of the seventeenth century. We know very little about her life, but her pictures tell us a lot about her eyes. She painted tables with food, birds, shells and fine cups, at a time when this kind of painting was still new. In this room you can see one of them, from 1611. It looks simple, but it is full of different surfaces: feathers, porcelain, metal and stone. Choose two of them and compare how the light touches each one. The picture is not big, so stand close and let the details come to you.",
+    "polygon": [
+      [
+        182.2,
+        120.1
+      ],
+      [
+        189.4,
+        120.1
+      ],
+      [
+        189.4,
+        110.5
+      ],
+      [
+        182.2,
+        110.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Clara Peeters",
+        "url": "https://en.wikipedia.org/wiki/Clara_Peeters"
+      }
+    ]
+  },
+  {
+    "id": "83",
+    "floorId": "2",
+    "number": "83",
+    "kind": "gallery",
+    "title": "A Painting for Curious Eyes",
+    "intro": "In Antwerp, two friends sometimes shared one picture. Jan Brueghel was the master of small things: flowers, animals and precious objects. Rubens was the master of the human body. Together they made a series about the five senses, and this stop is about the first one, sight. It is a small painting with a huge number of things inside. Do not try to see it all at once. Choose a corner, count what you find and then go on to the next one. You will see paintings inside the painting. Some of them repeat works by Rubens himself.",
+    "polygon": [
+      [
+        189.8,
+        120.1
+      ],
+      [
+        199.0,
+        120.1
+      ],
+      [
+        199.0,
+        110.5
+      ],
+      [
+        189.8,
+        110.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Jan Brueghel the Elder",
+        "url": "https://en.wikipedia.org/wiki/Jan_Brueghel_the_Elder"
+      }
+    ]
+  },
+  {
+    "id": "85",
+    "floorId": "2",
+    "number": "85",
+    "kind": "gallery",
+    "title": "Goya's Summer",
+    "intro": "Before the dark pictures of the war, Goya painted the sun. In his first years in Madrid he made large models for tapestries. Weavers turned them into cloth for the walls of the royal palaces. That is why the scenes are cheerful and the colours are clear. This stop shows the biggest of them all, a summer day in the fields. It is more than six metres wide, so start from far away. Then walk along it from one side to the other, as if you were crossing the field. Listen for the voices, the horses and the laughter. Not everyone is working.",
+    "polygon": [
+      [
+        1.0,
+        134.8
+      ],
+      [
+        12.3,
+        134.8
+      ],
+      [
+        12.3,
+        126.7
+      ],
+      [
+        1.0,
+        126.7
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Francisco Goya",
+        "url": "https://en.wikipedia.org/wiki/Francisco_Goya"
+      }
+    ]
+  },
+  {
+    "id": "79B",
+    "floorId": "2",
+    "number": "79B",
+    "kind": "gallery",
+    "title": "The Dauphin's Treasure",
+    "intro": "This part of the museum is different from all the others. There are no big canvases here. There are cups, bowls and vessels of rock crystal, agate and gold. They belonged to Louis, the Grand Dauphin of France, the son of Louis the Fourteenth. When he died, a part of his collection came to his son in Spain, King Philip the Fifth. Objects like these showed the wealth and the taste of their owner. In this stop we look at just one, a salt cellar with a gold mermaid. Bring your eyes to her level, and take your time with the small details.",
+    "polygon": [
+      [
+        187.5,
+        131.0
+      ],
+      [
+        187.1,
+        128.6
+      ],
+      [
+        186.2,
+        126.3
+      ],
+      [
+        184.7,
+        124.4
+      ],
+      [
+        182.8,
+        122.9
+      ],
+      [
+        180.5,
+        121.9
+      ],
+      [
+        178.0,
+        121.6
+      ],
+      [
+        175.6,
+        121.9
+      ],
+      [
+        173.3,
+        122.9
+      ],
+      [
+        171.4,
+        124.4
+      ],
+      [
+        169.9,
+        126.3
+      ],
+      [
+        169.0,
+        128.6
+      ],
+      [
+        168.6,
+        131.0
+      ],
+      [
+        169.0,
+        133.5
+      ],
+      [
+        169.9,
+        135.7
+      ],
+      [
+        171.4,
+        137.7
+      ],
+      [
+        173.3,
+        139.2
+      ],
+      [
+        175.6,
+        140.1
+      ],
+      [
+        178.0,
+        140.4
+      ],
+      [
+        180.5,
+        140.1
+      ],
+      [
+        182.8,
+        139.2
+      ],
+      [
+        184.7,
+        137.7
+      ],
+      [
+        186.2,
+        135.7
+      ],
+      [
+        187.1,
+        133.5
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia (Spanish): Tesoro del Delfín",
+        "url": "https://es.wikipedia.org/wiki/Tesoro_del_Delf%C3%ADn"
+      },
+      {
+        "label": "Wikipedia: Louis, Grand Dauphin",
+        "url": "https://en.wikipedia.org/wiki/Louis,_Grand_Dauphin"
+      }
+    ]
+  },
+  {
+    "id": "cloister",
+    "floorId": "2",
+    "number": "Cloister",
+    "kind": "gallery",
+    "title": "The Cloister and the Leoni Bronzes",
+    "intro": "Look up first. You are inside an old cloister that was once part of the monastery of Los Jerónimos. When the museum built its new wing, the cloister was taken down stone by stone and put together again here. Now it is a home for sculpture. Leone Leoni and his son Pompeo made statues for the emperor Charles the Fifth and his family. In this stop you will meet his son Philip, as a young prince in bronze. Walk along the arches first, and then walk around the statue. Look at it from the front, from the side and from behind. Which side tells you most about him?",
+    "polygon": [
+      [
+        120.6,
+        27.9
+      ],
+      [
+        143.9,
+        24.5
+      ],
+      [
+        140.4,
+        1.7
+      ],
+      [
+        117.3,
+        5.2
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      },
+      {
+        "label": "Wikipedia: Leone Leoni",
+        "url": "https://en.wikipedia.org/wiki/Leone_Leoni"
+      },
+      {
+        "label": "Wikipedia (Spanish): Claustro de los Jerónimos",
+        "url": "https://es.wikipedia.org/wiki/Claustro_de_los_Jer%C3%B3nimos"
+      },
+      {
+        "label": "Wikipedia: Museo del Prado",
+        "url": "https://en.wikipedia.org/wiki/Museo_del_Prado"
+      }
+    ]
+  },
+  {
+    "id": "corridor-2a",
+    "floorId": "2",
+    "number": "Corridor",
+    "kind": "passage",
+    "title": "Corridor",
+    "intro": "",
+    "polygon": [
+      [
+        13.1,
+        142.9
+      ],
+      [
+        15.6,
+        142.9
+      ],
+      [
+        15.6,
+        120.2
+      ],
+      [
+        13.3,
+        120.2
+      ],
+      [
+        13.3,
+        138.6
+      ],
+      [
+        12.3,
+        138.6
+      ],
+      [
+        12.3,
+        135.8
+      ],
+      [
+        0.8,
+        135.8
+      ],
+      [
+        0.8,
+        141.0
+      ],
+      [
+        13.1,
+        141.0
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "corridor-2b",
+    "floorId": "2",
+    "number": "Corridor",
+    "kind": "passage",
+    "title": "Corridor",
+    "intro": "",
+    "polygon": [
+      [
+        186.1,
+        141.3
+      ],
+      [
+        189.8,
+        141.3
+      ],
+      [
+        189.8,
+        140.1
+      ],
+      [
+        193.5,
+        140.1
+      ],
+      [
+        193.5,
+        137.3
+      ],
+      [
+        189.5,
+        137.3
+      ],
+      [
+        189.5,
+        124.8
+      ],
+      [
+        193.5,
+        124.8
+      ],
+      [
+        193.5,
+        121.7
+      ],
+      [
+        186.2,
+        121.7
+      ],
+      [
+        186.2,
+        124.8
+      ],
+      [
+        188.0,
+        124.8
+      ],
+      [
+        188.0,
+        137.3
+      ],
+      [
+        186.1,
+        137.3
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "stairs-2a",
+    "floorId": "2",
+    "number": "Stairs",
+    "kind": "passage",
+    "title": "Stairs",
+    "intro": "",
+    "polygon": [
+      [
+        1.0,
+        125.7
+      ],
+      [
+        12.3,
+        125.7
+      ],
+      [
+        12.3,
+        122.1
+      ],
+      [
+        1.0,
+        122.1
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
+        "url": "https://www.museodelprado.es"
+      }
+    ]
+  },
+  {
+    "id": "stairs-2b",
+    "floorId": "2",
+    "number": "Stairs",
+    "kind": "passage",
+    "title": "Stairs",
+    "intro": "",
+    "polygon": [
+      [
+        155.7,
+        140.5
+      ],
+      [
+        167.8,
+        140.5
+      ],
+      [
+        167.8,
+        136.6
+      ],
+      [
+        155.7,
+        136.6
+      ]
+    ],
+    "sources": [
+      {
+        "label": "Museum leaflet, January 2023",
         "url": "https://www.museodelprado.es"
       }
     ]
