@@ -34,7 +34,7 @@ test.describe('direct entry', () => {
     await expect(page.getByRole('heading', { level: 1, name: '30 minutes: Curiosities' })).toBeVisible()
     await expect(page.locator('.tour-summary')).toHaveText(/^\d+ stops?, \d+ artworks?, about \d+ min$/)
 
-    await page.getByRole('button', { name: 'Back' }).click()
+    await page.getByRole('button', { name: 'Back', exact: true }).click()
     await expect(page.getByRole('button', { name: /^Curiosities/ })).toHaveAttribute('aria-pressed', 'true')
     await page.goBack()
     await expect(page.getByRole('button', { name: '30 min' })).toHaveAttribute('aria-pressed', 'true')
@@ -44,7 +44,7 @@ test.describe('direct entry', () => {
 
   test('a step opened from outside goes back to the step before it, inside the guide', async ({ page }) => {
     await page.goto('/prado?tour=interest')
-    await page.getByRole('button', { name: 'Back' }).click()
+    await page.getByRole('button', { name: 'Back', exact: true }).click()
     await expect(page).toHaveURL(/\/prado\?tour=time$/)
   })
 
