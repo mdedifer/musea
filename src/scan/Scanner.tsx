@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router'
 import type { Guide } from '../catalog/guide.ts'
 import { Dialog } from '../ui/Dialog.tsx'
 import { targetOf } from './qrTarget.ts'
+import { arrivedAt } from '../visit/arrival.ts'
 import { qrReader } from './readQr.ts'
 
 type State =
@@ -63,6 +64,7 @@ export function Scanner({ guide, onClose }: { guide: Guide; onClose: () => void 
           const target = targetOf(text, location.origin)
           if (target.kind === 'guide') {
             stop()
+            arrivedAt(target.path)
             void navigate(target.path)
             return closeScanner.current()
           }
@@ -101,7 +103,9 @@ export function Scanner({ guide, onClose }: { guide: Guide; onClose: () => void 
           )}
           <RoomNumber guide={guide} onOpen={(roomId) => {
             close()
-            void navigate(`/${guide.museum.id}/room/${roomId}`)
+            const path = `/${guide.museum.id}/room/${roomId}`
+            arrivedAt(path)
+            void navigate(path)
           }} />
         </>
       )}
