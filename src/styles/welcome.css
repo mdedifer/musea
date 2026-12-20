@@ -135,9 +135,10 @@
 }
 
 .tour-count {
-  padding-right: 0.25rem;
+  padding: 0.125rem 0.5rem;
+  border-radius: 2px;
+  background: rgb(0 0 0 / 0.6);
   font-size: 0.875rem;
-  color: var(--ink-soft);
 }
 
 .welcome.tour h1 {
