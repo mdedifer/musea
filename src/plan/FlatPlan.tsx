@@ -1,9 +1,10 @@
-import { useEffect, useRef } from 'react'
-import { boundsOf, distanceToEdge, type Point } from '../catalog/geometry.ts'
+import { useEffect, useMemo, useRef } from 'react'
+import { boundsOf, contains, distanceToEdge, type Point } from '../catalog/geometry.ts'
 import { planTones } from '../ui/theme.ts'
-import type { PlanRoom, PlanScene } from './planScene.ts'
+import type { PlanName, PlanRoom, PlanScene } from './planScene.ts'
 
 const MARGIN = 14
+const NAME_HEIGHT = 4.5
 
 interface Props {
   scene: PlanScene
@@ -25,6 +26,7 @@ export function FlatPlan({ scene, onOpen }: Props) {
     box.scrollTop = ((maxY - y) / (maxY - minY)) * box.scrollHeight - box.clientHeight / 2
   }, [focusId, minX, minY, maxX, maxY])
 
+  const flatNames = useMemo(() => scene.names.flatMap((name) => besideRooms(name, scene.rooms)), [scene])
   const points = (line: Point[]) => line.map(([x, y]) => `${x},${-y}`).join(' ')
   return (
     <div className="flat-plan" ref={scroller}>
@@ -57,14 +59,29 @@ export function FlatPlan({ scene, onOpen }: Props) {
             </text>
           )
         })}
-        {scene.names.map(({ collection, position: [x, y] }) => (
-          <text key={`${collection.id} ${x} ${y}`} className="flat-name" x={x} y={-y} fontSize={4.5} style={{ fill: planTones(collection.color).name }}>
+        {flatNames.map(({ collection, position: [x, y] }) => (
+          <text key={collection.id} x={x} y={-y} fontSize={NAME_HEIGHT} style={{ fill: planTones(collection.color).name }}>
             {collection.name}
           </text>
         ))}
       </svg>
     </div>
   )
+}
+
+/** Moves a name to the side until it covers no room. Without space, only the legend has it. */
+function besideRooms(name: PlanName, rooms: PlanRoom[]): PlanName[] {
+  const [x, y] = name.position
+  const half = (name.collection.name.length * NAME_HEIGHT * 0.58) / 2
+  const isFree = (middle: number) =>
+    [-1, -0.5, 0, 0.5, 1].every((side) =>
+      [-1, 1].every((end) => {
+        const point: Point = [middle + side * half, y + (end * NAME_HEIGHT) / 2]
+        return rooms.every(({ room }) => !contains(room.polygon, point))
+      }),
+    )
+  const place = [x, x - half, x + half].find(isFree)
+  return place === undefined ? [] : [{ ...name, position: [place, y] }]
 }
 
 /** The height of a number that fits in its room, in metres. A word can run over a narrow corridor. */

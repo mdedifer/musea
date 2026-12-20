@@ -1,4 +1,4 @@
-import { useEffect } from 'react'
+import { useEffect, useMemo } from 'react'
 import { Link, useLocation, useParams } from 'react-router'
 import { ListenButton } from '../audio/ListenButton.tsx'
 import { useCatalog } from '../catalog/CatalogContext.tsx'
@@ -29,7 +29,7 @@ function RoomPage({ room }: { room: Room }) {
   const { guide, theme, visit, route, progress, enter } = useMuseumScreen()
   const { museum } = guide
   const { pathname } = useLocation()
-  const artworks = guide.artworksIn(room.id)
+  const artworks = useMemo(() => guide.artworksIn(room.id), [guide, room.id])
   const stop = route?.stops.find(({ roomId }) => roomId === room.id)
   const isHere = visit.currentRoomId === room.id
   const title = roomTitle(room)

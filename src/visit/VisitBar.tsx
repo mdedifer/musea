@@ -37,8 +37,9 @@ export function VisitBar({ guide, visit, progress }: Props) {
           <Link className="visit-next" to={nextPath!} aria-current={pathname === nextPath ? 'page' : undefined}>
             <span>
               <small>Next stop</small>
-              {doorName(nextRoom)} · {minutesText(next.walkMinutes)}
-              <span className="sr-only"> walk</span>
+              <b>
+                <span>{doorName(nextRoom)}</span> · {minutesText(next.walkMinutes)}
+              </b>
             </span>
             <Icon name="forward" />
           </Link>
@@ -47,7 +48,7 @@ export function VisitBar({ guide, visit, progress }: Props) {
           <Link className="visit-next" to={`/${museum.id}`}>
             <span>
               <small>Last stop reached</small>
-              See your visit
+              <b>See your visit</b>
             </span>
             <Icon name="forward" />
           </Link>

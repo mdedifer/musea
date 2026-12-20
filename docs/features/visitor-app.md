@@ -28,6 +28,7 @@ The web app that a visitor uses in the museum. It covers FR-01 to FR-11, FR-13 a
 - `planScene.ts` prepares one floor: rooms with their state and the lines of the route. The 3D plan and the flat plan draw the same scene.
 - The 3D plan is a separate download. The flat plan (SVG) is on the screen while it loads, when the device has no WebGL 2 and when the 3D code fails.
 - The plan is a model without a roof. A room has the colour of its collection, a room without a guide is darker, and passages are grey. The current room also has a pin, and a visited one has a check mark.
+- Each collection has its name once on a floor, outside the building. Its other rooms have the same colour, and the legend has all the names.
 - The labels are HTML over the drawing, so they keep their size with any zoom. `placeLabels.ts` places them by importance and hides the ones that do not fit.
 - The main artworks have a small picture over their room. It opens the artwork.
 - The tools have their own row under the drawing, so they never cover a room.

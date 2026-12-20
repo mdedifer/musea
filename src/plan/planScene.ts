@@ -16,8 +16,8 @@ export interface PlanRoom {
   artwork: Artwork | undefined
   /** 1 for a must-see of the interest, or for a stop of the route. */
   priority: number
-  /** What a visitor looks for in a room without a guide. */
-  mark: PlanMark | undefined
+  /** The entrance and the ways to other floors. */
+  marks: PlanMark[]
 }
 
 /** The name of a collection, outside the building and beside its rooms. */
@@ -62,7 +62,7 @@ export function sceneOf(guide: Guide, floorId: string, visit: Visit, route?: Rou
         collection: guide.collectionOf(room),
         artwork,
         priority: onRoute ? 1 : artwork ? priorityFor(artwork, visit.interest) : 3,
-        mark: room.id === museum.entranceRoomId ? 'entrance' : room.kind === 'passage' ? guide.waysUpFrom(room.id) : undefined,
+        marks: [...(room.id === museum.entranceRoomId ? ['entrance' as const] : []), ...guide.waysUpFrom(room.id)],
       }
     })
   return {
@@ -79,15 +79,28 @@ function mostImportant(artworks: Artwork[], { interest }: Visit): Artwork | unde
 
 /** Rooms closer than this are the same group. Two walls and a narrow corridor, in metres. */
 const SAME_GROUP = 4
-/** Two names of the same collection closer than this look like a mistake. Only the one with more rooms stays. */
-const SAME_NAME = 60
 const CLEARANCE = 5
 /** A name further than this from its rooms would look like the name of others. */
 const FURTHEST = 25
 
-/** One name for each group of rooms of the same collection that are together. A group in the middle of others has none. */
+/**
+ * One name for each collection of the floor, beside its largest group of rooms that has a free place.
+ * The colour and the legend say the rest: a repeated name looks like a mistake.
+ */
 export function namesOf(rooms: PlanRoom[]): PlanName[] {
-  const names: (PlanName & { size: number })[] = []
+  const names = new Map<string, PlanName>()
+  const outlines = rooms.map(({ room }) => room.polygon)
+  for (const group of groupsOf(rooms).sort((a, b) => b.length - a.length)) {
+    const collection = group[0].collection!
+    if (names.has(collection.id)) continue
+    const place = placeOutside(group.map(({ room }) => room.polygon), outlines)
+    if (place) names.set(collection.id, { collection, ...place })
+  }
+  return [...names.values()]
+}
+
+function groupsOf(rooms: PlanRoom[]): PlanRoom[][] {
+  const groups: PlanRoom[][] = []
   const pending = new Set(rooms.filter(({ collection }) => collection))
   for (const first of pending) {
     const group = [first]
@@ -99,17 +112,9 @@ export function namesOf(rooms: PlanRoom[]): PlanName[] {
         pending.delete(other)
       }
     }
-    const outlines = rooms.map(({ room }) => room.polygon)
-    const place = placeOutside(group.map(({ room }) => room.polygon), outlines)
-    if (place) names.push({ collection: first.collection!, ...place, size: group.length })
+    groups.push(group)
   }
-  return names.filter(({ collection, position: [x, y], size }, index) =>
-    names.every((other, place) => {
-      if (place === index || other.collection !== collection) return true
-      const isFar = Math.hypot(other.position[0] - x, other.position[1] - y) > SAME_NAME
-      return isFar || size > other.size || (size === other.size && index < place)
-    }),
-  )
+  return groups
 }
 
 function gapBetween(a: Room, b: Room): number {

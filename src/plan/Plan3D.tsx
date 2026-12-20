@@ -4,6 +4,7 @@ import { useCallback, useEffect, useImperativeHandle, useMemo, useRef, useState,
 import { Color, type DirectionalLight, ExtrudeGeometry, MathUtils, Path, PerspectiveCamera, Shape, ShapeUtils, Vector2, Vector3 } from 'three'
 import { boundsOf, insetOutline, type Point } from '../catalog/geometry.ts'
 import { Icon } from '../ui/Icon.tsx'
+import { resetCursor } from '../ui/scene3d.tsx'
 import { planTones, type Theme } from '../ui/theme.ts'
 import { frameView } from './camera.ts'
 import { PlanLabels, useLabelLayout } from './PlanLabels.tsx'
@@ -22,9 +23,9 @@ const FIRST_DIRECTIONS = [9, -81].map((turn) =>
   new Vector3().setFromSphericalCoords(1, MathUtils.degToRad(33), MathUtils.degToRad(turn)),
 )
 /** Free pixels at the sides and at the top and bottom, for the names outside the building. */
+const MARGIN = { tall: { x: 72, y: 26 }, wide: { x: 20, y: 34 } }
 /** Metres around the two ends of the walk to the next stop. */
 const AROUND_STOP = 14
-const MARGIN = { tall: { x: 72, y: 26 }, wide: { x: 20, y: 34 } }
 /** A finger moves a little during a tap. More than this is a turn of the plan. */
 const TAP_PIXELS = 8
 
@@ -119,6 +120,7 @@ function Floor({ scene, floorId, theme, onOpenRoom, camera, labels }: FloorProps
     return (worth.length > 0 ? worth : scene.rooms).flatMap(({ room }) => room.polygon)
   }, [floorId])
   const size = Math.min(1, Math.max(bounds.maxX - bounds.minX, bounds.maxY - bounds.minY) / FULL_SIZE)
+  useEffect(() => resetCursor, [])
   return (
     <>
       <Sun bounds={bounds} size={size} />
@@ -249,7 +251,7 @@ function RoomModel({ planRoom, theme, size, onOpen }: RoomModelProps) {
       }}
       onPointerOut={() => {
         setIsHovered(false)
-        document.body.style.cursor = ''
+        resetCursor()
       }}
     >
       <mesh geometry={floor} receiveShadow>
@@ -361,10 +363,14 @@ function CameraControls({ scene, outline, bounds, size: planSize, ref, labels }:
     showRoom: (middle) => moveTo(roomView(directionNow(), middle)),
   }))
 
-  // A new floor, a new stop or a new size of the screen: show it from the start.
+  // A new floor or a new size of the screen shows its view at once. A new stop on the same floor is a trip.
+  const framed = useRef<typeof wholeView>(undefined)
   useEffect(() => {
+    const view = walk ? viewOf(walk, firstDirection) : wholeView(firstDirection)
     goal.current = undefined
-    apply(walk ? viewOf(walk, firstDirection) : wholeView(firstDirection))
+    if (framed.current === wholeView) moveTo(view)
+    else apply(view)
+    framed.current = wholeView
   }, [viewOf, wholeView, firstDirection, walkKey])
 
   useFrame((_, delta) => {

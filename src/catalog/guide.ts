@@ -46,12 +46,10 @@ export class Guide {
     return this.museum.audio.find((clip) => clip.ownerType === ownerType && clip.ownerId === ownerId && clip.interest === wanted)
   }
 
-  /** How the visitor can change floor from this room. */
-  waysUpFrom(roomId: string): 'stairs' | 'lift' | undefined {
-    const kinds = this.museum.connections
-      .filter(({ from, to }) => from === roomId || to === roomId)
-      .map(({ kind }) => kind)
-    return (['stairs', 'lift'] as const).find((kind) => kinds.includes(kind))
+  /** How the visitor can change floor from this room. A room can have both. */
+  waysUpFrom(roomId: string): ('stairs' | 'lift')[] {
+    const kinds = this.museum.connections.filter(({ from, to }) => from === roomId || to === roomId).map(({ kind }) => kind)
+    return (['stairs', 'lift'] as const).filter((kind) => kinds.includes(kind))
   }
 
   roomsOn(floorId: string): Room[] {

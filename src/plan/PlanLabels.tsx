@@ -23,7 +23,7 @@ export function PlanLabels({ scene, imageUrl, ref }: { scene: PlanScene; imageUr
           {name.collection.name}
         </span>
       ))}
-      {scene.rooms.map(({ room, state, artwork, collection, mark }) => (
+      {scene.rooms.map(({ room, state, artwork, collection, marks }) => (
         <span
           key={room.id}
           data-label={room.id}
@@ -45,8 +45,8 @@ export function PlanLabels({ scene, imageUrl, ref }: { scene: PlanScene; imageUr
           <b>
             {state === 'current' && <Icon name="pin" />}
             {state === 'visited' && <Icon name="check" />}
-            {mark && state !== 'current' && <Icon name={mark === 'entrance' ? 'door' : mark} />}
-            {captionOf({ state, mark, room })}
+            {state !== 'current' && marks.map((mark) => <Icon key={mark} name={mark === 'entrance' ? 'door' : mark} />)}
+            {captionOf({ state, marks, room })}
           </b>
         </span>
       ))}
@@ -54,23 +54,23 @@ export function PlanLabels({ scene, imageUrl, ref }: { scene: PlanScene; imageUr
   )
 }
 
-function captionOf({ state, mark, room }: Pick<PlanRoom, 'state' | 'mark' | 'room'>): string {
+function captionOf({ state, marks, room }: Pick<PlanRoom, 'state' | 'marks' | 'room'>): string {
   const number = /\d/.test(room.number) ? room.number : ''
   if (state === 'current') return 'You'
   if (state === 'next') return `Next ${room.number}`.trim()
-  if (mark === 'entrance') return 'Entrance'
-  return mark && !number ? '' : room.number
+  if (marks.includes('entrance')) return 'Entrance'
+  return marks.length > 0 && !number ? '' : room.number
 }
 
 /** The order to give out the space on the screen. */
-function rankOf({ state, artwork, priority, mark, room }: PlanRoom): number {
+function rankOf({ state, artwork, priority, marks, room }: PlanRoom): number {
   if (state === 'current') return 0
   if (state === 'next') return 1
   if (artwork && priority === 1) return 2
   // Here go the names of the collections, with 3.
-  if (mark === 'entrance') return ENTRANCE_RANK
+  if (marks.includes('entrance')) return ENTRANCE_RANK
   if (artwork) return 4 + priority
-  if (mark) return 8
+  if (marks.length > 0) return 8
   return /\d/.test(room.number) ? 9 : 10
 }
 
@@ -100,13 +100,14 @@ export function useLabelLayout(scene: PlanScene, container: RefObject<HTMLDivEle
       const { room, middle, artwork } = planRoom
       const rank = rankOf(planRoom)
       const isWord = !/\d/.test(room.number)
-      const width = isWord && planRoom.mark !== 'entrance' ? 60 : 8 * room.number.length + 4
+      const width = isWord && !planRoom.marks.includes('entrance') ? 60 : 8 * room.number.length + 4
       return {
         key: room.id,
         rank,
         position: new Vector3(...toScene(middle, 0)),
         minScale: rank <= 4 ? 0 : (width * (artwork ? 0.8 : 1)) / (2 * distanceToEdge(room.polygon, middle)),
-        proportion: artwork && Math.min(1.7, Math.max(0.6, artwork.image.width / artwork.image.height)),
+        // The visitor is already there, so the space is for the next stop.
+        proportion: artwork && planRoom.state !== 'current' ? Math.min(1.7, Math.max(0.6, artwork.image.width / artwork.image.height)) : undefined,
       }
     })
     return [...names, ...rooms].sort((a, b) => a.rank - b.rank)
@@ -153,7 +154,7 @@ export function useLabelLayout(scene: PlanScene, container: RefObject<HTMLDivEle
         } else if (!isOut && scale >= item.minScale) {
           const caption = { x: x - width / 2, y: y - CAPTION_HEIGHT / 2, width, height: CAPTION_HEIGHT }
           const pictureHeight = Math.min(PICTURE.max, Math.max(PICTURE.min, scale * PICTURE.metres))
-          boxes = item.rank === ENTRANCE_RANK ? nudged(caption) : [caption]
+          boxes = item.rank <= 1 || item.rank === ENTRANCE_RANK ? nudged(caption) : [caption]
           if (item.proportion && (item.rank <= 6 || scale > 5)) {
             const full = Math.max(width, pictureHeight * item.proportion)
             const height = pictureHeight + CAPTION_HEIGHT

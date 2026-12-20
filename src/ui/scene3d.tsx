@@ -12,6 +12,11 @@ export function hasWebGL(): boolean {
   return webGL
 }
 
+/** An object that opens a screen goes away under the mouse, so its "out" event never comes. */
+export function resetCursor(): void {
+  document.body.style.cursor = ''
+}
+
 /** The 3D code can fail to download or to start. Then the screen shows its 2D version. */
 export class SceneBoundary extends Component<{ fallback: ReactNode; onFail?: () => void; children: ReactNode }> {
   override state = { failed: false }

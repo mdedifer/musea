@@ -96,7 +96,7 @@ function FloorSwitch(props: {
 /** What the colours and the signs of this floor mean. */
 function Legend({ scene: { rooms, routeLines } }: { scene: PlanScene }) {
   const collections = new Map(rooms.flatMap(({ collection }) => (collection ? [[collection.id, collection]] : [])))
-  const marks = new Set(rooms.map(({ mark }) => mark))
+  const marks = new Set(rooms.flatMap(({ marks }) => marks))
   const signs: [IconName, string][] = [
     ...(marks.has('entrance') ? [['door', 'Entrance'] as [IconName, string]] : []),
     ...(marks.has('stairs') ? [['stairs', 'Stairs'] as [IconName, string]] : []),

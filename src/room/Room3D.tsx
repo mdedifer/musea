@@ -3,6 +3,7 @@ import { Canvas, useFrame, useThree, type ThreeEvent } from '@react-three/fiber'
 import { Suspense, useEffect, useMemo, useRef } from 'react'
 import { CanvasTexture, DoubleSide, MathUtils, Shape, SRGBColorSpace, Vector3, type PerspectiveCamera } from 'three'
 import { contains, middleOf, type Point } from '../catalog/geometry.ts'
+import { resetCursor, SceneBoundary } from '../ui/scene3d.tsx'
 import type { Theme } from '../ui/theme.ts'
 import type { Hung } from './hang.ts'
 
@@ -43,6 +44,7 @@ function Room({ outline, hung, focus, theme, imageUrl, onOpen }: Props) {
   const floor = useMemo(() => new Shape().setFromPoints(outline.map(([x, y]) => ({ x, y }) as never)), [outline])
   const glow = useMemo(glowTexture, [])
   useEffect(() => () => glow.dispose(), [glow])
+  useEffect(() => resetCursor, [])
   return (
     <>
       <ambientLight intensity={2.2} />
@@ -96,14 +98,13 @@ function Picture({ hung: { artwork, width, height, at: place, middle, facing }, 
     event.stopPropagation()
     if (event.delta <= TAP_PIXELS) onOpen(artwork.id)
   }
-  const small = <Photo url={imageUrl(artwork.image.file, 'small')} width={width} height={height} />
   return (
     <group
       position={at(place, middle)}
       rotation-y={Math.atan2(facing[0], -facing[1])}
       onClick={open}
       onPointerOver={() => (document.body.style.cursor = 'pointer')}
-      onPointerOut={() => (document.body.style.cursor = '')}
+      onPointerOut={resetCursor}
     >
       {/* The lamp over the picture. */}
       <mesh position={[0, height * 0.1, 0.01]} raycast={() => null}>
@@ -114,17 +115,31 @@ function Picture({ hung: { artwork, width, height, at: place, middle, facing }, 
         <boxGeometry args={[width + FRAME * 2, height + FRAME * 2, 0.06]} />
         <meshLambertMaterial color="#6b5233" />
       </mesh>
-      <Suspense fallback={null}>{small}</Suspense>
-      {isNear && (
-        <Suspense fallback={null}>
-          <Photo url={imageUrl(artwork.image.file, 'full')} width={width} height={height} lift={0.002} />
-        </Suspense>
-      )}
+      <Photo url={imageUrl(artwork.image.file, 'small')} width={width} height={height} />
+      {isNear && <Photo url={imageUrl(artwork.image.file, 'full')} width={width} height={height} lift={0.002} />}
     </group>
   )
 }
 
-function Photo({ url, width, height, lift = 0 }: { url: string; width: number; height: number; lift?: number }) {
+interface PhotoProps {
+  url: string
+  width: number
+  height: number
+  lift?: number
+}
+
+/** A photo that does not load leaves its frame empty, or the small one in sight. The room stays. */
+function Photo(props: PhotoProps) {
+  return (
+    <SceneBoundary fallback={null}>
+      <Suspense fallback={null}>
+        <Painting {...props} />
+      </Suspense>
+    </SceneBoundary>
+  )
+}
+
+function Painting({ url, width, height, lift = 0 }: PhotoProps) {
   const texture = useTexture(url)
   texture.colorSpace = SRGBColorSpace
   return (

@@ -110,11 +110,16 @@
   color: inherit;
 }
 
-.visit-bar .visit-next span {
+.visit-next b {
+  display: flex;
+  gap: 0.3em;
+  white-space: nowrap;
+}
+
+/* A long name gives way, and the minutes stay. */
+.visit-next b span {
   overflow: hidden;
-  display: -webkit-box;
-  -webkit-box-orient: vertical;
-  -webkit-line-clamp: 1;
+  text-overflow: ellipsis;
 }
 
 .progress {

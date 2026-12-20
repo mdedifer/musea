@@ -36,14 +36,15 @@ function room(id: string, x: number, y: number, collection?: Collection): PlanRo
     collection,
     artwork: undefined,
     priority: 3,
-    mark: undefined,
+    marks: [],
   }
 }
 
 describe('names of the collections', () => {
-  it('gives one name to the rooms that are together, and another to a group far away', () => {
+  it('gives one name to each collection, beside its largest group', () => {
     const rooms = [room('a', 0, 0, red), room('b', 11, 0, red), room('c', 90, 0, red), room('d', 22, 0, blue), room('e', 40, 0)]
-    expect(namesOf(rooms).map(({ collection }) => collection.id)).toEqual(['red', 'red', 'blue'])
+    expect(namesOf(rooms).map(({ collection }) => collection.id)).toEqual(['red', 'blue'])
+    expect(namesOf(rooms)[0].from[0]).toBeLessThan(22)
   })
 
   it('puts the name outside every room', () => {

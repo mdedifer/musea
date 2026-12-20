@@ -27,10 +27,15 @@ interface Props {
 export function ListenButton({ textId, text, clip }: Props) {
   const voice = useEnglishVoice()
   const [brokenUrl, setBrokenUrl] = useState<string>()
+  // The visitor already asked to listen, so the voice starts without a second tap.
+  const readInstead = (speaker: Speaker, voice: SpeechSynthesisVoice, url: string) => {
+    setBrokenUrl(url)
+    speaker.play(textId, text, voice)
+  }
   if (clip && clip.url !== brokenUrl) {
     return (
       <Player key={clip.url} source={clips} textId={textId} seconds={clip.seconds} onPlay={() => clips.play(textId, clip.url)}
-        onFail={speaker && voice ? () => setBrokenUrl(clip.url) : undefined} />
+        onFail={speaker && voice ? () => readInstead(speaker, voice, clip.url) : undefined} />
     )
   }
   if (!speaker || !voice) return null

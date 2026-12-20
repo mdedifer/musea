@@ -37,47 +37,38 @@ export function MuseumScreen() {
     setFloorId(guide.room(startRoomId)!.floorId)
     window.scrollTo({ top: 0 })
   }
-  const plan = (
-    <Plan guide={guide} floorId={floorId} onFloorChange={setFloorId} visit={visit} route={route ?? preview} progress={progress} />
-  )
-
-  if (route && progress) {
-    return (
-      <main className="museum-main">
-        {/* The plan needs the space. */}
-        <h1 className="sr-only" tabIndex={-1}>
-          {museum.name}
-        </h1>
-        {plan}
-        <ActiveRoute
-          guide={guide}
-          visit={visit}
-          route={route}
-          progress={progress}
-          onEnd={() => {
-            setStartRoomId(hereId)
-            end()
-            window.scrollTo({ top: 0 })
-          }}
-        />
-        <RoomList guide={guide} visit={visit} progress={progress} />
-      </main>
-    )
+  const finish = () => {
+    setStartRoomId(hereId)
+    end()
+    window.scrollTo({ top: 0 })
   }
+  // The plan keeps its place in both cases, so the 3D view does not start again with the route.
   return (
     <main>
-      <Welcome
-        guide={guide}
-        trip={{ minutes, startRoomId, interest }}
-        route={preview}
-        onMinutes={setMinutes}
-        onInterest={like}
-        onStartRoom={setStartRoomId}
-        onStart={begin}
-      />
-      <div className="museum-main museum-free">
-        {plan}
-        <RoutePreview guide={guide} minutes={minutes} interest={interest} route={preview} onStart={begin} />
+      {!route && (
+        <Welcome
+          guide={guide}
+          trip={{ minutes, startRoomId, interest }}
+          route={preview}
+          onMinutes={setMinutes}
+          onInterest={like}
+          onStartRoom={setStartRoomId}
+          onStart={begin}
+        />
+      )}
+      <div className="museum-main">
+        {route && (
+          // The plan needs the space.
+          <h1 className="sr-only" tabIndex={-1}>
+            {museum.name}
+          </h1>
+        )}
+        <Plan guide={guide} floorId={floorId} onFloorChange={setFloorId} visit={visit} route={route ?? preview} progress={progress} />
+        {route && progress ? (
+          <ActiveRoute guide={guide} visit={visit} route={route} progress={progress} onEnd={finish} />
+        ) : (
+          <RoutePreview guide={guide} minutes={minutes} interest={interest} route={preview} onStart={begin} />
+        )}
         <RoomList guide={guide} visit={visit} progress={progress} />
       </div>
     </main>
