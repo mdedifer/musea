@@ -1243,7 +1243,7 @@
         "priority": 3
       },
       "curiosities": {
-        "text": "There is a friar behind the queen with a knife in his head. He may be Saint Peter Martyr, who was killed in Italy. But some people think that he is also a portrait of a man of that time. The author is a puzzle too. Experts have suggested many names. In 2016 a professor in Madrid proposed a theory: three painters worked here, and two of them hid their signatures in the picture.",
+        "text": "Find the friar behind the queen. He has a cut on his head and a knife in his chest. He may be Saint Peter Martyr, who was killed in Italy. But some people think that he is also a portrait of a man of that time. The author is a puzzle too. In 2016 a professor in Madrid proposed a theory: three painters worked here, and two of them hid their signatures in the picture.",
         "priority": 3
       }
     },
@@ -1897,6 +1897,20 @@
     "minutes": 2,
     "summary": "A general stops a mutiny with words.",
     "description": "The soldiers have not been paid, and they are angry. It is 1537, in Milan. Alfonso d'Avalos, the Marquis of Vasto, stands above them and speaks. His right arm is up, just as the ancient books on public speaking advised. Beside him stands a boy with a helmet. He is his son. The marquis left him with the troops as a promise that the money would come. Titian took the idea from ancient Rome. He looked at coins and at the reliefs of the Arch of Constantine. Look at the forest of spears behind. You cannot count the men, but you feel that there are many. The marquis ordered the painting himself. It was shown in Milan in 1541, when the emperor Charles the Fifth came to visit.",
+    "stories": {
+      "history": {
+        "text": "The Marquis of Vasto governed Milan for the emperor Charles the Fifth. In 1537 his Spanish soldiers rebelled, because nobody had paid them. He spoke to them and promised the money. He even left his young son with them as a guarantee, and that is the boy beside him. Two years later he ordered this picture from Titian. It was shown in Milan in 1541, when the emperor visited. In this way, a difficult moment became a victory.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "Titian had to paint a speech, and a speech has no shape. So he borrowed ideas from ancient Rome. On old coins and on the Arch of Constantine, emperors speak to their army like this. The marquis stands on a high step with one arm raised, the gesture of a Roman speaker. Below him, the spears make a thick forest. We see few faces, but the long rows suggest a whole army.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "A famous writer may be hiding in this crowd. Old texts say that Titian included Pietro Aretino among the soldiers. For years people pointed to the man in front, with his back to us. But he has no beard, and Aretino always appears with one. Now experts prefer a man in red, farther back, just to the left of the big weapon with the blade. Can you find him?",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P000417.jpg",
       "width": 1280,
@@ -1935,6 +1949,20 @@
     "minutes": 3,
     "summary": "One hand takes the apple, and another tries to stop it.",
     "description": "This is the moment before everything changes. Eve reaches up to take the apple. Adam, who sits on the left, puts a hand on her to stop her. He is afraid, but he will also eat. Look at who offers the fruit. The serpent has the body of a small child, and it hides among the leaves. At the feet of Eve there is a fox, a sign of evil. Titian had learned from others. A seated Adam and a standing Eve appear in a fresco by Raphael in the Vatican, and some details come from a print by Dürer. Later it was his turn to teach. Rubens copied this painting in 1628 and 1629. That copy also belongs to the Prado.",
+    "stories": {
+      "history": {
+        "text": "This painting belonged to Antonio Pérez, the secretary of Philip the Second. Perhaps his father had ordered it. By 1585 it was in the royal collection, and later it hung in the palace of Madrid. There it met another great painter. Rubens visited the court in 1628 and 1629, and he made his own copy. The Prado owns that picture too, so you can compare how two masters tell the same story.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "Titian was a Venetian, but he also studied the work of other artists. The idea of a seated Adam and a standing Eve comes from a fresco by Raphael. Some details come from a print by the German artist Dürer. Titian mixes these sources and makes something new. Look at the edges of the bodies. There are no hard lines. Soft colour and warm light give them their shape.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "Look up into the tree. The snake is not only a snake. It has the body of a small child, and it gives the apple to Eve. Now look at Adam. He puts out his hand to stop her, but she has already taken the fruit. Then find the fox near Eve's feet. It is not there by chance. In this picture it is a sign of evil and of desire.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P000429.jpg",
       "width": 1280,
@@ -1973,6 +2001,20 @@
     "minutes": 2,
     "summary": "A battle at sea, told with three women.",
     "description": "In this picture, countries and ideas have bodies. The woman on the left, with the spear and the shield, is Spain. Behind her stands Justice with a sword. The woman on the right, who bends down, is Religion. There are snakes behind her. They stand for the Protestants. Out at sea, a man with a turban drives a chariot with two horses. He stands for the Turks. Titian painted this after the Battle of Lepanto, in 1571. There the fleet of Spain, Venice and the Pope defeated the Ottoman navy. The picture is also political propaganda, and it was sent to Philip the Second. His coat of arms is on the shield. This is one of Titian's late works. Look at the loose, open brushwork in the sky and in the trees.",
+    "stories": {
+      "history": {
+        "text": "In 1571 a Christian fleet defeated the Turks at Lepanto. Spain, Venice and the Pope had fought together. A few years later, Titian sent this picture to his best client, Philip the Second of Spain. The king had not asked for it. The woman with the armour and the spear is Spain. She arrives to help another woman, who is Religion. It is a present, but it is also very good politics.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "This is an old idea with new clothes. About forty years earlier, Titian had started a scene with ancient gods for the Duke of Ferrara, but he never finished it. He used the same design again here. Experts once thought that he had painted on top of the old canvas. X-rays say no: there are no big changes below. Look also at the brush. It is free and loose, as in his other late works.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "Every object here means something. The snakes behind the kneeling woman are the Protestants, and the man in the sea is the Turkish enemy. In an earlier version, that figure was a sea goddess. The cross and the cup on the ground tell us that the woman is the Catholic faith. Now look at the left edge. The shield carries the arms of Philip the Second, so nobody could miss the message.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P000430.jpg",
       "width": 1280,
@@ -2011,6 +2053,20 @@
     "minutes": 3,
     "summary": "An emperor asks for a place in heaven.",
     "description": "The emperor Charles the Fifth ordered this great vision of heaven. Look up first. The Father and the Son sit in golden light, with the dove between them. The figure in blue is Mary. Below them turns a great circle of people from the Bible. Noah, Moses and King David are there. Now search on the right, a little below the Trinity. You will see some people in white shrouds. They are Charles, his wife Isabella, his son Philip and other members of his family. They pray like everyone else. A little lower, an old man with a beard may be Titian himself. When Charles gave up his power, he went to live at the monastery of Yuste. He took this painting with him. Later it went to El Escorial.",
+    "stories": {
+      "history": {
+        "text": "The emperor Charles the Fifth ordered this picture around 1551. A few years later he gave up his power and went to live in the monastery of Yuste, in Spain. He took the painting with him, and he asked to see it before he died. Later it went to El Escorial, the great monastery of Philip the Second. The name we use, The Glory, comes from a monk who wrote about it in 1601.",
+        "priority": 2
+      },
+      "technique": {
+        "text": "How do you paint heaven, with no ground and no walls? Titian uses a great oval of people. It starts at the top, with the Holy Spirit, and goes down on both sides. The centre stays open and full of golden light. At the bottom there is a thin piece of earth with tiny people. They make heaven look enormous. The picture is almost three and a half metres high, so stand back to see the whole oval.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "Play a game and find these people. On the right, a man in a white sheet kneels with his crown beside him. He is the emperor Charles the Fifth. His wife Isabella and his son Philip are near him. In the centre, Noah lifts a small boat with a white bird. Below him, Moses holds the tables of the law. And the woman in green, who turns her back? Experts have suggested several names.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P000432.jpg",
       "width": 1280,
@@ -2049,6 +2105,20 @@
     "minutes": 3,
     "summary": "The only self-portrait where Van Dyck shares the space with a friend.",
     "description": "Two men share an oval frame. The one in shining white is Sir Endymion Porter, who bought art for King Charles the First of England. The one in black is the painter, Anthony van Dyck. He turns and looks at us over his shoulder. They had met in London in 1620, and they became friends. This is the only time that Van Dyck painted himself with another person. Notice how equal they seem. Porter has the central place and the brighter clothes, but the painter is just as elegant. That was a strong message in a time when many people saw artists as servants. Now look at the hands. Both men rest a hand on the same rock. It may be a sign of a friendship that is solid. Van Dyck gave the picture to Porter.",
+    "stories": {
+      "history": {
+        "text": "Sir Endymion Porter bought art for Charles the First of England. He helped the king to get the famous collection of the Dukes of Mantua. Van Dyck met him in London in 1620, and they became close friends. When he painted this picture, Van Dyck was about thirty-five and Porter was forty-seven. He gave it to Porter. In the eighteenth century a queen of Spain, Isabella Farnese, bought it. That is why it is here.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "In those days a painter was usually less important than the man who paid him. Van Dyck shows two equals inside one oval. But look at how he does it. Porter faces us, in pale, shining cloth, and he takes the most space. Van Dyck is at the side, in black, and turns his body away. The dark clothes make the light ones brighter. It is a very polite way to share a picture.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "Van Dyck painted himself many times, but this is the only self-portrait with another person. Now look at the hands. Both men rest a hand on the same rock. A rock is strong and does not move, so it probably means that their friendship will last. There is another theory. The rock could be a secret sign of the Catholic Church, because England was Protestant. It is an attractive idea, but nobody has proved it.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001489.jpg",
       "width": 1280,
@@ -2087,6 +2157,20 @@
     "minutes": 3,
     "summary": "A face, a hand and a sword come out of the dark.",
     "description": "We see only a few things: a face, a white ruff, a hand and the hilt of a sword. The rest is black cloth and shadow. The man looks straight at you. His hand rests on his chest, with the fingers spread in an unusual way. It may be the gesture of someone who takes an oath. Who is he? The picture has no name on it. The museum thinks that the best answer is Juan de Silva, a nobleman who commanded the fortress of Toledo. Others have seen the writer Cervantes, or El Greco himself, but there is no proof. El Greco painted it around 1580, soon after he arrived in Spain. Move slowly from side to side and keep your eyes on his.",
+    "stories": {
+      "history": {
+        "text": "El Greco painted this in Toledo around 1580. It is one of the first portraits he made in Spain, and he later painted other gentlemen in black. But who is this one? The museum thinks that he is probably Juan de Silva, the commander of the castle of Toledo. He was also the chief notary of the kingdom. So the hand on his chest may show a man who takes an oath.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "For many years people saw a black background here. Then restorers cleaned the painting, and they found a soft grey. The man came out of the dark. They also found rich tones in the black clothes, a lesson from the painters of Venice. El Greco puts the light on just a few places: the face, the white lace, the hand and the sword. The face and the hand are a little too long, and that makes him elegant.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "Some people wanted this man to be Cervantes, the author of Don Quixote. They had a clue. We cannot see his left arm, and Cervantes lost the use of his left arm in a battle. But there is no document, and experts prefer another name. Others thought that El Greco had painted himself. Even the title is not original. A writer, Pío Baroja, gave it to the picture in a newspaper.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P000809.jpg",
       "width": 1280,
@@ -2125,6 +2209,20 @@
     "minutes": 2,
     "summary": "A small panel from El Greco's years in Italy.",
     "description": "This panel is less than twenty-seven centimetres high, so come close. El Greco painted it in Italy, before he came to Spain. The angel Gabriel arrives from the right on a cloud, dressed in yellow. Mary turns from her desk to look at him. She wears pink and blue. Follow the line between their eyes. It crosses the whole picture. Above them the sky opens, and small angels fall and turn in the light. The floor tiles and the tall buildings lead you into the distance. All this comes from Venice. Mary recalls the women of Titian, and the composition recalls Tintoretto. Now compare this panel with his portrait of the nobleman, which is very near on the plan. About ten years separate the two.",
+    "stories": {
+      "history": {
+        "text": "Before he moved to Spain, El Greco lived in Italy, and there he painted this scene several times. Three versions from those years still exist. This one is tiny, less than twenty-seven centimetres high. In 1868 it was bought from a lady, Concepción Parody, for another museum in Madrid, the Museum of the Trinity. In 1872 the little picture came to the Prado.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "El Greco was learning from Venice when he made this. Mary reminds experts of Titian, and the composition reminds them of Tintoretto. He also used a print by another artist as a model. Look at the floor. Its lines take your eyes towards the back. Then follow the eyes of the two figures. They make a diagonal across the picture, between the angel and Mary. So a very small panel feels large.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "Was this a finished painting or only a plan? Experts call it a sketch, but a very careful one. It prepares another version that is now in Barcelona, in the National Art Museum of Catalonia. There is one more small mystery. The specialists do not agree about the paint. Some say that it is oil, and others say that it is tempera, an older kind of paint.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P000827.jpg",
       "width": 1280,
@@ -2163,6 +2261,20 @@
     "minutes": 3,
     "summary": "A painting that went to Paris and came back.",
     "description": "Mary rises through golden light. Her dress is white, her cloak is blue and her hands cross over her chest. Dozens of small angels turn around her. Under her feet there is a thin moon. Follow the movement: it starts in the lower part on the right and goes up to the left. Nothing feels heavy. Murillo painted this subject about two dozen times, and this is one of his most joyful versions. It also had an adventurous life. It was in the hospital of Los Venerables in Seville. In 1813 the French marshal Soult took it to France. After his death, the Louvre paid a huge price for it: more than six hundred thousand francs. In 1941 France and Spain exchanged several works of art, and Mary came home to Spain.",
+    "stories": {
+      "history": {
+        "text": "This painting was made in Seville and hung in the chapel of a hospital there. In 1813 a French general, Marshal Soult, took it. When his family sold it in 1852, the Tsar of Russia and the National Gallery in London wanted it. The Louvre paid more than six hundred thousand francs, perhaps the highest price ever paid for a painting until then. In 1941 France returned it to Spain in an exchange of works of art.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "White and blue are the most important colours here. Look at how the light moves. It goes up from the lower right to the upper left, and Mary seems to rise with it. Then look at the little angels. The nearest ones are solid. The others become softer and softer, until they are almost part of the golden air. Murillo did this with a very loose brush and without hard lines.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "Something is missing here. Other painters put many symbols around Mary, such as a tower or a fountain. Murillo left them out, perhaps because they were already on the frame. When Marshal Soult took the picture from Seville, he left that frame behind. It is still there. The French writer Balzac saw the painting in Soult's house. For him, it was one of the things that bring back the glory of a first love.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P002809.jpg",
       "width": 1280,
@@ -2201,6 +2313,20 @@
     "minutes": 3,
     "summary": "A son cheats his blind father, and only a hand can tell.",
     "description": "This is a story from the Book of Genesis. Isaac is old and blind. He wants to bless his elder son, Esau, who has hairy arms. But Jacob, the younger son, comes in his place. He has covered his arm with sheepskin. Look at the centre of the picture. The old man's hand moves over the fur, and everything depends on that touch. Behind Jacob, his mother Rebecca pushes him on. She helped to plan the trick. Now look at the far left, in the distance. Esau comes back from the hunt, too late. Ribera lets you feel each surface: the fur, the red cloth, the old skin. On the right there is a small still life. The long shape suggests that the canvas hung high, perhaps above a door.",
+    "stories": {
+      "history": {
+        "text": "Ribera signed this picture and dated it in 1637. Nothing is known about who ordered it. Almost a hundred years later it was in the royal palace of Madrid. In 1734 that palace burned, and the painting had to be moved. After that it passed through the new royal palace and the Academy of Fine Arts. In the nineteenth century it came to the Prado, where you can see it today.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "The old man is blind, so Ribera paints a story about touch. Feel it with your eyes: the soft fur, the old skin, the smooth red cloth and the rough bread. The faces look like real people, not like heroes. The picture is almost three metres long, and we see the scene from quite low. For that reason, experts think that it hung high on a wall, perhaps above a door.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "Jacob wants the blessing that belongs to his older brother. His brother is hairy, and he is not. So his arm is covered with the skin of a sheep. Look at his mother's hand. She is pushing him forward. Now look outside, at the far left. The brother, Esau, is already coming back from the hunt. On the right there is a small still life, a subject that Ribera almost never painted.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001118.jpg",
       "width": 1280,
@@ -2239,6 +2365,20 @@
     "minutes": 2,
     "summary": "Four simple vessels, and a deep silence.",
     "description": "There is no fruit here, no flowers and no food. Zurbarán shows only four vessels and two metal plates on a shelf. Yet they seem important, almost sacred. Go slowly from left to right. First a golden cup, then a white jar, then a small red vessel, and at the end another white jar. Each one has its own place and its own light. They do not stand in a perfect line. The painter may have studied them one by one. These were not cheap objects. The cup and the red vessel belonged in wealthy homes. Zurbarán is best known for his pictures of monks, and something of that quiet life is here too. There is an almost identical version in Barcelona.",
+    "stories": {
+      "history": {
+        "text": "Zurbarán worked in Seville, and people called him the painter of the friars, because monasteries were his main clients. Very few of his still lifes have survived. He painted this one twice, and the two pictures are almost the same. Both belonged to a collector, Francesc Cambó. He gave this one to the Prado in 1940. The other is in Barcelona. This canvas has no signature and no date, so experts can only suggest a year.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "The light is strong, and it brings each object out of the dark. Look at the line of the objects. They do not stand in a perfect row. Some are a little closer, and some turn slightly. It seems that Zurbarán painted them one by one, not as a group. Then compare the surfaces: shiny metal, white clay and smooth red clay. There are few colours, but each one counts.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "These things look simple, but they were not cheap. The cup on the left is made of fine metal, and the red pot is of a type called a pot of the Indies. People had them in rich houses. The two white jars were typical of Triana, the quarter of the potters in Seville. Notice what is missing. There is no fruit, no flowers and no food. Here the pots are not the helpers. They are the stars.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P002803.jpg",
       "width": 1280,
@@ -2273,6 +2413,20 @@
     "minutes": 3,
     "summary": "Silk, gold and strong light in a tall, crowded scene.",
     "description": "The three kings have found the child, and the whole picture climbs like a staircase. Begin at the bottom, with the king who kneels in a golden cloak. Go up to the kings above him, with their turbans and bright clothes. At the top a star sends its light through a hole in the ruins. On the right, Mary holds the baby, who looks very real. Maíno had lived in Italy, and he knew the work of Caravaggio. You can see it in the strong light and the solid bodies. But his colours are brighter and cleaner. Now find the man on the left with a pilgrim's hat. He points to the child. He may be the painter himself. The picture was made for the main altar of a convent in Toledo. Maíno became a friar there.",
+    "stories": {
+      "history": {
+        "text": "On the fourteenth of February 1612, Maíno signed a contract with a monastery in Toledo. This picture was part of its great altarpiece. The next year he entered that same community and became a friar. In the nineteenth century the government closed many monasteries and took their art. The picture went to another museum in Madrid, and then it came to the Prado in 1872.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "Maíno spent several years in Italy, and there he learned from the work of Caravaggio. He learned to use strong light, dark spaces and real people. But his colours are brighter and clearer: blue, red, yellow and gold. He had a tall, narrow space, so he put the figures one above another. Your eyes climb from the old king on the ground to the star at the top.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "Look at the man on the left with a hat. He points at the child and seems to be a traveller, not a king. People say that he is Maíno himself. There is also a modern story. The pictures of this altarpiece left the church in Toledo long ago. In recent years, copies were made from the Prado's own photographs, and they were placed in the old frame, where the originals once were.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P000886.jpg",
       "width": 1280,
@@ -2363,6 +2517,20 @@
     "minutes": 3,
     "summary": "A five-year-old general on a jumping pony.",
     "description": "The prince is five or six years old, but he sits like a commander. He holds a baton, and a sash crosses his chest. His pony jumps towards us, and its belly looks very round. Remember where it hung. Its place was high above a door in the Hall of Realms, in the Buen Retiro palace, so people saw it from below. On one side was his father, Philip the Fourth, and on the other his mother, Elisabeth. Now look at the face. Velázquez used thin, light touches, and the skin seems alive. The pale face and the fair hair shine against the black hat. Behind him are cold blue mountains. Look for the gold too. It is on his clothes, on the saddle and even in his hair.",
+    "stories": {
+      "history": {
+        "text": "Baltasar Carlos was the son of Philip the Fourth, and everybody expected him to be king. His portrait hung in the Hall of Realms, the great room of a new palace in Madrid. His parents were on the same wall, and he was between them, above a door. The message was clear: this family will continue. That is why a small child holds the baton of a general. Sadly, he died at sixteen and never ruled.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "Velázquez used very little paint here. In some places it is almost transparent. He had prepared the canvas in white, and in the mountains he simply let that white show. It became snow. The pony looks strange, with a huge round belly. That is not a mistake. The picture hung high, above a door, and people saw it from below. Bend down a little, and the pony will look better.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "These mountains are real. They are near Madrid, and the one with snow on the right is called La Maliciosa. The soft green suggests that it is spring. Now look at the big black hat. X-rays show that it was not part of the first idea. Velázquez added it later. Perhaps the royal family asked for it, but that is only a guess.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001180.jpg",
       "width": 1280,
@@ -2388,6 +2556,10 @@
       {
         "label": "Wikipedia: Hall of Realms",
         "url": "https://en.wikipedia.org/wiki/Hall_of_Realms"
+      },
+      {
+        "label": "Wikipedia: Portrait of Mariana of Austria",
+        "url": "https://en.wikipedia.org/wiki/Portrait_of_Mariana_of_Austria"
       }
     ]
   },
@@ -2405,6 +2577,20 @@
     "minutes": 2,
     "summary": "A portrait of a king who had died more than ten years before.",
     "description": "Philip the Third was already dead when this picture was painted. He died in 1621. His son, Philip the Fourth, wanted him in the Hall of Realms, with the rest of the family. The horse rises on its back legs, and its long mane falls in curls. Look at the king's hat. He wears a famous pearl there, called La Peregrina. The workshop of Velázquez did a large part of the painting. Then the master came back to it. He worked again on the horse and added quick touches of light to the king's clothes. Later, somebody added a strip on each side, so that the picture would have the same size as another one. In 2011 it was shown without the strips, and the portrait has its tall shape again.",
+    "stories": {
+      "history": {
+        "text": "Philip the Third was already dead when this portrait was painted. He had died in 1621. His son, Philip the Fourth, wanted him in the Hall of Realms, the great room of his new palace. At one end hung the old king and his wife. At the other hung the new king, with his wife and his son. Visitors could see three generations of the royal family in one room.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "More than one person painted this. Another artist, patient and very exact, did a large part. Then Velázquez came back to it. He painted the horse again and put small lights on the king's clothes. Studies show that the five royal portraits on horseback were prepared in the same way and painted at the same time. The curls of the horse's mane recall a portrait by Rubens.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "Look at the king's hat. The pearl on it is La Peregrina, a famous jewel of the Spanish crown. His wife wears it too, in her own portrait. The picture also has a secret about its size. Long ago somebody added a strip of canvas on each side to make it wider. In 2011 the museum showed it without the strips. Now it is tall and narrow again, as it was at the beginning.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001176.jpg",
       "width": 1280,
@@ -2447,6 +2633,20 @@
     "minutes": 2,
     "summary": "Jewels, dark silk and a very calm horse.",
     "description": "Margaret of Austria was the wife of Philip the Third and the mother of Philip the Fourth. Her horse walks slowly to the left. Her husband, in the partner of this picture, looks to the right. So the two of them face each other. Look at the jewels on her chest. One is the pearl La Peregrina. The other is a square diamond called El Estanque, the pond. Both belonged to the royal family. Her dark dress has a careful pattern all over the skirt. Much of this work comes from the workshop of Velázquez. He then went over some parts with loose, quick strokes, above all the harness of the horse. Try this: look at the harness from close by, and then take three steps back.",
+    "stories": {
+      "history": {
+        "text": "Margaret was the mother of Philip the Fourth. When he built a new palace in Madrid, he wanted his parents in its most important room, the Hall of Realms. Five royal portraits on horseback hung there. Margaret and her husband were at one end. Their son, his wife and the little prince were at the other. Between them were pictures of battles that Spain had won. The room was made to impress foreign visitors.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "Think of this picture as a conversation between painters. The workshop of Velázquez painted the queen first, with every small detail. Then he went over some parts with quick, free touches. You can see them in the harness and in the head of the queen. In the mane of the horse, the opposite happened. Careful paint covers a looser layer, which may be by Velázquez himself.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "The queen wears two treasures on her chest. One is a pearl called La Peregrina. The other is a square diamond with a lovely name, El Estanque, which means the pond. Now look at the shape of the picture. For a long time it was wider, because somebody had added a strip on each side. In 2011 the museum took the strips away, here and in the portrait of her husband.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001177.jpg",
       "width": 1280,
@@ -2489,6 +2689,20 @@
     "minutes": 3,
     "summary": "A king in full control, with one hand on the reins.",
     "description": "Philip the Fourth rides in profile, calm and straight. His horse rises on its back legs, but the king does not seem to notice. He holds the reins with one hand and a general's baton with the other. He looks natural and noble at the same time. Look at the dark armour, with its small touches of gold, and at the red sash that flies behind him. Velázquez had to deliver five royal portraits on horseback for the Hall of Realms, in the Buen Retiro palace. This one and the portrait of the little prince are the finest, because he painted them himself. The other three show the hand of another artist. You can compare them in this guide. Which horse has the most life?",
+    "stories": {
+      "history": {
+        "text": "This portrait of Philip the Fourth had a second life in bronze. The sculptor Pietro Tacca was making a statue of the king in Florence. He needed a model, and he used this design, probably from a smaller copy that is still in that city. The statue came to Madrid. In 1843 it was moved to the Plaza de Oriente, on top of a new monument, and you can visit it there.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "Look at the sides of the picture. There are lines from top to bottom, because the canvas has three pieces: a large one in the centre and a strip on each side. The strips are from the time of Velázquez, but their colours have aged in a different way. A restoration in 2025 made this less visible. Then enjoy the distance. He placed the king on high ground, with the woods of El Pardo and the mountains behind.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "Find the lower left corner. Long ago, it was cut out of the picture. In the palace, this big canvas covered part of a door. So somebody cut the corner and fixed it to the door. When the door opened, a piece of the painting moved with it. Later the picture went to another place, and the corner was sewn back. The portrait of the king's wife has the same story, on the right.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001178.jpg",
       "width": 1280,
@@ -2531,6 +2745,20 @@
     "minutes": 2,
     "summary": "A white horse and a skirt that covers half of it.",
     "description": "Elisabeth of France was the first wife of Philip the Fourth. She rides slowly on a pale horse towards the left. In the portrait of her husband, he rides to the right, so the two pictures work as a pair. Now look at her long skirt. It is full of gold embroidery, with her initials. Who had the patience to paint all that? Probably not Velázquez. X-rays show another picture below, with a simpler dress. It seems that a more patient painter worked on the embroidery, and that Velázquez finished the head of the queen and the legs of the horse. So this canvas is the work of a team. Can you see the difference between the free touches and the careful ones?",
+    "stories": {
+      "history": {
+        "text": "Elisabeth was a French princess, and she became queen of Spain in 1621. This portrait was for the Hall of Realms, the great room of a new palace in Madrid. She and her husband, Philip the Fourth, hung on the same wall. Between them, above a door, was their son Baltasar Carlos. She faces left and the king faces right, so the two pictures belong together. She was queen until 1644.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "X-rays let us look under this skirt. Below the gold there is a simpler dress, and you can even see the straps around the belly of the horse. Later, another painter covered all that with rich embroidery. He was patient and very exact. At the same time, Velázquez worked again on the head of the queen and on the legs of the horse. Compare those parts with the skirt. They are much freer.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "Her clothes can be read like a page. There are small stars on the top part of her dress. The skirt carries her initials and her coat of arms in gold. Now look at the lower right corner of the canvas. In the palace the picture covered part of a door, so that corner was cut out and fixed to the door. It opened and closed with it. Later, somebody sewed it back.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001179.jpg",
       "width": 1280,
@@ -2573,6 +2801,20 @@
     "minutes": 3,
     "summary": "He was not a king, but he rides like one.",
     "description": "Portraits on horseback were usually for kings. This man was a minister. Gaspar de Guzmán, the Count-Duke of Olivares, was the right hand of Philip the Fourth, and he had enormous power. Here he turns and looks at us over his shoulder. His horse rises on its back legs, and he points to the battle with his baton. We see him from below, so he looks even bigger. The picture may celebrate the victory of Fuenterrabía, in 1638. People gave him the credit for it, but he was not there. Look at the armour, the sash and the wide hat with feathers. Velázquez used stronger movement and colour than in most of his portraits. Find the smoke in the distance, near the legs of the horse.",
+    "stories": {
+      "history": {
+        "text": "The Count-Duke of Olivares ran the government of Philip the Fourth, and he had helped Velázquez at the start of his career in Madrid. The picture came to the royal collection much later, when Charles the Third bought it from the Marquis of Ensenada. In December 1936, during the Civil War, it was sent to Valencia in terrible conditions. It arrived wet and badly damaged. Two experts from Madrid went there to save it.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "Olivares was a heavy man and not very graceful, but you would not guess it here. Velázquez places us low, so he rises above us. He also turns his body, and that makes him look slimmer. The horse jumps into the picture, towards the battle. Everything moves along a diagonal, as in the paintings of Rubens. In the distance he changes his method. The battle is only a few small spots of colour.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "Which battle is this? For years people said that it was Fuenterrabía, a victory of 1638. But that town is by the sea, and here we see only a river. Some experts think that it is no special battle at all. The armour, on the other hand, could be real. It is possibly the one kept in the Palace of Liria, in Madrid. There are many old copies of this picture, and in some of them the horse is white.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001181.jpg",
       "width": 1280,
@@ -2611,6 +2853,20 @@
     "minutes": 2,
     "summary": "Two portraits on one canvas, one under the other.",
     "description": "Velázquez came to Madrid in 1623, and within weeks he was painting the king. This is one of his first royal portraits. Philip the Fourth stands in black, very still. There is no crown and no throne. A paper in one hand, a table and a sword are enough to suggest that he governs. But there is a secret under the paint. X-rays show an earlier portrait below this one. Around 1628, Velázquez painted almost all of it again. He put the legs closer together, made the face thinner and changed the cloak. The king became more slender and more elegant. Look near the feet. Some of the changes can be seen with the naked eye, like a shadow of the first picture.",
+    "stories": {
+      "history": {
+        "text": "Velázquez arrived in Madrid in August 1623. Within days he painted a portrait of his protector, a man of the court. The palace saw it, and at once he got the order to paint the king. Philip the Fourth sat for him on the thirtieth of August. That quick portrait probably served as the model for others. This large one, in black, was one of the first official pictures of the king by his new painter.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "Velázquez painted this king twice on the same canvas. X-rays show the first version below. The legs were apart, the face was rounder and the cloak was shorter. Around 1628 he changed almost everything. He brought the feet together, raised the table and lifted the chin. These are small steps, but together they make the king look taller and calmer. He uses very few colours, and the brushwork is tight and careful.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "There is no crown here, but there are clues to his power. The paper in his hand means government. His other hand rests on a sword, the sign of justice. On his chest hangs the Golden Fleece, the sign of a high order of knights. In the first version it hung from a gold chain, and now it has a simple black ribbon. Old copies in Boston and New York still show how the first portrait looked.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001182.jpg",
       "width": 1280,
@@ -2645,6 +2901,20 @@
     "minutes": 2,
     "summary": "A tired face, and nothing to hide behind.",
     "description": "Compare this face with the young king in black. About twenty-five years have passed. Philip the Fourth is close to fifty. His eyelids are heavy, and his skin is pale and soft. There is no gold here and no horse. Velázquez painted the head from life, and he only suggested the body with a few dark strokes. It was probably a study, a model for official portraits. Many copies were made. Some people see in these eyes the sadness of a defeated king. The historian Jonathan Brown did not agree. So many copies suggest that this was an official image, not a private confession. So be careful with what you see, and with what you already know. This was the last portrait of the king that Velázquez painted from life.",
+    "stories": {
+      "history": {
+        "text": "In July 1653 Philip the Fourth wrote to a nun. He said that nobody had painted him for nine years. He did not want to sit for Velázquez, because the painter was very slow. And he did not want to see himself getting old. Some time later he changed his mind, and this is the result. By 1655 the portrait had already been used as the model for a print in a book.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "This is a study, so you can see how Velázquez worked. He gave all his care to the head, because the king was really in front of him. The rest is hardly painted. On the black silk he put a few lighter touches for the shine, and a few long, dark strokes for the edges and the folds. With so little, he makes us believe in a whole body.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "Many people see a sad, defeated king in this face. But the workshop of Velázquez copied the same head into another picture, with armour and a lion at his feet. One historian, Jonathan Brown, noticed that the sadness disappears there. So part of the story may come from us, because we know what happened in his reign. Look again, and try to forget it.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001185.jpg",
       "width": 1280,
@@ -2679,6 +2949,20 @@
     "minutes": 2,
     "summary": "A cardinal in hunting clothes, with a patient dog.",
     "description": "This young man was a cardinal, but nothing here tells you so. Ferdinand was the brother of Philip the Fourth. He wears dark hunting clothes, a cap and leather gloves. He holds his gun with both hands and looks straight at us. Next to him sits a dog the colour of cinnamon. Notice how quiet and alert it is. In 1633 Ferdinand left Spain. He went to govern the Low Countries after his aunt Isabella, and so he must have posed before that journey. The portrait was made for the Torre de la Parada, a hunting lodge near Madrid where only the court could enter. Three hunters hung there: the king, the prince and this one. All three pictures are tall and narrow, and each hunter holds a gun.",
+    "stories": {
+      "history": {
+        "text": "Philip the Fourth loved hunting. He had a lodge in the woods near Madrid, the Torre de la Parada, and only the court could go there. Velázquez painted three hunters for it: the king, his son and his brother Ferdinand, who is here. Rubens and other artists filled the rooms with scenes from ancient myths. The lodge had a sad end. In 1806 lightning hit the roof, and today only ruins remain.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "The picture is tall and narrow, like the other two hunters that Velázquez made for the same lodge. He turns the body a little to one side, but the eyes look straight at us. The clothes are black and silver, so the pale leather gloves are easy to see. They take your attention to the hands and the gun. He may have changed the clothes and the landscape some time later.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "A journey helps us to date this picture. In 1633 Ferdinand left Spain to govern the Low Countries, so Velázquez had to paint him before that. We know the type of dog too. It is a podenco, a hunting dog, and its coat is the colour of cinnamon. This portrait was not alone. The king and the little prince were painted for the same place, each with a gun in his hand.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001186.jpg",
       "width": 1280,
@@ -2696,6 +2980,10 @@
       {
         "label": "Wikipedia (Spanish): El cardenal infante don Fernando de Austria cazador",
         "url": "https://es.wikipedia.org/wiki/El_cardenal_infante_don_Fernando_de_Austria_cazador"
+      },
+      {
+        "label": "Wikipedia (Spanish): Torre de la Parada",
+        "url": "https://es.wikipedia.org/wiki/Torre_de_la_Parada"
       }
     ]
   },
@@ -2713,6 +3001,20 @@
     "minutes": 2,
     "summary": "The art of holding a glove by one finger.",
     "description": "Don Carlos was the brother of Philip the Fourth. He was born in 1607 and died young, in 1632. Here he stands in black, with a thick gold chain across his chest. From the chain hangs the Golden Fleece, the sign of a high order of knights. Now look at his right hand. He lets a glove hang from one finger, as if he had forgotten it. In the other hand he holds his hat. It seems casual, but it is very elegant. There is almost nothing around him: no curtain, no table, no column. Only one line separates the wall from the floor. Velázquez was still new in Madrid, and he was already trying something bold. He uses empty space to make a person important.",
+    "stories": {
+      "history": {
+        "text": "Don Carlos was the brother of Philip the Fourth. He was an enemy of Olivares, the king's powerful minister. He died in 1632, at about twenty-five. This portrait may be one of the pictures that were saved from the great fire of the royal palace in 1734. An old list describes a painting that could be this one, but it gives the wrong name. It says that the man is the king.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "Only one line separates the floor from the wall. Velázquez did something clever with it. X-rays show that he removed the line between the legs of the prince. So the dark figure stands alone in an empty, grey space. He used the same idea years later, and took it even further, in his portrait of a court jester, Pablo de Valladolid. That picture is in the Prado too.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "The date of this portrait depends on a piece of jewellery. The prince wears a thick gold chain. One expert thought that it was a present from his sister, for his twenty-first birthday, in 1628. But the technical study of the canvas points to an earlier year, about 1626. Now look at his hands. One wears a glove. The other holds its glove by a single finger, as if it did not matter.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001188.jpg",
       "width": 1150,
@@ -2751,6 +3053,20 @@
     "minutes": 2,
     "summary": "A small boy, a small gun and a very big dog.",
     "description": "The prince is dressed for the hunt. He has a dark cape, a lace collar and tall boots. His gun is the right size for a child. Beside him lies a huge dog, fast asleep. Velázquez had a good reason to paint it on the ground. A standing dog of that size would take our attention away from the little prince. On the right you can see another dog, a thin greyhound with lively eyes. Most of it is outside the picture. An oak tree rises behind the boy, and far away are the woods of El Pardo. This painting was for a hunting lodge called the Torre de la Parada. The king and his brother Ferdinand were painted for the same place, in the same kind of clothes.",
+    "stories": {
+      "history": {
+        "text": "This prince was the son of Philip the Fourth. His father had a hunting lodge in the woods near Madrid, called the Torre de la Parada. Velázquez painted three hunters for it: the king, his brother Ferdinand and this boy. The place was private, only for the court. The boy never became king. He died at sixteen, a few months after he was promised to his cousin Mariana. Later his own father married her.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "A small child can get lost in a big picture. Velázquez solves the problem in a simple way. He lets the big dog sleep, so it stays low and quiet. The oak tree stands beside the boy and covers him like a roof. Behind him there are only soft greys, greens and blues, and the sky is full of clouds. So we go straight to his face. Critics agree that the little head is painted with great skill.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "On the right you can see a piece of a thin dog. The rest of it is outside the picture. But it was not always like that. The canvas was wider once, and there was one more greyhound on that side. How do we know? Some old copies show the complete scene. The place is real too. You can see the woods of El Pardo and the blue mountains near Madrid.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001189.jpg",
       "width": 1041,
@@ -2772,6 +3088,10 @@
       {
         "label": "Wikipedia (Spanish): El príncipe Baltasar Carlos cazador",
         "url": "https://es.wikipedia.org/wiki/El_pr%C3%ADncipe_Baltasar_Carlos_cazador"
+      },
+      {
+        "label": "Wikipedia: Portrait of Mariana of Austria",
+        "url": "https://en.wikipedia.org/wiki/Portrait_of_Mariana_of_Austria"
       }
     ]
   },
@@ -2789,6 +3109,20 @@
     "minutes": 2,
     "summary": "A nineteen-year-old queen inside a very wide dress.",
     "description": "Mariana was nineteen when Velázquez finished this portrait. She had first been promised to Prince Baltasar Carlos, the boy on the pony. He died at sixteen. Three years later she married his father, Philip the Fourth, who was also her uncle. Look at her face. People said that she was lively and liked fun, but here she looks unhappy. The dress is enormous. It is black with silver bands, and it forms a wide bell around her. Her right hand rests on the back of a chair. In her left hand she holds a large handkerchief. Behind her, on the red cloth, there is a clock. It is a sign of her rank. A few years later you can find her again, in the mirror of Las Meninas.",
+    "stories": {
+      "history": {
+        "text": "Mariana was the daughter of the emperor, in Austria. She was going to marry the Spanish prince Baltasar Carlos, but he died. The king, Philip the Fourth, then had no son. In 1649 he married her himself. He was over forty, and he was her uncle. Her father asked for a portrait of her, and a copy of this one travelled to Vienna. When the king died in 1665, Mariana governed Spain, because her son was still a child.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "Velázquez builds this picture with only a few colours: black, white and red. Follow the red. It goes from the curtain to the ribbons, the feathers and the table. The dress is very wide and stiff, and the silver bands make it look even wider. The face is different. Velázquez used thick paint in the centre and thin, quick touches at the edges. Before 1700, another painter added a piece of canvas at the top.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "People remembered Mariana as a cheerful girl who loved to laugh. So why does she look so serious? It was partly the rule. Spanish queens had to look formal and calm. But she was also far from home, in a hard marriage. Look at the gold clock behind her. It has the shape of a tower. Experts say that it speaks of her duties as a queen, and of the virtue of prudence.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001191.jpg",
       "width": 1066,
@@ -2827,6 +3161,20 @@
     "minutes": 2,
     "summary": "The little girl of Las Meninas, some years later.",
     "description": "You may have met this girl already. She is the Infanta Margarita, who stands at the centre of Las Meninas. Here she is older. Her silver and pink dress is so wide that it almost fills the canvas. Look at it from close by. The brush moves fast, and the silk becomes spots and lines. Then step back, and it turns into cloth again. The Impressionists admired this light touch. For a long time people believed that this was the last work of Velázquez, and that his pupil Mazo only finished it. Today the museum gives the painting to Mazo. Even the name of the girl was wrong once. Until the nineteenth century, people thought that she was her half-sister, Maria Theresa. Pictures can change their story.",
+    "stories": {
+      "history": {
+        "text": "The Infanta Margarita was the daughter of Philip the Fourth. When she was still a child, the courts of Madrid and Vienna planned a marriage. So portraits of her were sent to Austria, one after another. Several of them are still in Vienna. This one stayed in Spain. She married the emperor Leopold in 1666, about the time of this picture. You can see her at five in Las Meninas.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "For a long time, experts gave the dress to Velázquez and the face to his pupil Mazo. Then they used X-rays and other tests. It seems that the face was painted last. That was a clue, because Velázquez usually painted the face before the rest. So the museum now believes that Mazo painted everything, after his master's death. He copied his style very well. Look at the silk: close up, it is only quick spots and lines.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "This girl had the wrong name until the nineteenth century. People thought that she was Maria Theresa, her older half-sister, who became queen of France. Even the museum's catalogue of 1872 made this mistake. Look at what she carries. In one hand she has some red roses, and in the other a huge, thin handkerchief. The name of the painter has changed too, so this picture has been corrected twice.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001192.jpg",
       "width": 1280,
@@ -2865,6 +3213,20 @@
     "minutes": 2,
     "summary": "One artist paints another at work.",
     "description": "This man is not a noble, but he looks like one. He is Juan Martínez Montañés, a famous sculptor from Seville, and he was sixty-seven years old. In 1635 he came to Madrid to make a head of Philip the Fourth in clay. The clay head was a model for a large bronze statue of the king on horseback. Look at the lower right corner. You can see the head of the king, but only in a few lines. Velázquez never finished it. The face of the sculptor is complete, and his eyes are full of attention. He holds a tool in his hand, ready to shape the clay. Velázquez gave him elegant black clothes. At that time many people saw artists as simple craftsmen, and this portrait does not agree.",
+    "stories": {
+      "history": {
+        "text": "In 1635 the court called Juan Martínez Montañés to Madrid. He was a great sculptor from Seville, and he had an important job. He had to make a head of Philip the Fourth in clay. It was a model for another sculptor, in Florence, who was making a bronze statue of the king. Velázquez knew him well. His teacher, Pacheco, had painted the sculptures of Montañés. The bronze statue is now in Madrid, in the Plaza de Oriente.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "Velázquez wants you to look at two things: the face and the hand that works. Those are the places with the most light. The black clothes are loose and fluid, and the white collar and cuffs stand out against them. In the corner, the king's head is only a few lines on the canvas. It was never finished, so you can see how Velázquez began a picture.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "Not everybody agrees about the name of this man. Some writers think that he is Alonso Cano, another artist who worked in Seville. Most experts prefer Montañés, because the face is similar to other portraits of him. Notice the surprise in the corner. The king is usually the most important person in a picture. Here he is only a sketch, and the man who makes him is complete.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001194.jpg",
       "width": 1280,
@@ -2903,6 +3265,20 @@
     "minutes": 3,
     "summary": "A painting of paintings, made as a gift for a king.",
     "description": "Imagine that you own so many pictures that they cover the walls up to the ceiling. Archduke Leopold Wilhelm did. Here he shows his Italian paintings in Brussels to some friends. David Teniers worked for him, and he painted himself here too, beside the table with the prints. He copied the pictures on a small scale, and many of them can be recognised. A large number are now in Vienna. Teniers had another great idea. He published a book with prints of the collection. It is often called the first illustrated art catalogue. The archduke ordered this painting as a gift for Philip the Fourth of Spain. Perhaps he also wanted to show how splendid his gallery was. Before you leave, find the two small dogs on the floor.",
+    "stories": {
+      "history": {
+        "text": "Archduke Leopold Wilhelm governed from Brussels, and he loved to collect art. He had just bought many Italian paintings from the collection of the Duke of Hamilton. He ordered this view of his gallery as a gift for Philip the Fourth of Spain. It was a generous present, and possibly also a way to show off. When he moved to Austria, he took his collection with him. Many of these pictures are still in Vienna.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "Teniers had to paint dozens of famous pictures inside one picture. He makes each one small, but he keeps its colours and its figures, so experts can still name many of them. The paintings hang in rows up to the ceiling. Through the door in the centre you can see even more. Other works stand on the floor and lean against chairs. They bring the collection close to us, as if we were visitors too.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "The archduke had about thirteen hundred paintings. Teniers chose two hundred and forty-three of the best Italian ones and prepared a book about them. Twelve artists made the prints. It came out in Antwerp in 1659, and many call it the first illustrated art catalogue. By then the archduke was already living in Austria. Look for Teniers near the table, where he is looking at some prints.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001813.jpg",
       "width": 1280,
@@ -2937,6 +3313,20 @@
     "minutes": 3,
     "summary": "For centuries, people gave this woman the wrong name.",
     "description": "A young woman in rich clothes sits at a table. A servant girl offers her a cup. For a long time, people saw a queen here. Some said that she was Artemisia, who drank the ashes of her husband. Others said that she was Sophonisba, who drank poison. In 2009 the museum gave a new answer. She is Judith, the brave woman of the Bible. She went to the camp of the enemy general, Holofernes, and dined with him. Then she cut off his head. How can we know? Look into the darkness on the left, behind the girl. An old servant waits there with a bag. It is for the head. Rembrandt probably used his wife, Saskia, as the model. Look at how the light falls on the pale silk.",
+    "stories": {
+      "history": {
+        "text": "Rembrandt signed this picture in 1634, the same year in which he married Saskia. More than a century later it belonged to an important Spanish collector, the Marquis of Ensenada. King Charles the Third bought it with other works from that collection, and by 1768 it was in the royal palaces. The story it tells is from the Bible. Judith saves her city: she dines with an enemy general, and then she kills him.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "The light falls on one person. It makes her skin pale and her silk and jewels bright. Everything else sinks into the dark. But the painting was not always so dark. We know that the background was lighter once, and there were curtains at the sides, like the inside of a tent. That is an important clue. The heroine, Judith, is in the camp of an enemy general, and not in a palace.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "For a long time nobody was sure who this woman was. Was she a queen who drank the ashes of her husband, or a princess with a cup of poison? In 2009 the museum gave a third answer: Judith, the heroine of the Bible. Look for the old servant in the dark, with a bag. The painting also appears in a Spanish novel by Javier Marías. In it, a museum guard wants to burn the picture with his lighter.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P002132.jpg",
       "width": 1280,
@@ -2975,6 +3365,20 @@
     "minutes": 3,
     "summary": "One bird still stands, and it is the hunter.",
     "description": "On a shelf there is a basket full of dead birds. Above them, a sparrowhawk looks at us with a bright eye. In those days, nobles and kings used birds like this one for the hunt. Clara Peeters painted every surface with great care. Compare the soft feathers, the thin beaks and the smooth shells. Beside them, a pile of white porcelain shines in the dark. Porcelain and rare shells were things that collectors loved. Infrared photographs have shown parts of her first drawing under the paint. We also know that she added the head of one bird later, after she had painted the basket. In 2016 the Prado showed her work in an exhibition. It was the museum's first exhibition about a woman artist.",
+    "stories": {
+      "history": {
+        "text": "Clara Peeters was one of the few women who worked as professional painters in her time. We know little about her life, but her pictures came to Spain early. This one was probably in the royal palace of Madrid by 1666. In 2016 the Prado gave her an exhibition, the first one in its history about a woman artist. In March 2018, only six paintings by women were on show in the museum, and this was one of them.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "The background and the shelf are brown and dark, so the white porcelain and the bright eye of the bird seem to shine. Peeters worked on wood. Infrared photographs show her drawing under the paint, around the shells and the plate and on some of the beaks. They also show a change. One bird puts its head out from under a wing. She added that head when the basket was already finished.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "The hunting bird looks alive, but perhaps it was not. Trained birds had small straps on their legs, and this one has none. So some experts think that Peeters painted a stuffed bird. This is one of the first still lifes about hunting. The other objects are special too. Porcelain and rare shells were things for rich collectors. She probably hoped that one of them would buy the picture.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001619.jpg",
       "width": 1236,
@@ -3013,6 +3417,20 @@
     "minutes": 4,
     "summary": "A whole museum inside one small painting.",
     "description": "How many things can you find? There are paintings, marble busts, globes, flowers and scientific instruments. This room is a feast for the eyes, because the picture is about sight. It belongs to a series about the five senses. Two close friends made it together. Rubens painted the figures. Jan Brueghel painted the room and everything in it. A woman sits on the left, and Cupid shows her a picture. Look at what it shows: Christ gives sight to a blind man. Find also a double portrait of Albert and Isabella, who governed the Spanish Netherlands. The room recalls the splendour of their court. On the right there is another game. A picture of the Virgin has a garland of flowers around it. Is the garland real or painted? Here, of course, everything is paint.",
+    "stories": {
+      "history": {
+        "text": "This painting is one of five, one for each sense. Two friends made them in Antwerp in 1617 and 1618. Perhaps Albert and Isabella, who governed the Spanish Netherlands, ordered them, because there are many signs of them. Later a German prince owned the set and gave it to Ferdinand, the brother of Philip the Fourth. From him it went to the king. Philip hung the five pictures in his reading room in Madrid.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "Two painters shared this panel. Rubens did the woman and the boy with wings, with soft, round bodies. Brueghel did the rest, and the rest is hundreds of things. He had a new idea. Earlier artists showed the senses as ladies. Brueghel was the first to fill the scene with objects that speak about each one. Here they are pictures, busts and scientific instruments. Later Flemish painters often copied his idea.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "Bring your face close, as if you had a magnifying glass. Can you find a portrait of a man and a woman together? They are Albert and Isabella, the rulers of the Spanish Netherlands. Albert appears again, on a horse. Look at the lamp on the ceiling. It has an eagle with two heads, the sign of their family. There are also paintings by Rubens himself, such as a tiger hunt. He is a guest in his own picture.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P001394.jpg",
       "width": 1280,
@@ -3051,6 +3469,20 @@
     "minutes": 3,
     "summary": "Summer, six metres wide, in the middle of a lazy harvest.",
     "description": "It is too hot to work. A group of farm workers rest on and around a great heap of wheat. Some sleep. Some talk. On the left, several men try to make another man drunk, and they laugh at him. The horses wait. Only a few people on the right still work. Goya was about forty when he painted this. It is a cartoon, which means a full-size model for a tapestry. The weavers of the Royal Tapestry Factory worked from pictures like this one. The tapestry was for the dining room of the future Charles the Fourth, in the palace of El Pardo. Other artists showed summer as the goddess Ceres, with a crown of wheat. Goya chose ordinary people. This is the largest cartoon he ever made.",
+    "stories": {
+      "history": {
+        "text": "Goya worked for many years for the Royal Tapestry Factory. He painted large pictures called cartoons, as designs for the weavers. This one was for the dining room of the future Charles the Fourth and his wife, in the palace of El Pardo. After that, people lost sight of it. In 1869 it was found in the basement of the royal palace in Madrid. The next year it came to the Prado.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "This is a picture of heat, and Goya makes it with colour. There are browns, yellows and oranges, and the late sun lights up the wheat. The figures make a large triangle, with its top on the heap. He learned this kind of order from another painter, Mengs. The gestures are the best part, because each person has a life of his own. In 2015 the museum finished cleaning it and took away the old, dark varnish.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "On the left, some men are trying to make another man drunk. He seems to be the fool of the village, from his clothes and the way he sits. It is a funny scene, and a little cruel. Now look at the horses. Some critics complain that they are too small. A little sketch of this picture also survives. It is in another museum in Madrid, the Lázaro Galdiano.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "P000794.jpg",
       "width": 1280,
@@ -3089,6 +3521,20 @@
     "minutes": 2,
     "summary": "A tiny gold mermaid lifts a bowl of stone above her head.",
     "description": "This object is only seventeen and a half centimetres high. Come close. A gold mermaid raises her arms and holds a bowl of polished stone. Rubies and diamonds shine on her body, and enamel covers parts of the gold. What was it for? Possibly for salt. We do not know who made it. Its style is close to the French court art of the sixteenth century. It is part of the Dauphin's Treasure. The Grand Dauphin, Louis, was the heir to the French throne, and he owned many vessels of crystal and fine stone. He died in 1711 and never became king. His son, Philip the Fifth, ruled Spain and received a part of the collection. That is why it is in Madrid today.",
+    "stories": {
+      "history": {
+        "text": "The Grand Dauphin, Louis, was the heir to the French throne, and he collected vessels of crystal and precious stone. He died in 1711 and never became king. His son, Philip the Fifth of Spain, received a hundred and sixty-nine pieces. For years they stayed in their boxes, and nobody put them on show. They are called the Dauphin's Treasure. They came to the Prado in 1839.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "Look at the different materials in one small object. The bowl is cut from hard stone, with natural bands of colour. The mermaid is gold, with rubies and diamonds. Some parts are covered with enamel, and she wears feathers of enamel on her head. The style is close to the school of Fontainebleau, in France. It also reminds experts of a famous gold salt cellar by Cellini, which is now in Vienna.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "In 1918 the museum discovered a terrible thing. One of its own workers had been stealing from this treasure, little by little. Most of the pieces were found again, but eleven were lost, and thirty-five were badly damaged. The director lost his job. There is a happier detail too. Many pieces had their own leather box, made in the shape of the object. So you could tell what was inside without opening it.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "O000001.jpg",
       "width": 1044,
@@ -3127,6 +3573,20 @@
     "minutes": 3,
     "summary": "A young prince in bronze, dressed like a Roman hero.",
     "description": "This is Philip the Second, a few years before he became king. The sculptors are Leone Leoni and his son Pompeo. They dress him like a hero of ancient Rome, with armour, a cloak and open sandals. In one hand he holds a commander's baton. Walk around him slowly. That is the great pleasure of a sculpture. Look at the small figures on his armour, the curls of his beard and the folds of the cloak. The metal looks like cloth, leather and skin. The Leoni family made its name with works for the Habsburgs, the family of Charles the Fifth and Philip. Pompeo moved to Spain in 1556 and stayed at the court until he died. He also worked on the great church of El Escorial.",
+    "stories": {
+      "history": {
+        "text": "Leone Leoni worked for two rulers of the Habsburg family: the emperor Charles the Fifth and his son Philip, who is this young man. Charles liked the sculptor so much that he gave him rooms below his own, in Brussels. He spent hours watching him work. In 1549 he made him a knight. Leone lived in Milan, and his son Pompeo helped him with the great bronzes for Spain.",
+        "priority": 3
+      },
+      "technique": {
+        "text": "This is a portrait in bronze, from head to foot. At that time it was unusual. Almost all the earlier statues of this kind were made for tombs, but Leone Leoni made them of living rulers. He prepared many of his works in wax, a soft material that keeps small details. He was also famous for his medals. Look at the armour from close by. The tiny figures on it could be medals too.",
+        "priority": 3
+      },
+      "curiosities": {
+        "text": "The sculptor had a dark side. Leone Leoni attacked a jeweller who worked for the Pope, and he was condemned to lose his right hand. Powerful friends saved him, and he was sent to the galleys instead. A year later he was free. His son Pompeo is famous for something else. He owned many notebooks by Leonardo da Vinci, and he took them apart and put the pages in a new order.",
+        "priority": 3
+      }
+    },
     "image": {
       "file": "E000272.jpg",
       "width": 1280,
