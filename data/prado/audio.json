@@ -1,0 +1,2256 @@
+[
+  {
+    "ownerType": "room",
+    "ownerId": "71",
+    "interest": "general",
+    "file": "room-71.mp3",
+    "seconds": 37.3
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "64",
+    "interest": "general",
+    "file": "room-64.mp3",
+    "seconds": 37.4
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "75",
+    "interest": "general",
+    "file": "room-75.mp3",
+    "seconds": 38.7
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "49",
+    "interest": "general",
+    "file": "room-49.mp3",
+    "seconds": 37.2
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "61B",
+    "interest": "general",
+    "file": "room-61B.mp3",
+    "seconds": 37.2
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "55B",
+    "interest": "general",
+    "file": "room-55B.mp3",
+    "seconds": 38.1
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "56B",
+    "interest": "general",
+    "file": "room-56B.mp3",
+    "seconds": 38.1
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "55",
+    "interest": "general",
+    "file": "room-55.mp3",
+    "seconds": 37.2
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "56",
+    "interest": "general",
+    "file": "room-56.mp3",
+    "seconds": 38.7
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "58",
+    "interest": "general",
+    "file": "room-58.mp3",
+    "seconds": 38.2
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "62A",
+    "interest": "general",
+    "file": "room-62A.mp3",
+    "seconds": 37.5
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "60A",
+    "interest": "general",
+    "file": "room-60A.mp3",
+    "seconds": 35.7
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "55A",
+    "interest": "general",
+    "file": "room-55A.mp3",
+    "seconds": 37.0
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "56A",
+    "interest": "general",
+    "file": "room-56A.mp3",
+    "seconds": 38.5
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "58A",
+    "interest": "general",
+    "file": "room-58A.mp3",
+    "seconds": 37.7
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "51A",
+    "interest": "general",
+    "file": "room-51A.mp3",
+    "seconds": 38.1
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "38",
+    "interest": "general",
+    "file": "room-38.mp3",
+    "seconds": 34.9
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "42",
+    "interest": "general",
+    "file": "room-42.mp3",
+    "seconds": 35.3
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "23",
+    "interest": "general",
+    "file": "room-23.mp3",
+    "seconds": 35.5
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "6",
+    "interest": "general",
+    "file": "room-6.mp3",
+    "seconds": 36.0
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "3",
+    "interest": "general",
+    "file": "room-3.mp3",
+    "seconds": 37.6
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "2",
+    "interest": "general",
+    "file": "room-2.mp3",
+    "seconds": 34.0
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "32",
+    "interest": "general",
+    "file": "room-32.mp3",
+    "seconds": 36.4
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "29",
+    "interest": "general",
+    "file": "room-29.mp3",
+    "seconds": 36.9
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "26",
+    "interest": "general",
+    "file": "room-26.mp3",
+    "seconds": 37.8
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "25",
+    "interest": "general",
+    "file": "room-25.mp3",
+    "seconds": 36.2
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "24",
+    "interest": "general",
+    "file": "room-24.mp3",
+    "seconds": 37.0
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "16B",
+    "interest": "general",
+    "file": "room-16B.mp3",
+    "seconds": 35.5
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "9B",
+    "interest": "general",
+    "file": "room-9B.mp3",
+    "seconds": 37.0
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "8B",
+    "interest": "general",
+    "file": "room-8B.mp3",
+    "seconds": 37.9
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "16",
+    "interest": "general",
+    "file": "room-16.mp3",
+    "seconds": 39.0
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "9",
+    "interest": "general",
+    "file": "room-9.mp3",
+    "seconds": 36.5
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "8A",
+    "interest": "general",
+    "file": "room-8A.mp3",
+    "seconds": 37.5
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "7A",
+    "interest": "general",
+    "file": "room-7A.mp3",
+    "seconds": 39.3
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "12",
+    "interest": "general",
+    "file": "room-12.mp3",
+    "seconds": 39.1
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "77",
+    "interest": "general",
+    "file": "room-77.mp3",
+    "seconds": 36.0
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "76",
+    "interest": "general",
+    "file": "room-76.mp3",
+    "seconds": 37.7
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "82",
+    "interest": "general",
+    "file": "room-82.mp3",
+    "seconds": 37.3
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "83",
+    "interest": "general",
+    "file": "room-83.mp3",
+    "seconds": 36.6
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "85",
+    "interest": "general",
+    "file": "room-85.mp3",
+    "seconds": 35.7
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "79B",
+    "interest": "general",
+    "file": "room-79B.mp3",
+    "seconds": 35.6
+  },
+  {
+    "ownerType": "room",
+    "ownerId": "cloister",
+    "interest": "general",
+    "file": "room-cloister.mp3",
+    "seconds": 38.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "E000028",
+    "interest": "general",
+    "file": "E000028-general.mp3",
+    "seconds": 48.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "E000028",
+    "interest": "history",
+    "file": "E000028-history.mp3",
+    "seconds": 34.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "E000028",
+    "interest": "technique",
+    "file": "E000028-technique.mp3",
+    "seconds": 32.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "E000028",
+    "interest": "curiosities",
+    "file": "E000028-curiosities.mp3",
+    "seconds": 31.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000749",
+    "interest": "general",
+    "file": "P000749-general.mp3",
+    "seconds": 45.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000749",
+    "interest": "history",
+    "file": "P000749-history.mp3",
+    "seconds": 33.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000749",
+    "interest": "technique",
+    "file": "P000749-technique.mp3",
+    "seconds": 27.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000749",
+    "interest": "curiosities",
+    "file": "P000749-curiosities.mp3",
+    "seconds": 30.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P004348",
+    "interest": "general",
+    "file": "P004348-general.mp3",
+    "seconds": 48.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P004348",
+    "interest": "history",
+    "file": "P004348-history.mp3",
+    "seconds": 35.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P004348",
+    "interest": "technique",
+    "file": "P004348-technique.mp3",
+    "seconds": 33.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P004348",
+    "interest": "curiosities",
+    "file": "P004348-curiosities.mp3",
+    "seconds": 33.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000299",
+    "interest": "general",
+    "file": "P000299-general.mp3",
+    "seconds": 44.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000299",
+    "interest": "history",
+    "file": "P000299-history.mp3",
+    "seconds": 30.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000299",
+    "interest": "technique",
+    "file": "P000299-technique.mp3",
+    "seconds": 25.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000299",
+    "interest": "curiosities",
+    "file": "P000299-curiosities.mp3",
+    "seconds": 27.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P004625",
+    "interest": "general",
+    "file": "P004625-general.mp3",
+    "seconds": 46.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P004625",
+    "interest": "history",
+    "file": "P004625-history.mp3",
+    "seconds": 36.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P004625",
+    "interest": "technique",
+    "file": "P004625-technique.mp3",
+    "seconds": 26.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P004625",
+    "interest": "curiosities",
+    "file": "P004625-curiosities.mp3",
+    "seconds": 32.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002179",
+    "interest": "general",
+    "file": "P002179-general.mp3",
+    "seconds": 44.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002179",
+    "interest": "history",
+    "file": "P002179-history.mp3",
+    "seconds": 31.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002179",
+    "interest": "technique",
+    "file": "P002179-technique.mp3",
+    "seconds": 24.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002179",
+    "interest": "curiosities",
+    "file": "P002179-curiosities.mp3",
+    "seconds": 26.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002177",
+    "interest": "general",
+    "file": "P002177-general.mp3",
+    "seconds": 42.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002177",
+    "interest": "history",
+    "file": "P002177-history.mp3",
+    "seconds": 26.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002177",
+    "interest": "technique",
+    "file": "P002177-technique.mp3",
+    "seconds": 24.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002177",
+    "interest": "curiosities",
+    "file": "P002177-curiosities.mp3",
+    "seconds": 25.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002178",
+    "interest": "general",
+    "file": "P002178-general.mp3",
+    "seconds": 45.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002178",
+    "interest": "history",
+    "file": "P002178-history.mp3",
+    "seconds": 30.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002178",
+    "interest": "technique",
+    "file": "P002178-technique.mp3",
+    "seconds": 26.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002178",
+    "interest": "curiosities",
+    "file": "P002178-curiosities.mp3",
+    "seconds": 26.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000015",
+    "interest": "general",
+    "file": "P000015-general.mp3",
+    "seconds": 45.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000015",
+    "interest": "history",
+    "file": "P000015-history.mp3",
+    "seconds": 27.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000015",
+    "interest": "technique",
+    "file": "P000015-technique.mp3",
+    "seconds": 27.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000015",
+    "interest": "curiosities",
+    "file": "P000015-curiosities.mp3",
+    "seconds": 26.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000248",
+    "interest": "general",
+    "file": "P000248-general.mp3",
+    "seconds": 42.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000248",
+    "interest": "history",
+    "file": "P000248-history.mp3",
+    "seconds": 31.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000248",
+    "interest": "technique",
+    "file": "P000248-technique.mp3",
+    "seconds": 25.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000248",
+    "interest": "curiosities",
+    "file": "P000248-curiosities.mp3",
+    "seconds": 25.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P003092",
+    "interest": "general",
+    "file": "P003092-general.mp3",
+    "seconds": 45.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P003092",
+    "interest": "history",
+    "file": "P003092-history.mp3",
+    "seconds": 33.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P003092",
+    "interest": "technique",
+    "file": "P003092-technique.mp3",
+    "seconds": 31.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P003092",
+    "interest": "curiosities",
+    "file": "P003092-curiosities.mp3",
+    "seconds": 26.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001036",
+    "interest": "general",
+    "file": "P001036-general.mp3",
+    "seconds": 47.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001036",
+    "interest": "history",
+    "file": "P001036-history.mp3",
+    "seconds": 32.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001036",
+    "interest": "technique",
+    "file": "P001036-technique.mp3",
+    "seconds": 25.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001036",
+    "interest": "curiosities",
+    "file": "P001036-curiosities.mp3",
+    "seconds": 31.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001137",
+    "interest": "general",
+    "file": "P001137-general.mp3",
+    "seconds": 46.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001137",
+    "interest": "history",
+    "file": "P001137-history.mp3",
+    "seconds": 33.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001137",
+    "interest": "technique",
+    "file": "P001137-technique.mp3",
+    "seconds": 26.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001137",
+    "interest": "curiosities",
+    "file": "P001137-curiosities.mp3",
+    "seconds": 24.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000415",
+    "interest": "general",
+    "file": "P000415-general.mp3",
+    "seconds": 45.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000415",
+    "interest": "history",
+    "file": "P000415-history.mp3",
+    "seconds": 30.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000415",
+    "interest": "technique",
+    "file": "P000415-technique.mp3",
+    "seconds": 27.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000415",
+    "interest": "curiosities",
+    "file": "P000415-curiosities.mp3",
+    "seconds": 26.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001541",
+    "interest": "general",
+    "file": "P001541-general.mp3",
+    "seconds": 43.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001541",
+    "interest": "history",
+    "file": "P001541-history.mp3",
+    "seconds": 27.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001541",
+    "interest": "technique",
+    "file": "P001541-technique.mp3",
+    "seconds": 25.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001541",
+    "interest": "curiosities",
+    "file": "P001541-curiosities.mp3",
+    "seconds": 25.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002108",
+    "interest": "general",
+    "file": "P002108-general.mp3",
+    "seconds": 43.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002108",
+    "interest": "history",
+    "file": "P002108-history.mp3",
+    "seconds": 25.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002108",
+    "interest": "technique",
+    "file": "P002108-technique.mp3",
+    "seconds": 26.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002108",
+    "interest": "curiosities",
+    "file": "P002108-curiosities.mp3",
+    "seconds": 26.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002825",
+    "interest": "general",
+    "file": "P002825-general.mp3",
+    "seconds": 44.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002825",
+    "interest": "history",
+    "file": "P002825-history.mp3",
+    "seconds": 30.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002825",
+    "interest": "technique",
+    "file": "P002825-technique.mp3",
+    "seconds": 26.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002825",
+    "interest": "curiosities",
+    "file": "P002825-curiosities.mp3",
+    "seconds": 24.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000864",
+    "interest": "general",
+    "file": "P000864-general.mp3",
+    "seconds": 42.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000864",
+    "interest": "history",
+    "file": "P000864-history.mp3",
+    "seconds": 26.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000864",
+    "interest": "technique",
+    "file": "P000864-technique.mp3",
+    "seconds": 25.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000864",
+    "interest": "curiosities",
+    "file": "P000864-curiosities.mp3",
+    "seconds": 21.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P004648",
+    "interest": "general",
+    "file": "P004648-general.mp3",
+    "seconds": 43.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P004648",
+    "interest": "history",
+    "file": "P004648-history.mp3",
+    "seconds": 26.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P004648",
+    "interest": "technique",
+    "file": "P004648-technique.mp3",
+    "seconds": 25.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P004648",
+    "interest": "curiosities",
+    "file": "P004648-curiosities.mp3",
+    "seconds": 25.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001393",
+    "interest": "general",
+    "file": "P001393-general.mp3",
+    "seconds": 47.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001393",
+    "interest": "history",
+    "file": "P001393-history.mp3",
+    "seconds": 31.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001393",
+    "interest": "technique",
+    "file": "P001393-technique.mp3",
+    "seconds": 27.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001393",
+    "interest": "curiosities",
+    "file": "P001393-curiosities.mp3",
+    "seconds": 26.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001616",
+    "interest": "general",
+    "file": "P001616-general.mp3",
+    "seconds": 46.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001616",
+    "interest": "history",
+    "file": "P001616-history.mp3",
+    "seconds": 30.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001616",
+    "interest": "technique",
+    "file": "P001616-technique.mp3",
+    "seconds": 26.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001616",
+    "interest": "curiosities",
+    "file": "P001616-curiosities.mp3",
+    "seconds": 25.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002823",
+    "interest": "general",
+    "file": "P002823-general.mp3",
+    "seconds": 46.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002823",
+    "interest": "history",
+    "file": "P002823-history.mp3",
+    "seconds": 30.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002823",
+    "interest": "technique",
+    "file": "P002823-technique.mp3",
+    "seconds": 26.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002823",
+    "interest": "curiosities",
+    "file": "P002823-curiosities.mp3",
+    "seconds": 30.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001557",
+    "interest": "general",
+    "file": "P001557-general.mp3",
+    "seconds": 45.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001557",
+    "interest": "history",
+    "file": "P001557-history.mp3",
+    "seconds": 34.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001557",
+    "interest": "technique",
+    "file": "P001557-technique.mp3",
+    "seconds": 26.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001557",
+    "interest": "curiosities",
+    "file": "P001557-curiosities.mp3",
+    "seconds": 25.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001323",
+    "interest": "general",
+    "file": "P001323-general.mp3",
+    "seconds": 52.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001323",
+    "interest": "history",
+    "file": "P001323-history.mp3",
+    "seconds": 34.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001323",
+    "interest": "technique",
+    "file": "P001323-technique.mp3",
+    "seconds": 27.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001323",
+    "interest": "curiosities",
+    "file": "P001323-curiosities.mp3",
+    "seconds": 32.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001260",
+    "interest": "general",
+    "file": "P001260-general.mp3",
+    "seconds": 46.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001260",
+    "interest": "history",
+    "file": "P001260-history.mp3",
+    "seconds": 26.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001260",
+    "interest": "technique",
+    "file": "P001260-technique.mp3",
+    "seconds": 26.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001260",
+    "interest": "curiosities",
+    "file": "P001260-curiosities.mp3",
+    "seconds": 24.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000742",
+    "interest": "general",
+    "file": "P000742-general.mp3",
+    "seconds": 42.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000742",
+    "interest": "history",
+    "file": "P000742-history.mp3",
+    "seconds": 31.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000742",
+    "interest": "technique",
+    "file": "P000742-technique.mp3",
+    "seconds": 24.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000742",
+    "interest": "curiosities",
+    "file": "P000742-curiosities.mp3",
+    "seconds": 24.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000418",
+    "interest": "general",
+    "file": "P000418-general.mp3",
+    "seconds": 43.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000418",
+    "interest": "history",
+    "file": "P000418-history.mp3",
+    "seconds": 25.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000418",
+    "interest": "technique",
+    "file": "P000418-technique.mp3",
+    "seconds": 25.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000418",
+    "interest": "curiosities",
+    "file": "P000418-curiosities.mp3",
+    "seconds": 25.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000363",
+    "interest": "general",
+    "file": "P000363-general.mp3",
+    "seconds": 46.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000363",
+    "interest": "history",
+    "file": "P000363-history.mp3",
+    "seconds": 32.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000363",
+    "interest": "technique",
+    "file": "P000363-technique.mp3",
+    "seconds": 27.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000363",
+    "interest": "curiosities",
+    "file": "P000363-curiosities.mp3",
+    "seconds": 26.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000065",
+    "interest": "general",
+    "file": "P000065-general.mp3",
+    "seconds": 44.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000065",
+    "interest": "history",
+    "file": "P000065-history.mp3",
+    "seconds": 24.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000065",
+    "interest": "technique",
+    "file": "P000065-technique.mp3",
+    "seconds": 25.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000065",
+    "interest": "curiosities",
+    "file": "P000065-curiosities.mp3",
+    "seconds": 27.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002313",
+    "interest": "general",
+    "file": "P002313-general.mp3",
+    "seconds": 44.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002313",
+    "interest": "history",
+    "file": "P002313-history.mp3",
+    "seconds": 26.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002313",
+    "interest": "technique",
+    "file": "P002313-technique.mp3",
+    "seconds": 26.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002313",
+    "interest": "curiosities",
+    "file": "P002313-curiosities.mp3",
+    "seconds": 25.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002254",
+    "interest": "general",
+    "file": "P002254-general.mp3",
+    "seconds": 46.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002254",
+    "interest": "history",
+    "file": "P002254-history.mp3",
+    "seconds": 33.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002254",
+    "interest": "technique",
+    "file": "P002254-technique.mp3",
+    "seconds": 26.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002254",
+    "interest": "curiosities",
+    "file": "P002254-curiosities.mp3",
+    "seconds": 25.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000726",
+    "interest": "general",
+    "file": "P000726-general.mp3",
+    "seconds": 45.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000726",
+    "interest": "history",
+    "file": "P000726-history.mp3",
+    "seconds": 26.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000726",
+    "interest": "technique",
+    "file": "P000726-technique.mp3",
+    "seconds": 24.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000726",
+    "interest": "curiosities",
+    "file": "P000726-curiosities.mp3",
+    "seconds": 25.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001670",
+    "interest": "general",
+    "file": "P001670-general.mp3",
+    "seconds": 46.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001670",
+    "interest": "history",
+    "file": "P001670-history.mp3",
+    "seconds": 25.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001670",
+    "interest": "technique",
+    "file": "P001670-technique.mp3",
+    "seconds": 24.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001670",
+    "interest": "curiosities",
+    "file": "P001670-curiosities.mp3",
+    "seconds": 24.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000482",
+    "interest": "general",
+    "file": "P000482-general.mp3",
+    "seconds": 44.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000482",
+    "interest": "history",
+    "file": "P000482-history.mp3",
+    "seconds": 27.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000482",
+    "interest": "technique",
+    "file": "P000482-technique.mp3",
+    "seconds": 28.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000482",
+    "interest": "curiosities",
+    "file": "P000482-curiosities.mp3",
+    "seconds": 25.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P003090",
+    "interest": "general",
+    "file": "P003090-general.mp3",
+    "seconds": 44.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P003090",
+    "interest": "history",
+    "file": "P003090-history.mp3",
+    "seconds": 33.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P003090",
+    "interest": "technique",
+    "file": "P003090-technique.mp3",
+    "seconds": 27.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P003090",
+    "interest": "curiosities",
+    "file": "P003090-curiosities.mp3",
+    "seconds": 26.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000492",
+    "interest": "general",
+    "file": "P000492-general.mp3",
+    "seconds": 48.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000492",
+    "interest": "history",
+    "file": "P000492-history.mp3",
+    "seconds": 25.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000492",
+    "interest": "technique",
+    "file": "P000492-technique.mp3",
+    "seconds": 26.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000492",
+    "interest": "curiosities",
+    "file": "P000492-curiosities.mp3",
+    "seconds": 26.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002824",
+    "interest": "general",
+    "file": "P002824-general.mp3",
+    "seconds": 43.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002824",
+    "interest": "history",
+    "file": "P002824-history.mp3",
+    "seconds": 32.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002824",
+    "interest": "technique",
+    "file": "P002824-technique.mp3",
+    "seconds": 26.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002824",
+    "interest": "curiosities",
+    "file": "P002824-curiosities.mp3",
+    "seconds": 26.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000417",
+    "interest": "general",
+    "file": "P000417-general.mp3",
+    "seconds": 46.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000417",
+    "interest": "history",
+    "file": "P000417-history.mp3",
+    "seconds": 32.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000417",
+    "interest": "technique",
+    "file": "P000417-technique.mp3",
+    "seconds": 25.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000417",
+    "interest": "curiosities",
+    "file": "P000417-curiosities.mp3",
+    "seconds": 25.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000429",
+    "interest": "general",
+    "file": "P000429-general.mp3",
+    "seconds": 42.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000429",
+    "interest": "history",
+    "file": "P000429-history.mp3",
+    "seconds": 27.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000429",
+    "interest": "technique",
+    "file": "P000429-technique.mp3",
+    "seconds": 23.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000429",
+    "interest": "curiosities",
+    "file": "P000429-curiosities.mp3",
+    "seconds": 21.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000430",
+    "interest": "general",
+    "file": "P000430-general.mp3",
+    "seconds": 47.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000430",
+    "interest": "history",
+    "file": "P000430-history.mp3",
+    "seconds": 26.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000430",
+    "interest": "technique",
+    "file": "P000430-technique.mp3",
+    "seconds": 24.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000430",
+    "interest": "curiosities",
+    "file": "P000430-curiosities.mp3",
+    "seconds": 24.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000432",
+    "interest": "general",
+    "file": "P000432-general.mp3",
+    "seconds": 42.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000432",
+    "interest": "history",
+    "file": "P000432-history.mp3",
+    "seconds": 24.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000432",
+    "interest": "technique",
+    "file": "P000432-technique.mp3",
+    "seconds": 24.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000432",
+    "interest": "curiosities",
+    "file": "P000432-curiosities.mp3",
+    "seconds": 23.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001489",
+    "interest": "general",
+    "file": "P001489-general.mp3",
+    "seconds": 47.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001489",
+    "interest": "history",
+    "file": "P001489-history.mp3",
+    "seconds": 30.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001489",
+    "interest": "technique",
+    "file": "P001489-technique.mp3",
+    "seconds": 26.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001489",
+    "interest": "curiosities",
+    "file": "P001489-curiosities.mp3",
+    "seconds": 25.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000809",
+    "interest": "general",
+    "file": "P000809-general.mp3",
+    "seconds": 43.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000809",
+    "interest": "history",
+    "file": "P000809-history.mp3",
+    "seconds": 24.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000809",
+    "interest": "technique",
+    "file": "P000809-technique.mp3",
+    "seconds": 25.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000809",
+    "interest": "curiosities",
+    "file": "P000809-curiosities.mp3",
+    "seconds": 26.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000827",
+    "interest": "general",
+    "file": "P000827-general.mp3",
+    "seconds": 44.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000827",
+    "interest": "history",
+    "file": "P000827-history.mp3",
+    "seconds": 25.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000827",
+    "interest": "technique",
+    "file": "P000827-technique.mp3",
+    "seconds": 26.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000827",
+    "interest": "curiosities",
+    "file": "P000827-curiosities.mp3",
+    "seconds": 23.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002809",
+    "interest": "general",
+    "file": "P002809-general.mp3",
+    "seconds": 48.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002809",
+    "interest": "history",
+    "file": "P002809-history.mp3",
+    "seconds": 33.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002809",
+    "interest": "technique",
+    "file": "P002809-technique.mp3",
+    "seconds": 25.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002809",
+    "interest": "curiosities",
+    "file": "P002809-curiosities.mp3",
+    "seconds": 27.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001118",
+    "interest": "general",
+    "file": "P001118-general.mp3",
+    "seconds": 44.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001118",
+    "interest": "history",
+    "file": "P001118-history.mp3",
+    "seconds": 25.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001118",
+    "interest": "technique",
+    "file": "P001118-technique.mp3",
+    "seconds": 24.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001118",
+    "interest": "curiosities",
+    "file": "P001118-curiosities.mp3",
+    "seconds": 25.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002803",
+    "interest": "general",
+    "file": "P002803-general.mp3",
+    "seconds": 43.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002803",
+    "interest": "history",
+    "file": "P002803-history.mp3",
+    "seconds": 31.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002803",
+    "interest": "technique",
+    "file": "P002803-technique.mp3",
+    "seconds": 24.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002803",
+    "interest": "curiosities",
+    "file": "P002803-curiosities.mp3",
+    "seconds": 25.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000886",
+    "interest": "general",
+    "file": "P000886-general.mp3",
+    "seconds": 45.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000886",
+    "interest": "history",
+    "file": "P000886-history.mp3",
+    "seconds": 26.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000886",
+    "interest": "technique",
+    "file": "P000886-technique.mp3",
+    "seconds": 24.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000886",
+    "interest": "curiosities",
+    "file": "P000886-curiosities.mp3",
+    "seconds": 25.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001174",
+    "interest": "general",
+    "file": "P001174-general.mp3",
+    "seconds": 47.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001174",
+    "interest": "history",
+    "file": "P001174-history.mp3",
+    "seconds": 30.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001174",
+    "interest": "technique",
+    "file": "P001174-technique.mp3",
+    "seconds": 25.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001174",
+    "interest": "curiosities",
+    "file": "P001174-curiosities.mp3",
+    "seconds": 26.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001180",
+    "interest": "general",
+    "file": "P001180-general.mp3",
+    "seconds": 43.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001180",
+    "interest": "history",
+    "file": "P001180-history.mp3",
+    "seconds": 26.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001180",
+    "interest": "technique",
+    "file": "P001180-technique.mp3",
+    "seconds": 25.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001180",
+    "interest": "curiosities",
+    "file": "P001180-curiosities.mp3",
+    "seconds": 23.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001176",
+    "interest": "general",
+    "file": "P001176-general.mp3",
+    "seconds": 44.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001176",
+    "interest": "history",
+    "file": "P001176-history.mp3",
+    "seconds": 24.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001176",
+    "interest": "technique",
+    "file": "P001176-technique.mp3",
+    "seconds": 25.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001176",
+    "interest": "curiosities",
+    "file": "P001176-curiosities.mp3",
+    "seconds": 25.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001177",
+    "interest": "general",
+    "file": "P001177-general.mp3",
+    "seconds": 43.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001177",
+    "interest": "history",
+    "file": "P001177-history.mp3",
+    "seconds": 26.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001177",
+    "interest": "technique",
+    "file": "P001177-technique.mp3",
+    "seconds": 25.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001177",
+    "interest": "curiosities",
+    "file": "P001177-curiosities.mp3",
+    "seconds": 25.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001178",
+    "interest": "general",
+    "file": "P001178-general.mp3",
+    "seconds": 43.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001178",
+    "interest": "history",
+    "file": "P001178-history.mp3",
+    "seconds": 25.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001178",
+    "interest": "technique",
+    "file": "P001178-technique.mp3",
+    "seconds": 26.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001178",
+    "interest": "curiosities",
+    "file": "P001178-curiosities.mp3",
+    "seconds": 24.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001179",
+    "interest": "general",
+    "file": "P001179-general.mp3",
+    "seconds": 42.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001179",
+    "interest": "history",
+    "file": "P001179-history.mp3",
+    "seconds": 27.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001179",
+    "interest": "technique",
+    "file": "P001179-technique.mp3",
+    "seconds": 25.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001179",
+    "interest": "curiosities",
+    "file": "P001179-curiosities.mp3",
+    "seconds": 24.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001181",
+    "interest": "general",
+    "file": "P001181-general.mp3",
+    "seconds": 45.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001181",
+    "interest": "history",
+    "file": "P001181-history.mp3",
+    "seconds": 30.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001181",
+    "interest": "technique",
+    "file": "P001181-technique.mp3",
+    "seconds": 26.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001181",
+    "interest": "curiosities",
+    "file": "P001181-curiosities.mp3",
+    "seconds": 26.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001182",
+    "interest": "general",
+    "file": "P001182-general.mp3",
+    "seconds": 44.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001182",
+    "interest": "history",
+    "file": "P001182-history.mp3",
+    "seconds": 26.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001182",
+    "interest": "technique",
+    "file": "P001182-technique.mp3",
+    "seconds": 27.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001182",
+    "interest": "curiosities",
+    "file": "P001182-curiosities.mp3",
+    "seconds": 25.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001185",
+    "interest": "general",
+    "file": "P001185-general.mp3",
+    "seconds": 47.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001185",
+    "interest": "history",
+    "file": "P001185-history.mp3",
+    "seconds": 25.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001185",
+    "interest": "technique",
+    "file": "P001185-technique.mp3",
+    "seconds": 23.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001185",
+    "interest": "curiosities",
+    "file": "P001185-curiosities.mp3",
+    "seconds": 24.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001186",
+    "interest": "general",
+    "file": "P001186-general.mp3",
+    "seconds": 47.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001186",
+    "interest": "history",
+    "file": "P001186-history.mp3",
+    "seconds": 31.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001186",
+    "interest": "technique",
+    "file": "P001186-technique.mp3",
+    "seconds": 25.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001186",
+    "interest": "curiosities",
+    "file": "P001186-curiosities.mp3",
+    "seconds": 26.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001188",
+    "interest": "general",
+    "file": "P001188-general.mp3",
+    "seconds": 45.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001188",
+    "interest": "history",
+    "file": "P001188-history.mp3",
+    "seconds": 26.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001188",
+    "interest": "technique",
+    "file": "P001188-technique.mp3",
+    "seconds": 25.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001188",
+    "interest": "curiosities",
+    "file": "P001188-curiosities.mp3",
+    "seconds": 26.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001189",
+    "interest": "general",
+    "file": "P001189-general.mp3",
+    "seconds": 44.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001189",
+    "interest": "history",
+    "file": "P001189-history.mp3",
+    "seconds": 26.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001189",
+    "interest": "technique",
+    "file": "P001189-technique.mp3",
+    "seconds": 26.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001189",
+    "interest": "curiosities",
+    "file": "P001189-curiosities.mp3",
+    "seconds": 23.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001191",
+    "interest": "general",
+    "file": "P001191-general.mp3",
+    "seconds": 43.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001191",
+    "interest": "history",
+    "file": "P001191-history.mp3",
+    "seconds": 31.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001191",
+    "interest": "technique",
+    "file": "P001191-technique.mp3",
+    "seconds": 27.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001191",
+    "interest": "curiosities",
+    "file": "P001191-curiosities.mp3",
+    "seconds": 24.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001192",
+    "interest": "general",
+    "file": "P001192-general.mp3",
+    "seconds": 47.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001192",
+    "interest": "history",
+    "file": "P001192-history.mp3",
+    "seconds": 26.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001192",
+    "interest": "technique",
+    "file": "P001192-technique.mp3",
+    "seconds": 32.8
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001192",
+    "interest": "curiosities",
+    "file": "P001192-curiosities.mp3",
+    "seconds": 31.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001194",
+    "interest": "general",
+    "file": "P001194-general.mp3",
+    "seconds": 46.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001194",
+    "interest": "history",
+    "file": "P001194-history.mp3",
+    "seconds": 33.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001194",
+    "interest": "technique",
+    "file": "P001194-technique.mp3",
+    "seconds": 24.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001194",
+    "interest": "curiosities",
+    "file": "P001194-curiosities.mp3",
+    "seconds": 26.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001813",
+    "interest": "general",
+    "file": "P001813-general.mp3",
+    "seconds": 48.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001813",
+    "interest": "history",
+    "file": "P001813-history.mp3",
+    "seconds": 29.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001813",
+    "interest": "technique",
+    "file": "P001813-technique.mp3",
+    "seconds": 27.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001813",
+    "interest": "curiosities",
+    "file": "P001813-curiosities.mp3",
+    "seconds": 30.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002132",
+    "interest": "general",
+    "file": "P002132-general.mp3",
+    "seconds": 44.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002132",
+    "interest": "history",
+    "file": "P002132-history.mp3",
+    "seconds": 30.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002132",
+    "interest": "technique",
+    "file": "P002132-technique.mp3",
+    "seconds": 25.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P002132",
+    "interest": "curiosities",
+    "file": "P002132-curiosities.mp3",
+    "seconds": 26.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001619",
+    "interest": "general",
+    "file": "P001619-general.mp3",
+    "seconds": 47.4
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001619",
+    "interest": "history",
+    "file": "P001619-history.mp3",
+    "seconds": 33.2
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001619",
+    "interest": "technique",
+    "file": "P001619-technique.mp3",
+    "seconds": 25.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001619",
+    "interest": "curiosities",
+    "file": "P001619-curiosities.mp3",
+    "seconds": 26.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001394",
+    "interest": "general",
+    "file": "P001394-general.mp3",
+    "seconds": 49.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001394",
+    "interest": "history",
+    "file": "P001394-history.mp3",
+    "seconds": 31.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001394",
+    "interest": "technique",
+    "file": "P001394-technique.mp3",
+    "seconds": 27.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P001394",
+    "interest": "curiosities",
+    "file": "P001394-curiosities.mp3",
+    "seconds": 26.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000794",
+    "interest": "general",
+    "file": "P000794-general.mp3",
+    "seconds": 45.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000794",
+    "interest": "history",
+    "file": "P000794-history.mp3",
+    "seconds": 26.5
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000794",
+    "interest": "technique",
+    "file": "P000794-technique.mp3",
+    "seconds": 25.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "P000794",
+    "interest": "curiosities",
+    "file": "P000794-curiosities.mp3",
+    "seconds": 24.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "O000001",
+    "interest": "general",
+    "file": "O000001-general.mp3",
+    "seconds": 45.3
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "O000001",
+    "interest": "history",
+    "file": "O000001-history.mp3",
+    "seconds": 26.0
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "O000001",
+    "interest": "technique",
+    "file": "O000001-technique.mp3",
+    "seconds": 26.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "O000001",
+    "interest": "curiosities",
+    "file": "O000001-curiosities.mp3",
+    "seconds": 27.1
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "E000272",
+    "interest": "general",
+    "file": "E000272-general.mp3",
+    "seconds": 44.9
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "E000272",
+    "interest": "history",
+    "file": "E000272-history.mp3",
+    "seconds": 25.6
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "E000272",
+    "interest": "technique",
+    "file": "E000272-technique.mp3",
+    "seconds": 25.7
+  },
+  {
+    "ownerType": "artwork",
+    "ownerId": "E000272",
+    "interest": "curiosities",
+    "file": "E000272-curiosities.mp3",
+    "seconds": 25.1
+  }
+]
