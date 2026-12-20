@@ -17,7 +17,7 @@ type State =
 const READ_EVERY_MS = 250
 
 /** The camera inside the guide, for the QR codes of the rooms. The number of a room works without it. */
-export function Scanner({ guide, onClose }: { guide: Guide; onClose: () => void }) {
+export function Scanner({ museumId, guide, onClose }: { museumId: string; guide?: Guide; onClose: () => void }) {
   const navigate = useNavigate()
   const video = useRef<HTMLVideoElement>(null)
   const [state, setState] = useState<State>({ kind: 'starting' })
@@ -103,7 +103,7 @@ export function Scanner({ guide, onClose }: { guide: Guide; onClose: () => void 
           )}
           <RoomNumber guide={guide} onOpen={(roomId) => {
             close()
-            const path = `/${guide.museum.id}/room/${roomId}`
+            const path = `/${museumId}/room/${roomId}`
             arrivedAt(path)
             void navigate(path)
           }} />
@@ -113,11 +113,12 @@ export function Scanner({ guide, onClose }: { guide: Guide; onClose: () => void 
   )
 }
 
-function RoomNumber({ guide, onOpen }: { guide: Guide; onOpen: (roomId: string) => void }) {
+function RoomNumber({ guide, onOpen }: { guide?: Guide; onOpen: (roomId: string) => void }) {
   const [problem, setProblem] = useState<string>()
   const submit = (event: FormEvent<HTMLFormElement>) => {
     event.preventDefault()
     const wanted = new FormData(event.currentTarget).get('room')?.toString().trim().toLowerCase() ?? ''
+    if (!guide) return setProblem('The guide is still opening. Try again in a moment.')
     const room = guide.museum.rooms.find(({ number, id }) => number.toLowerCase() === wanted || id.toLowerCase() === wanted)
     if (room) onOpen(room.id)
     else setProblem(wanted ? `There is no room ${wanted.toUpperCase()} in the guide.` : 'Write the number of the room.')
