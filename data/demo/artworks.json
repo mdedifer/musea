@@ -27,7 +27,21 @@
         "label": "Fictional",
         "url": "https://example.com"
       }
-    ]
+    ],
+    "stories": {
+      "history": {
+        "text": "A fictional history text.",
+        "priority": 1
+      },
+      "technique": {
+        "text": "A fictional technique text.",
+        "priority": 2
+      },
+      "curiosities": {
+        "text": "A fictional curiosities text.",
+        "priority": 3
+      }
+    }
   },
   {
     "id": "DEMO-2",
