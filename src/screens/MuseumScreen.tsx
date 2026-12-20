@@ -26,7 +26,7 @@ export function MuseumScreen() {
   )
   useScreen(museum.name)
 
-  // An address such as /prado#plan, opened from outside. The browser looks for the plan before the museum
+  // An address such as /<museum>#plan, opened from outside. The browser looks for the plan before the museum
   // has loaded, and the router keeps the scroll of later visits, so only the first screen goes there.
   const { hash, key } = useLocation()
   useEffect(() => {
