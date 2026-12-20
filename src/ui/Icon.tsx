@@ -16,6 +16,8 @@ const paths = {
   door: 'M7 20V4h10v16M4 20h16M14 12v.6',
   stairs: 'M4 19h4v-4h4v-4h4V7h4',
   lift: 'M6 4h12v16H6zM9.500 10.500 12 8l2.500 2.500M9.500 13.500 12 16l2.500-2.500',
+  qr: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2.500v2.500H14zM17.500 17.500H20V20h-2.500zM14 20h1M20 14h-1',
+  map: 'M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2ZM9 4v14M15 6v14',
 } as const
 
 export type IconName = keyof typeof paths

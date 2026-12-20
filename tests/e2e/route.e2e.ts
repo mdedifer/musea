@@ -41,7 +41,7 @@ test.describe('route', () => {
     const end = page.getByRole('dialog', { name: 'Your route is complete' })
     await expect(end).toContainText('You reached every stop')
     await end.getByRole('button', { name: 'Choose another route' }).click()
-    await expect(page.locator('.welcome-actions').getByRole('button', { name: 'Start my route' })).toBeVisible()
+    await expect(page.getByRole('heading', { level: 1, name: 'How much time do you have?' })).toBeVisible()
 
     const origin = new URL(baseURL!).origin
     expect(requests.filter(({ url }) => new URL(url).origin !== origin)).toEqual([])
@@ -87,12 +87,13 @@ test.describe('route', () => {
 
     await bar(page).getByRole('button', { name: /End/ }).click()
     await ask.getByRole('button', { name: 'Choose another route' }).click()
-    await expect(page).toHaveURL(/\/prado$/)
-    await expect(page.locator('.welcome-actions').getByRole('button', { name: 'Start my route' })).toBeVisible()
+    await expect(page).toHaveURL(/\/prado\?tour=time$/)
     const saved = await page.evaluate(() => JSON.parse(localStorage.getItem('musea:visit:prado')!))
     expect(saved.currentRoomId).toBe(first)
     expect(saved.plan).toBeFalsy()
     // The next route starts from the room where the visitor is.
+    await page.getByRole('button', { name: '60 min' }).click()
+    await page.getByRole('button', { name: /^Highlights/ }).click()
     await expect(page.locator('.start-room select')).toHaveValue(first)
   })
 })

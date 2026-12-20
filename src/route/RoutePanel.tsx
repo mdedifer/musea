@@ -4,35 +4,8 @@ import { Icon } from '../ui/Icon.tsx'
 import { count, doorName, minutesText, roomTitle } from '../ui/roomText.ts'
 import { roomStateOf, type Progress, type Visit } from '../visit/visit.ts'
 import { ProgressLine } from '../visit/VisitBar.tsx'
-import { interestNames, type Interest } from '../interest/interest.ts'
+import { interestNames } from '../interest/interest.ts'
 import type { Route } from './planRoute.ts'
-
-interface PreviewProps {
-  guide: Guide
-  minutes: number
-  interest: Interest
-  route: Route
-  onStart: () => void
-}
-
-/** The route of the choices in the welcome, stop by stop, before it starts. */
-export function RoutePreview({ guide, minutes, interest, route, onStart }: PreviewProps) {
-  if (route.stops.length === 0) return null
-  return (
-    <section className="route">
-      <h2>
-        {minutes} minutes: {interestNames[interest]}
-      </h2>
-      <p>
-        <RouteSummary route={route} />
-      </p>
-      <StopList guide={guide} route={route} />
-      <button type="button" className="button button-main button-wide" onClick={onStart}>
-        Start my route
-      </button>
-    </section>
-  )
-}
 
 interface ActiveProps {
   guide: Guide
@@ -59,16 +32,6 @@ export function ActiveRoute({ guide, visit, route, progress, onEnd }: ActiveProp
         End this route
       </button>
     </section>
-  )
-}
-
-function RouteSummary({ route }: { route: Route }) {
-  const artworks = route.stops.reduce((sum, stop) => sum + stop.artworkIds.length, 0)
-  return (
-    <>
-      {count(route.stops.length, 'stop')} and {count(artworks, 'artwork')}. About {minutesText(route.lookMinutes)} to look and{' '}
-      {minutesText(route.walkMinutes)} to walk. The route ends at the last stop, so keep some time for the way out.
-    </>
   )
 }
 
