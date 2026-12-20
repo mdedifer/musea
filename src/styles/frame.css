@@ -112,6 +112,16 @@
   color: inherit;
 }
 
+/* On a narrow phone the name of the room needs the space of the arrow and of the margins. */
+@media (max-width: 23.74rem) {
+  a.visit-next .icon {
+    display: none;
+  }
+  .visit-bar :is(.visit-here, .visit-next) {
+    padding-inline: 0.75rem;
+  }
+}
+
 /* The way out of a route is never out of sight. */
 .visit-bar .visit-end {
   display: grid;
