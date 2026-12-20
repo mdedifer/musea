@@ -1,0 +1,92 @@
+[
+  {
+    "id": "P001174",
+    "roomId": "12",
+    "artistId": "diego-velazquez",
+    "title": "Las Meninas",
+    "originalTitle": "Las meninas",
+    "kind": "painting",
+    "date": "1656",
+    "medium": "Oil on canvas",
+    "dimensions": "318 × 276 cm",
+    "priority": 1,
+    "minutes": 5,
+    "summary": "A royal portrait that turns the viewer into part of the scene.",
+    "description": "The Infanta Margarita stands at the centre with her maids of honour. Velázquez paints himself at work on the left, and the king and queen appear in the mirror at the back. They stand where you stand now.",
+    "image": {
+      "file": "P001174.jpg",
+      "width": 1280,
+      "height": 1473,
+      "alt": "The Infanta Margarita with her maids of honour in a large room, with Velázquez at his easel",
+      "credit": "Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q208758"
+      }
+    ]
+  },
+  {
+    "id": "P001670",
+    "roomId": "29",
+    "artistId": "peter-paul-rubens",
+    "title": "The Three Graces",
+    "originalTitle": "Las tres Gracias",
+    "kind": "painting",
+    "date": "c. 1630-1635",
+    "medium": "Oil on panel",
+    "dimensions": "220.5 × 182 cm",
+    "priority": 1,
+    "minutes": 5,
+    "summary": "Three goddesses joined in a slow dance.",
+    "description": "Rubens shows the three Graces of classical myth as a circle of arms and glances in front of an open landscape.",
+    "image": {
+      "file": "P001670.jpg",
+      "width": 1280,
+      "height": 1560,
+      "alt": "Three nude women stand in a circle and hold each other, with a landscape behind them",
+      "credit": "Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Three_Graces%2C_by_Peter_Paul_Rubens%2C_from_Prado_in_Google_Earth.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q2268524"
+      }
+    ]
+  },
+  {
+    "id": "P002823",
+    "roomId": "56A",
+    "artistId": "hieronymus-bosch",
+    "title": "The Garden of Earthly Delights",
+    "originalTitle": "Tríptico del jardín de las delicias",
+    "kind": "painting",
+    "date": "1490-1500",
+    "medium": "Oil on oak panel",
+    "dimensions": "205.5 × 384.9 cm",
+    "priority": 1,
+    "minutes": 5,
+    "summary": "A triptych that goes from paradise to hell.",
+    "description": "Three panels show Eden on the left, a garden of pleasures in the centre and hell on the right. Dozens of small scenes reward a slow look.",
+    "image": {
+      "file": "P002823.jpg",
+      "width": 1280,
+      "height": 722,
+      "alt": "Triptych with paradise, a garden full of nude figures and giant fruit, and a dark hell",
+      "credit": "Wikimedia Commons",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Garden_of_Earthly_Delights_by_Bosch_High_Resolution_2.jpg"
+    },
+    "sources": [
+      {
+        "label": "Wikidata",
+        "url": "https://www.wikidata.org/wiki/Q321303"
+      }
+    ]
+  }
+]

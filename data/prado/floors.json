@@ -1,0 +1,12 @@
+[
+  {
+    "id": "0",
+    "level": 0,
+    "name": "Ground floor"
+  },
+  {
+    "id": "1",
+    "level": 1,
+    "name": "First floor"
+  }
+]

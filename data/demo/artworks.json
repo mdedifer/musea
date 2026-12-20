@@ -1,0 +1,62 @@
+[
+  {
+    "id": "DEMO-1",
+    "roomId": "1",
+    "artistId": "nobody",
+    "title": "Demo artwork 1",
+    "originalTitle": "Obra de prueba 1",
+    "kind": "painting",
+    "date": "2026",
+    "medium": "",
+    "dimensions": "",
+    "priority": 1,
+    "minutes": 2,
+    "summary": "A fictional artwork.",
+    "description": "A fictional artwork for the tests.",
+    "image": {
+      "file": "demo.svg",
+      "width": 400,
+      "height": 300,
+      "alt": "Grey rectangle",
+      "credit": "Musea",
+      "license": "CC0",
+      "sourceUrl": "https://example.com"
+    },
+    "sources": [
+      {
+        "label": "Fictional",
+        "url": "https://example.com"
+      }
+    ]
+  },
+  {
+    "id": "DEMO-2",
+    "roomId": "2",
+    "artistId": "nobody",
+    "title": "Demo artwork 2",
+    "originalTitle": "Obra de prueba 2",
+    "kind": "painting",
+    "date": "2026",
+    "medium": "",
+    "dimensions": "",
+    "priority": 2,
+    "minutes": 2,
+    "summary": "A fictional artwork.",
+    "description": "A fictional artwork for the tests.",
+    "image": {
+      "file": "demo.svg",
+      "width": 400,
+      "height": 300,
+      "alt": "Grey rectangle",
+      "credit": "Musea",
+      "license": "CC0",
+      "sourceUrl": "https://example.com"
+    },
+    "sources": [
+      {
+        "label": "Fictional",
+        "url": "https://example.com"
+      }
+    ]
+  }
+]

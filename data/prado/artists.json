@@ -1,0 +1,20 @@
+[
+  {
+    "id": "diego-velazquez",
+    "name": "Diego Velázquez",
+    "born": 1599,
+    "died": 1660
+  },
+  {
+    "id": "peter-paul-rubens",
+    "name": "Peter Paul Rubens",
+    "born": 1577,
+    "died": 1640
+  },
+  {
+    "id": "hieronymus-bosch",
+    "name": "Hieronymus Bosch",
+    "born": null,
+    "died": 1516
+  }
+]

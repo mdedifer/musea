@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.cache/
+.vercel/
+.trabajo/
+test-results/
+playwright-report/
+.env*
+public/museums/*/museum.json
+public/museums/index.json

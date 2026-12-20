@@ -1,0 +1,11 @@
+{
+  "id": "demo",
+  "name": "Demo Museum",
+  "city": "Nowhere",
+  "country": "Nowhere",
+  "status": "hidden",
+  "tagline": "A fictional museum for the tests.",
+  "accentColor": "#3366cc",
+  "entranceRoomId": "1",
+  "planNotice": "Fictional plan."
+}

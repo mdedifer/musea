@@ -1,0 +1,56 @@
+[
+  {
+    "id": "1",
+    "floorId": "0",
+    "number": "1",
+    "kind": "gallery",
+    "title": "Demo room 1",
+    "intro": "A fictional room.",
+    "polygon": [
+      [
+        0,
+        0
+      ],
+      [
+        10,
+        0
+      ],
+      [
+        10,
+        8
+      ],
+      [
+        0,
+        8
+      ]
+    ],
+    "sources": []
+  },
+  {
+    "id": "2",
+    "floorId": "0",
+    "number": "2",
+    "kind": "gallery",
+    "title": "Demo room 2",
+    "intro": "A fictional room.",
+    "polygon": [
+      [
+        10,
+        0
+      ],
+      [
+        20,
+        0
+      ],
+      [
+        20,
+        8
+      ],
+      [
+        10,
+        8
+      ]
+    ],
+    "sources": []
+  }
+]

@@ -1,0 +1,35 @@
+# Musea
+
+Museum guides in the browser. The visitor opens a link or scans a QR code, follows a route on a 3D plan and gets the story of each room and artwork. No installation, no account.
+
+The software works with any museum. The first one is the Museo del Prado in Madrid. Musea is a student project and is not affiliated with the museum.
+
+## Start
+
+Node 24 or later.
+
+    npm install
+    npm run dev
+
+## How it works
+
+1. `data/<museum>/*.json` holds one museum package: floors, rooms, connections, artists and artworks.
+2. `npm run catalog` loads the packages into SQLite, checks them and exports `public/museums/`.
+3. The app reads that JSON through `CatalogRepository` (`src/catalog/repository.ts`).
+
+To add a museum, add its data folder and its images in `public/museums/<museum>/images/`. The code does not change: `data/demo` is a fictional museum that proves it in the tests.
+
+## URLs
+
+These URLs are printed in QR codes. Do not change them.
+
+| URL | Screen |
+|---|---|
+| `/` | Museums |
+| `/:museum` | Museum: plan and route |
+| `/:museum/room/:roomId` | Room, e.g. `/prado/room/12` |
+| `/:museum/work/:artworkId` | Artwork, e.g. `/prado/work/P001174` |
+
+## Images
+
+Each artwork stores the source and the licence of its image in `artworks.json`.

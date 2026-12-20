@@ -1,0 +1,11 @@
+{
+  "id": "prado",
+  "name": "Museo del Prado",
+  "city": "Madrid",
+  "country": "Spain",
+  "status": "available",
+  "tagline": "Five centuries of European painting in the heart of Madrid.",
+  "accentColor": "#b3261e",
+  "entranceRoomId": "12",
+  "planNotice": "Schematic plan, based on the museum leaflet of January 2023. Some rooms may have changed. Musea is a student project and is not affiliated with the museum."
+}

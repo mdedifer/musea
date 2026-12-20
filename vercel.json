@@ -1,0 +1,3 @@
+{
+  "rewrites": [{ "source": "/((?!museums/|assets/).*)", "destination": "/index.html" }]
+}
