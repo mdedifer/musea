@@ -27,20 +27,21 @@ export interface PlacedLabel {
 
 /** The space around a label that is already on the screen. */
 const GAP = 2
-/** A new label needs more: when the plan turns, it does not come and go at every step. */
+/** While the visitor turns the plan, a new label needs more: it does not come and go at every step. */
 const NEW_GAP = 10
 
 /**
  * Chooses the labels that fit without touching, the most important first.
  * The words of every label go before any picture: a visitor needs the number of a room more than its artwork.
- * A label that is on the screen keeps its place while it fits. The first time, there are none on the screen.
+ * A label that is on the screen keeps its place while it fits. At rest, a new label needs no more space than the others,
+ * so the plan shows the same labels after a move as without it.
  */
-export function placeLabels(labels: Label[], isFirst = false): PlacedLabel[] {
+export function placeLabels(labels: Label[], isTurning = false): PlacedLabel[] {
   const placed: LabelBox[] = []
   const place = (boxes: LabelBox[], kept: number | undefined, fits = (_: LabelBox) => true, own?: LabelBox) => {
     const order = boxes.map((_, index) => index)
     if (kept !== undefined && kept < boxes.length) order.unshift(...order.splice(kept, 1))
-    const gap = kept === undefined && !isFirst ? NEW_GAP : GAP
+    const gap = kept === undefined && isTurning ? NEW_GAP : GAP
     const index = order.find((candidate) => fits(boxes[candidate]) && placed.every((other) => other === own || !touches(boxes[candidate], other, gap)))
     if (index !== undefined) placed.push(boxes[index])
     return index

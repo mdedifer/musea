@@ -130,7 +130,7 @@ export function useLabelLayout(scene: PlanScene, container: RefObject<HTMLDivEle
   useEffect(() => () => clearTimeout(later.current), [])
 
   return useCallback(
-    (camera: PerspectiveCamera, screen: { width: number; height: number }, invalidate: () => void) => {
+    (camera: PerspectiveCamera, screen: { width: number; height: number }, invalidate: () => void, isTurning: boolean) => {
       const root = container.current
       if (!root) return
       camera.updateMatrixWorld()
@@ -209,9 +209,7 @@ export function useLabelLayout(scene: PlanScene, container: RefObject<HTMLDivEle
         const element = elements.get(item.key)
         return element ? [{ element, item, label: labelOf(item, element) }] : []
       })
-      // The first time, every label is new, and none needs the larger space.
-      const isFirst = memory.size === 0
-      placeLabels(labels.map(({ label }) => label), isFirst).forEach((placed, index) => {
+      placeLabels(labels.map(({ label }) => label), isTurning).forEach((placed, index) => {
         const { element, item } = labels[index]
         memory.set(item.key, { chosen: placed.chosen })
         show(element, placed)
