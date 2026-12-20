@@ -44,10 +44,16 @@ export interface Progress {
   next: { stop: RouteStop; walkMinutes: number; path: string[] } | undefined
 }
 
-/** The next stop is the first one ahead. Stops that the visitor jumped over come at the end. */
+/**
+ * The next stop is the first one ahead of the last stop that the visitor reached, also when they are now
+ * in a room between two stops. Stops that the visitor jumped over come at the end.
+ */
 export function progressOf(route: Route, visit: Visit, graph: WalkingGraph): Progress {
   const isReached = ({ roomId }: RouteStop) => roomId === visit.currentRoomId || visit.visitedRoomIds.includes(roomId)
-  const position = route.stops.findIndex((stop) => stop.roomId === visit.currentRoomId)
+  // The visited rooms are in the order of the visit.
+  const walked = [...visit.visitedRoomIds, visit.currentRoomId]
+  const lastStopId = walked.findLast((roomId) => route.stops.some((stop) => stop.roomId === roomId))
+  const position = route.stops.findIndex((stop) => stop.roomId === lastStopId)
   const pending = route.stops.filter((stop) => !isReached(stop))
   const stop = pending.find((candidate) => route.stops.indexOf(candidate) > position) ?? pending[0]
   const leg = stop && graph.leg(visit.currentRoomId ?? route.startRoomId, stop.roomId)

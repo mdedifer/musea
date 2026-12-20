@@ -7,8 +7,8 @@ import { VisitStore } from '../src/visit/visitStore.ts'
 
 const square = (id: string, x: number) => ({ id, polygon: [[x, 0], [x + 10, 0], [x + 10, 10], [x, 10]] })
 const graph = new WalkingGraph({
-  rooms: ['a', 'b', 'c', 'd'].map((id, index) => square(id, index * 10)),
-  connections: [['a', 'b'], ['b', 'c'], ['c', 'd']].map(([from, to]) => ({ from, to, kind: 'door' })),
+  rooms: ['a', 'b', 'c', 'd', 'e'].map((id, index) => square(id, index * 10)),
+  connections: [['a', 'b'], ['b', 'c'], ['c', 'd'], ['d', 'e']].map(([from, to]) => ({ from, to, kind: 'door' })),
 } as unknown as Museum)
 const stop = (roomId: string) => ({ roomId, artworkIds: [], lookMinutes: 1, walkMinutes: 1, path: [] })
 const route: Route = { startRoomId: 'a', stops: [stop('b'), stop('c'), stop('d')], lookMinutes: 3, walkMinutes: 3 }
@@ -45,6 +45,11 @@ describe('visit', () => {
   it('a stop that the visitor jumped over comes after the ones ahead', () => {
     expect(progressOf(route, visitOf('c', 'a'), graph).next?.stop.roomId).toBe('d')
     expect(progressOf(route, visitOf('d', 'a', 'c'), graph).next?.stop.roomId).toBe('b')
+  })
+
+  it('a room between two stops does not send the visitor back', () => {
+    const longer = { ...route, stops: [stop('b'), stop('c'), stop('e')] }
+    expect(progressOf(longer, visitOf('d', 'a', 'c'), graph).next?.stop.roomId).toBe('e')
   })
 
   it('there is no next stop at the end', () => {
