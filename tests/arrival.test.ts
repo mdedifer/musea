@@ -28,6 +28,15 @@ describe('arrival from a QR code', () => {
     expect((await open('/demo'))('/demo/room/1')).toBe(false)
   })
 
+  it('counts a room reached with the scanner of the guide, once', async () => {
+    const takeArrival = await open('/demo')
+    const { arrivedAt } = await import('../src/visit/arrival.ts')
+    arrivedAt('/demo/room/1?from=qr#top')
+    expect(takeArrival('/demo/room/2')).toBe(false)
+    expect(takeArrival('/demo/room/1')).toBe(true)
+    expect(takeArrival('/demo/room/1')).toBe(false)
+  })
+
   it.each(['reload', 'back_forward'] as const)('does not count a %s', async (type) => {
     expect((await open('/demo/room/1', type))('/demo/room/1')).toBe(false)
   })

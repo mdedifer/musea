@@ -51,7 +51,20 @@ test.describe('route', () => {
     expect(await context.cookies()).toEqual([])
   })
 
-  test('the plan and the list show the current room, the next stop and the progress, also after a reload', async ({ page }) => {
+  test('a room opened with the scanner of the guide is where the visitor is, as with the camera of the phone', async ({ page }) => {
+    await startRoute(page, 30)
+    expect(await progressOf(page)).toEqual({ reached: 0, total: 4 })
+    await page.getByRole('button', { name: 'Scan a QR code' }).click()
+    const scanner = page.getByRole('dialog', { name: 'Scan a QR code' })
+    await scanner.getByLabel('Number of the room').fill('56A')
+    await scanner.getByRole('button', { name: 'Open' }).click()
+    await expect(page).toHaveURL(/\/prado\/room\/56A$/i)
+    await expect(page.locator('.room-guide').getByRole('status')).toHaveText(/You are here/)
+    expect(await progressOf(page)).toEqual({ reached: 1, total: 4 })
+    await expect(bar(page).locator('a.visit-next')).toHaveAttribute('href', '/prado/room/58')
+  })
+
+    test('the plan and the list show the current room, the next stop and the progress, also after a reload', async ({ page }) => {
     await startRoute(page, 60)
     const first = await nextStop(page)
     await page.goto('/prado')
