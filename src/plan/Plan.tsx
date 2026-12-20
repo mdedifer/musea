@@ -21,9 +21,11 @@ interface Props {
   /** The active route, or the one that the visitor is choosing. */
   route: Route | undefined
   progress: Progress | undefined
+  /** The 3D code is heavy, so it lets the picture of the welcome go first. */
+  isWaiting: boolean
 }
 
-export function Plan({ guide, floorId, onFloorChange, visit, route, progress }: Props) {
+export function Plan({ guide, floorId, onFloorChange, visit, route, progress, isWaiting }: Props) {
   const { museum } = guide
   const navigate = useNavigate()
   const catalog = useCatalog()
@@ -39,7 +41,7 @@ export function Plan({ guide, floorId, onFloorChange, visit, route, progress }: 
   return (
     <section className="plan" id="plan" aria-label="Plan">
       <div className="plan-view">
-        {shows3D ? (
+        {shows3D && !isWaiting ? (
           <SceneBoundary fallback={flat} onFail={() => setFailed(true)}>
             <Suspense fallback={flat}>
               <Plan3D

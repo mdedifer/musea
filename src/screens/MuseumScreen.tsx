@@ -21,6 +21,7 @@ export function MuseumScreen() {
     () => planRoute(museum, startRoomId, minutes, interest, guide.graph),
     [museum, guide, startRoomId, minutes, interest],
   )
+  const [hasCover, setHasCover] = useState(false)
   useScreen(museum.name)
 
   // The button that starts or ends the route goes away with its part of the screen, so the title takes the focus.
@@ -54,6 +55,7 @@ export function MuseumScreen() {
           onInterest={like}
           onStartRoom={setStartRoomId}
           onStart={begin}
+          onCover={() => setHasCover(true)}
         />
       )}
       <div className="museum-main">
@@ -63,7 +65,15 @@ export function MuseumScreen() {
             {museum.name}
           </h1>
         )}
-        <Plan guide={guide} floorId={floorId} onFloorChange={setFloorId} visit={visit} route={route ?? preview} progress={progress} />
+        <Plan
+          guide={guide}
+          floorId={floorId}
+          onFloorChange={setFloorId}
+          visit={visit}
+          route={route ?? preview}
+          progress={progress}
+          isWaiting={!route && !hasCover}
+        />
         {route && progress ? (
           <ActiveRoute guide={guide} visit={visit} route={route} progress={progress} onEnd={finish} />
         ) : (
