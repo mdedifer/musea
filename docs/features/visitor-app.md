@@ -76,7 +76,7 @@ Assumptions, not measurements: 50 metres per minute, and 1 minute more for stair
 
 ## Audio
 
-- A text with a recording in `museum.audio` plays its file from `public/museums/<museum>/audio/`. The text of a room has one recording for all the interests.
+- A text with a recording in `museum.audio` plays its file from `public/museums/<museum>/audio/`. The text of a room has one recording for all the interests. The recordings of the Prado come from `scripts/prado/record_audio.py`: run it again after changing a text, and it records only what changed.
 - Without a recording, or when it does not load, the voice of the browser reads the text.
 - It uses only English voices that are on the device. An online voice would send the text to a third party and need a connection.
 - Without such a voice there is no button. The text is always on the screen.
