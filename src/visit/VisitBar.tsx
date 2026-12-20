@@ -39,7 +39,7 @@ export function VisitBar({ guide, visit, progress, onEnter, onEnd }: Props) {
         {step?.kind === 'go' && (
           <Link className="visit-next" to={`/${museum.id}/room/${step.roomId}`}>
             <span>
-              <small>Next stop</small>
+              <small>Next: {guide.artwork(step.artworkId)?.title ?? 'stop'}</small>
               <b>
                 <span>{doorName(guide.room(step.roomId)!)}</span> · {minutesText(step.walkMinutes)}
               </b>

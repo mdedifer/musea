@@ -184,6 +184,16 @@ a {
   color: var(--wall-deep);
 }
 
+.button-quiet {
+  min-height: 3rem;
+  padding: 0.5rem 0;
+  border: 0;
+  background: none;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
 .button-wide {
   width: 100%;
 }

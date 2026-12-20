@@ -74,13 +74,13 @@ export function progressOf(route: Route, visit: Visit, graph: WalkingGraph): Pro
 }
 
 /** The one thing to do next on a route. It depends on the room on the screen: to go there, or to say "I am here". */
-export type Step = { kind: 'go' | 'arrive'; roomId: string; walkMinutes: number } | { kind: 'done' }
+export type Step = { kind: 'go' | 'arrive'; roomId: string; artworkId: string | undefined; walkMinutes: number } | { kind: 'done' }
 
 export function stepOf(progress: Progress | undefined, seenRoomId: string | undefined): Step | undefined {
   if (!progress || progress.total === 0) return undefined
   if (!progress.next) return { kind: 'done' }
-  const { stop: { roomId }, walkMinutes } = progress.next
-  return { kind: seenRoomId === roomId ? 'arrive' : 'go', roomId, walkMinutes }
+  const { stop: { roomId, artworkIds }, walkMinutes } = progress.next
+  return { kind: seenRoomId === roomId ? 'arrive' : 'go', roomId, artworkId: artworkIds[0], walkMinutes }
 }
 
 export type RoomState = 'current' | 'next' | 'visited' | 'open'

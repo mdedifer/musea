@@ -112,13 +112,16 @@
   color: inherit;
 }
 
-/* On a narrow phone the name of the room needs the space of the arrow and of the margins. */
+/* On a phone the name of the room needs the space of the margins, and on a narrow one also of the arrow. */
+@media (max-width: 26.24rem) {
+  .visit-bar :is(.visit-here, .visit-next) {
+    padding-inline: 0.75rem;
+  }
+}
+
 @media (max-width: 23.74rem) {
   a.visit-next .icon {
     display: none;
-  }
-  .visit-bar :is(.visit-here, .visit-next) {
-    padding-inline: 0.75rem;
   }
 }
 
@@ -133,6 +136,12 @@
   padding: 0.25rem 0.5rem;
   background: none;
   font-size: 0.8125rem;
+}
+
+.visit-next small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
 }
 
 .visit-next b {

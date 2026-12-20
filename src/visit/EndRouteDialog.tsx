@@ -33,21 +33,23 @@ export function EndRouteDialog({ progress, onChooseAnother, onGoFree, onClose }:
           >
             Choose another route
           </button>
-          <button
-            type="button"
-            className="button button-wide"
-            onClick={() => {
-              close()
-              onGoFree()
-            }}
-          >
-            Go on without a route
-          </button>
-          {!isDone && (
-            <button type="button" className="button button-wide" data-autofocus onClick={close}>
-              Keep my route
+          <div className="sheet-others">
+            {!isDone && (
+              <button type="button" className="button-quiet" data-autofocus onClick={close}>
+                Keep my route
+              </button>
+            )}
+            <button
+              type="button"
+              className="button-quiet"
+              onClick={() => {
+                close()
+                onGoFree()
+              }}
+            >
+              Go on without a route
             </button>
-          )}
+          </div>
         </>
       )}
     </Dialog>

@@ -39,6 +39,13 @@
   gap: 0.75rem;
 }
 
+.sheet-others {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  column-gap: 1.5rem;
+}
+
 .sheet::backdrop {
   background: rgb(0 0 0 / 0.6);
 }
