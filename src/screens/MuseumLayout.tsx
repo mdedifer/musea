@@ -46,6 +46,11 @@ function OpeningScreen({ museumId }: { museumId: string }) {
   if (atMuseum && museum) {
     return (
       <div className="museum" style={themeStyle(groundTheme(museum.accentColor))}>
+        {/* The same header as the guide, so the title does not move when the guide arrives. */}
+        <header className="museum-head">
+          <p className="signature">Musea</p>
+          <span className="icon-button" aria-hidden="true" />
+        </header>
         <main>
           <WelcomeFrame museum={museum} />
         </main>
