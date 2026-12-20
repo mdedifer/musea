@@ -30,7 +30,7 @@ The web app that a visitor uses in the museum. It covers FR-01 to FR-11, FR-13 a
 - The plan is a model without a roof. A room has the colour of its collection, a room without a guide is darker, and passages are grey. The current room also has a pin, and a visited one has a check mark.
 - Each collection has its name once on a floor, outside the building. Its other rooms have the same colour, and the legend has all the names.
 - The flat plan starts whole. On a tall screen it turns, like the 3D plan, and it has its own zoom buttons. It has no names of collections: the legend under it says them.
-- The labels are HTML over the drawing, so they keep their size with any zoom. `placeLabels.ts` places them by importance and hides the ones that do not fit. The numbers of the rooms go first, and a picture only takes the space that is left around its number.
+- The labels are HTML over the drawing, so they keep their size with any zoom. `placeLabels.ts` places them by importance and hides the ones that do not fit. The numbers of the rooms go first, and a picture only takes the space that is left around its number. When the plan turns, a label keeps its place while it fits, a new one needs more space to appear, the places are chosen again every 150 ms, and the labels fade in and out (without fading for reduced motion). The view of a whole floor shows only the pictures of the route and of the must-sees.
 - With a route, the first view frames the visitor, the next stop and the walk between them. When the next stop is on another floor, a label says which one where the walk leaves this floor.
 - Every room with stairs or a lift has its sign, also when it has both.
 - The main artworks have a small picture over their room. It opens the artwork.
