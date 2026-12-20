@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
+import { useLocation } from 'react-router'
 import { Plan } from '../plan/Plan.tsx'
 import { RoomList } from '../plan/RoomList.tsx'
 import { planRoute } from '../route/planRoute.ts'
@@ -22,6 +23,13 @@ export function MuseumScreen() {
     [museum, guide, startRoomId, minutes, interest],
   )
   useScreen(museum.name)
+
+  // An address such as /prado#plan, opened from outside. The browser looks for the plan before the museum
+  // has loaded, and the router keeps the scroll of later visits, so only the first screen goes there.
+  const { hash, key } = useLocation()
+  useEffect(() => {
+    if (key === 'default' && hash.length > 1) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView()
+  }, [])
 
   // The button that starts or ends the route goes away with its part of the screen, so the title takes the focus.
   const hasRoute = route !== undefined
