@@ -1,7 +1,15 @@
+import { JsonCatalogRepository } from './catalog/repository.ts'
+
+/** The file of the first cover of each museum, from the build (scripts/first-covers.ts). */
 declare const __FIRST_COVERS__: Record<string, string>
 
 /** The picture of the welcome at this address, unless the visitor chose an interest, which has its own. */
-export function coverToPreload(path: string, covers: Record<string, string>, storage: Pick<Storage, 'getItem'>): string | undefined {
+export function coverToPreload(
+  path: string,
+  covers: Record<string, string>,
+  storage: Pick<Storage, 'getItem'>,
+  catalog = new JsonCatalogRepository(),
+): string | undefined {
   const ids = Object.keys(covers)
   // The address of the site opens the museum when there is only one.
   const museumId = path === '/' ? (ids.length === 1 ? ids[0] : undefined) : path.match(/^\/([^/]+)\/?$/)?.[1]
@@ -12,7 +20,7 @@ export function coverToPreload(path: string, covers: Record<string, string>, sto
   } catch {
     // Without the storage, the visitor has not chosen an interest.
   }
-  return covers[museumId]
+  return catalog.imageUrl(museumId, covers[museumId])
 }
 
 /**
