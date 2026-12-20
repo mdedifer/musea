@@ -20,9 +20,26 @@ export type Loaded<T> =
   | { status: 'ready'; data: T }
   | { status: 'error'; retry: () => void }
 
+const knownMuseums = new WeakMap<CatalogRepository, MuseumInfo[]>()
+
+/**
+ * The page preloads the index of museums. With it in hand before the first render, the welcome is in the first paint,
+ * with no "Opening the museum" before it.
+ */
+export async function primeMuseums(catalog: CatalogRepository): Promise<void> {
+  try {
+    knownMuseums.set(catalog, await catalog.listMuseums())
+  } catch {
+    // The screens load it again and say so.
+  }
+}
+
 export function useMuseums(): Loaded<MuseumInfo[]> {
   const catalog = useCatalog()
-  return useLoaded(useCallback(() => catalog.listMuseums(), [catalog]))
+  return useLoaded(
+    useCallback(() => catalog.listMuseums(), [catalog]),
+    knownMuseums.get(catalog),
+  )
 }
 
 /** `data` is null when the museum does not exist. */
@@ -36,11 +53,12 @@ export function useGuide(museumId: string): Loaded<Guide | null> {
   )
 }
 
-function useLoaded<T>(load: () => Promise<T>): Loaded<T> {
+function useLoaded<T>(load: () => Promise<T>, known?: T): Loaded<T> {
   const [attempt, setAttempt] = useState(0)
-  const [result, setResult] = useState<Loaded<T>>({ status: 'loading' })
+  const [result, setResult] = useState<Loaded<T>>(known === undefined ? { status: 'loading' } : { status: 'ready', data: known })
 
   useEffect(() => {
+    if (attempt === 0 && known !== undefined) return
     let current = true
     setResult({ status: 'loading' })
     load().then(
@@ -53,7 +71,7 @@ function useLoaded<T>(load: () => Promise<T>): Loaded<T> {
     return () => {
       current = false
     }
-  }, [load, attempt])
+  }, [load, attempt, known])
 
   return result
 }

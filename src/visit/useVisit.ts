@@ -17,6 +17,11 @@ function browserStorage(): Pick<Storage, 'getItem' | 'setItem'> {
 const store = new VisitStore(browserStorage())
 window.addEventListener('storage', () => store.refresh())
 
+/** Whether the visitor has a route, before the museum file arrives. */
+export function hasSavedRoute(museumId: string): boolean {
+  return store.get(museumId).plan !== null
+}
+
 export interface VisitControls {
   visit: Visit
   route: Route | undefined

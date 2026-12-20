@@ -9,7 +9,7 @@ import { MuseumScreen } from './screens/MuseumScreen.tsx'
 import { CrashScreen, NoPage, NoPageInMuseum } from './screens/NotFound.tsx'
 import { RoomScreen } from './screens/RoomScreen.tsx'
 
-const catalog = new JsonCatalogRepository()
+export const catalog = new JsonCatalogRepository()
 
 // The QR codes print these paths. The README has the closed list.
 const router = createBrowserRouter([

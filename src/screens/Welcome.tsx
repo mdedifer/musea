@@ -6,18 +6,18 @@ import type { Artwork, MuseumInfo } from '../catalog/schema.ts'
 import { Icon } from '../ui/Icon.tsx'
 
 interface Props {
-  guide: Guide
-  cover: Artwork
+  museum: MuseumInfo
+  /** It comes with the museum file; the rest of the welcome does not wait for it. */
+  cover?: ReactNode
   hasRoute: boolean
   onTour: () => void
   onScan: () => void
 }
 
 /** The first screen of a museum: its name over an artwork, and three ways in. Nothing to choose yet. */
-export function Welcome({ guide, cover, hasRoute, onTour, onScan }: Props) {
-  const { museum } = guide
+export function Welcome({ museum, cover, hasRoute, onTour, onScan }: Props) {
   return (
-    <WelcomeFrame museum={museum} cover={<Cover guide={guide} artwork={cover} />} hasBar={hasRoute}>
+    <WelcomeFrame museum={museum} cover={cover} hasBar={hasRoute}>
       <div className="welcome-actions">
         {hasRoute ? (
           // Through the router, which also keeps the scroll of each screen.

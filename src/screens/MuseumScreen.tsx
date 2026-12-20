@@ -1,19 +1,18 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { Navigate, useLocation, useNavigate, useSearchParams } from 'react-router'
+import { Navigate, useLocation, useNavigate, useNavigationType, useSearchParams } from 'react-router'
 import { Plan } from '../plan/Plan.tsx'
 import { RoomList } from '../plan/RoomList.tsx'
 import { planRoute, ROUTE_MINUTES } from '../route/planRoute.ts'
 import { ActiveRoute } from '../route/RoutePanel.tsx'
-import { Scanner } from '../scan/Scanner.tsx'
 import { useScreen } from '../ui/useScreen.ts'
 import { useMuseumScreen } from './MuseumLayout.tsx'
 import { Tour, TOUR_STEPS, type TourStep } from './Tour.tsx'
-import { Welcome } from './Welcome.tsx'
+import { Cover, Welcome } from './Welcome.tsx'
 
 const FIRST_MINUTES = 60
 
 export function MuseumScreen() {
-  const { guide, visit, route, progress, like, start, askToEnd } = useMuseumScreen()
+  const { guide, visit, route, progress, like, start, askToEnd, openScan } = useMuseumScreen()
   const { museum } = guide
   const { interest } = visit
   const hereId = visit.currentRoomId ?? museum.entranceRoomId
@@ -32,9 +31,11 @@ export function MuseumScreen() {
 
   // An address such as /<museum>#plan, opened from outside. The browser looks for the plan before the museum
   // has loaded, and the router keeps the scroll of later visits, so only the first screen goes there.
+  // The welcome can also send the visitor to the plan before the museum arrives. Back and forward keep their own scroll.
   const { hash, key } = useLocation()
+  const isNew = useNavigationType() !== 'POP' || key === 'default'
   useEffect(() => {
-    if (key === 'default' && hash.length > 1) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView()
+    if (isNew && hash.length > 1) document.getElementById(decodeURIComponent(hash.slice(1)))?.scrollIntoView()
   }, [])
 
   // The button that starts or ends the route goes away with its part of the screen, so the title takes the focus.
@@ -60,7 +61,6 @@ export function MuseumScreen() {
     const index = TOUR_STEPS.indexOf(step!)
     void navigate({ search: index > 0 ? searchOf(TOUR_STEPS[index - 1]) : '' }, { replace: true })
   }
-  const [scanning, setScanning] = useState(false)
 
   const begin = () => {
     start(minutes, startRoomId, interest)
@@ -101,13 +101,12 @@ export function MuseumScreen() {
   return (
     <main>
       <Welcome
-        guide={guide}
-        cover={guide.coverFor(interest)}
+        museum={museum}
+        cover={<Cover guide={guide} artwork={guide.coverFor(interest)} />}
         hasRoute={hasRoute}
         onTour={() => goTo('time')}
-        onScan={() => setScanning(true)}
+        onScan={openScan}
       />
-      {scanning && <Scanner guide={guide} onClose={() => setScanning(false)} />}
       <div className="museum-main">
         <Plan guide={guide} floorId={floorId} onFloorChange={setFloorId} visit={visit} route={route} progress={progress} />
         {route && progress && <ActiveRoute guide={guide} visit={visit} route={route} progress={progress} onEnd={askToEnd} />}
