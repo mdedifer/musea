@@ -1,0 +1,75 @@
+import { describe, expect, it } from 'vitest'
+import { contains, distanceToEdge, insetOutline, type Point } from '../src/catalog/geometry.ts'
+import type { Collection, Room } from '../src/catalog/schema.ts'
+import { placeLabels, type LabelBox } from '../src/plan/placeLabels.ts'
+import { namesOf, type PlanRoom } from '../src/plan/planScene.ts'
+
+const box = (x: number, y: number, width = 10, height = 10): LabelBox => ({ x, y, width, height })
+
+describe('labels of the plan', () => {
+  it('shows the labels that do not touch', () => {
+    expect(placeLabels([[box(0, 0)], [box(20, 0)]])).toEqual([0, 0])
+  })
+
+  it('hides the less important of two labels that touch', () => {
+    expect(placeLabels([[box(0, 0)], [box(5, 5)], [box(20, 0)]])).toEqual([0, -1, 0])
+  })
+
+  it('uses the small size when the large one does not fit', () => {
+    expect(placeLabels([[box(0, 0)], [box(5, 5, 30, 30), box(25, 25)]])).toEqual([0, 1])
+  })
+
+  it('does not draw a label without a size', () => {
+    expect(placeLabels([[], [box(0, 0)]])).toEqual([-1, 0])
+  })
+})
+
+const red: Collection = { id: 'red', name: 'Red', color: '#ff0000' }
+const blue: Collection = { id: 'blue', name: 'Blue', color: '#0000ff' }
+
+function room(id: string, x: number, y: number, collection?: Collection): PlanRoom {
+  const polygon: Point[] = [[x, y], [x + 10, y], [x + 10, y + 10], [x, y + 10]]
+  return {
+    room: { id, polygon } as unknown as Room,
+    state: 'open',
+    middle: [x + 5, y + 5],
+    collection,
+    artwork: undefined,
+    priority: 3,
+    mark: undefined,
+  }
+}
+
+describe('names of the collections', () => {
+  it('gives one name to the rooms that are together, and another to a group far away', () => {
+    const rooms = [room('a', 0, 0, red), room('b', 11, 0, red), room('c', 90, 0, red), room('d', 22, 0, blue), room('e', 40, 0)]
+    expect(namesOf(rooms).map(({ collection }) => collection.id)).toEqual(['red', 'red', 'blue'])
+  })
+
+  it('puts the name outside every room', () => {
+    const block = [0, 11, 22].flatMap((x) => [0, 11, 22].map((y) => room(`${x}-${y}`, x, y, x === 11 && y === 11 ? red : blue)))
+    for (const { position } of namesOf(block)) {
+      for (const { room } of block) {
+        expect(contains(room.polygon, position)).toBe(false)
+        expect(distanceToEdge(room.polygon, position)).toBeGreaterThan(4)
+      }
+    }
+  })
+})
+
+describe('walls', () => {
+  const square: Point[] = [[0, 0], [10, 0], [10, 10], [0, 10]]
+
+  it('go inside the room, also when the outline turns the other way', () => {
+    expect(insetOutline(square, 1)).toEqual([[1, 1], [9, 1], [9, 9], [1, 9]])
+    expect(insetOutline(square.toReversed(), 1)).toEqual([[1, 9], [9, 9], [9, 1], [1, 1]])
+  })
+
+  it('follow a corner that points inwards', () => {
+    const corridor: Point[] = [[0, 0], [10, 0], [10, 4], [4, 4], [4, 10], [0, 10]]
+    for (const point of insetOutline(corridor, 1)) {
+      expect(contains(corridor, point)).toBe(true)
+      expect(distanceToEdge(corridor, point)).toBeGreaterThan(0.99)
+    }
+  })
+})

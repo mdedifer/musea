@@ -1,16 +1,17 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, Outlet, useMatch, useOutletContext, useParams } from 'react-router'
-import { useGuide } from '../catalog/CatalogContext.tsx'
+import { useGuide, useMuseums } from '../catalog/CatalogContext.tsx'
 import type { Guide } from '../catalog/guide.ts'
 import { SearchDialog } from '../search/SearchDialog.tsx'
 import { Icon } from '../ui/Icon.tsx'
 import { LoadError } from '../ui/Message.tsx'
 import { doorName } from '../ui/roomText.ts'
-import { themeFrom } from '../ui/theme.ts'
+import { groundTheme, paintedTheme } from '../ui/theme.ts'
 import { themeStyle } from '../ui/themeStyle.ts'
 import { useVisit, type VisitControls } from '../visit/useVisit.ts'
 import { VisitBar } from '../visit/VisitBar.tsx'
 import { NoPage } from './NotFound.tsx'
+import { WelcomeFrame } from './Welcome.tsx'
 
 interface MuseumScreenContext extends VisitControls {
   guide: Guide
@@ -25,15 +26,32 @@ export function MuseumLayout() {
   const { museumId } = useParams()
   const guide = useGuide(museumId!)
   if (guide.status === 'loading') {
-    return (
-      <p className="opening" role="status">
-        Opening the museum…
-      </p>
-    )
+    return <OpeningScreen museumId={museumId!} />
   }
   if (guide.status === 'error') return <LoadError what="The museum" retry={guide.retry} />
   if (!guide.data) return <NoPage title="We do not have this museum" />
   return <MuseumFrame guide={guide.data} />
+}
+
+/** The museum file is large. The welcome text only needs the index, so it comes first. */
+function OpeningScreen({ museumId }: { museumId: string }) {
+  const museums = useMuseums()
+  const atMuseum = useMatch('/:museumId')
+  const museum = museums.status === 'ready' && museums.data.find(({ id }) => id === museumId)
+  if (atMuseum && museum) {
+    return (
+      <div className="museum" style={themeStyle(groundTheme(museum.accentColor))}>
+        <main>
+          <WelcomeFrame museum={museum} />
+        </main>
+      </div>
+    )
+  }
+  return (
+    <p className="opening" role="status">
+      Opening the museum…
+    </p>
+  )
 }
 
 function MuseumFrame({ guide }: { guide: Guide }) {
@@ -41,15 +59,20 @@ function MuseumFrame({ guide }: { guide: Guide }) {
   const [searching, setSearching] = useState(false)
   const visit = useVisit(guide)
   const context = useMemo(() => ({ ...visit, guide, openSearch: () => setSearching(true) }), [visit, guide])
-  const back = useWayBack(guide)
-  useBrowserColour(themeFrom(museum.accentColor).wall)
+  const back = useWayBack(guide, visit.route !== undefined)
+  const theme = useWalls(guide)
+  useBrowserColour(theme.wall)
 
   return (
-    <div className="museum" style={themeStyle(museum.accentColor)}>
+    <div className="museum" style={themeStyle(theme)}>
       <header className="museum-head">
-        <Link className="museum-back" to={back.to} viewTransition>
-          <Icon name="back" /> {back.label}
-        </Link>
+        {back ? (
+          <Link className="museum-back" to={back.to} viewTransition>
+            <Icon name="back" /> {back.label}
+          </Link>
+        ) : (
+          <p className="signature">Musea</p>
+        )}
         <button type="button" className="icon-button" aria-label="Search" onClick={() => setSearching(true)}>
           <Icon name="search" />
         </button>
@@ -64,15 +87,25 @@ function MuseumFrame({ guide }: { guide: Guide }) {
   )
 }
 
-/** One level up: artwork, room, museum, list of museums. */
-function useWayBack(guide: Guide): { to: string; label: string } {
+/** Each collection paints its rooms, as on the plan. The rest of the museum is a dark ground. */
+function useWalls(guide: Guide) {
+  const atRoom = useMatch('/:museumId/room/:roomId')
+  const atWork = useMatch('/:museumId/work/:artworkId')
+  const room = guide.room(atRoom?.params.roomId ?? guide.artwork(atWork?.params.artworkId)?.roomId)
+  const colour = room && guide.collectionOf(room)?.color
+  return useMemo(() => (colour ? paintedTheme(colour) : groundTheme(guide.museum.accentColor)), [colour, guide])
+}
+
+/** One level up: artwork, room, plan. The museum is the first screen. */
+function useWayBack(guide: Guide, hasRoute: boolean): { to: string; label: string } | undefined {
   const { museum } = guide
   const atMuseum = useMatch('/:museumId')
   const atWork = useMatch('/:museumId/work/:artworkId')
   const room = guide.room(guide.artwork(atWork?.params.artworkId)?.roomId)
-  if (atMuseum) return { to: '/', label: 'Museums' }
+  if (atMuseum) return undefined
   if (room) return { to: `/${museum.id}/room/${room.id}`, label: doorName(room) }
-  return { to: `/${museum.id}`, label: `${museum.name} plan` }
+  // Without a route, the plan is under the welcome.
+  return { to: `/${museum.id}${hasRoute ? '' : '#plan'}`, label: 'Plan' }
 }
 
 /** Paints the browser bar and the overscroll area with the wall. */

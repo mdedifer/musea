@@ -1,8 +1,9 @@
 import { useEffect, useRef } from 'react'
-import { boundsOf, type Point } from '../catalog/geometry.ts'
-import { labelHeight, type PlanScene } from './planScene.ts'
+import { boundsOf, distanceToEdge, type Point } from '../catalog/geometry.ts'
+import { planTones } from '../ui/theme.ts'
+import type { PlanRoom, PlanScene } from './planScene.ts'
 
-const MARGIN = 4
+const MARGIN = 14
 
 interface Props {
   scene: PlanScene
@@ -32,12 +33,12 @@ export function FlatPlan({ scene, onOpen }: Props) {
         aria-hidden="true"
         viewBox={`${minX - MARGIN} ${-maxY - MARGIN} ${maxX - minX + MARGIN * 2} ${maxY - minY + MARGIN * 2}`}
       >
-        {scene.rooms.map(({ room, state }) => (
+        {scene.rooms.map(({ room, state, collection, artwork }) => (
           <polygon
             key={room.id}
             className="flat-room"
-            data-kind={room.kind}
             data-state={state}
+            fill={planTones(collection?.color)[artwork ? 'lit' : 'dim']}
             points={points(room.polygon)}
             onClick={() => onOpen(room.id)}
           />
@@ -49,21 +50,26 @@ export function FlatPlan({ scene, onOpen }: Props) {
           <polyline key={index} className="flat-next" points={points(line)} />
         ))}
         {scene.rooms.map((planRoom) => {
-          const { room, state, middle: [x, y] } = planRoom
+          const { room, state, artwork, middle: [x, y] } = planRoom
           return (
-            <text
-              key={room.id}
-              data-kind={room.kind}
-              data-state={state}
-              x={x}
-              y={-y}
-              fontSize={labelHeight(planRoom, 4.5)}
-            >
+            <text key={room.id} data-lit={artwork !== undefined} data-state={state} x={x} y={-y} fontSize={numberHeight(planRoom)}>
               {state === 'visited' ? `✓${room.number}` : room.number}
             </text>
           )
         })}
+        {scene.names.map(({ collection, position: [x, y] }) => (
+          <text key={`${collection.id} ${x} ${y}`} className="flat-name" x={x} y={-y} fontSize={4.5} style={{ fill: planTones(collection.color).name }}>
+            {collection.name}
+          </text>
+        ))}
       </svg>
     </div>
   )
+}
+
+/** The height of a number that fits in its room, in metres. A word can run over a narrow corridor. */
+function numberHeight({ room, middle }: PlanRoom): number {
+  const space = distanceToEdge(room.polygon, middle)
+  const fits = /\d/.test(room.number) ? (2 * space) / (0.65 * room.number.length) : 16 / room.number.length
+  return Math.min(4.5, space * 1.2, fits)
 }

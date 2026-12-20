@@ -1,37 +1,56 @@
-// The museum gives one colour. The app paints its walls with it: same hue, fixed lightness,
-// so the text keeps its contrast with any museum.
+// The data gives the colours and the app fixes their lightness, so the text keeps its contrast
+// with any museum and any collection.
 
+/** The tones of a screen. White is for the visitor: their place, their route and their next step. */
 export interface Theme {
   wall: string
   wallDeep: string
   wallLit: string
   /** Borders of controls. */
   wallEdge: string
-  /** Rooms on the plan. */
-  passage: string
-  gallery: string
   ink: string
   inkSoft: string
-  /** The next step of the visitor. Another hue, so it stands out from the walls. */
-  signal: string
 }
 
-const SIGNAL_TURN = (60 * Math.PI) / 180
+const INK = '#f8f6f2'
+const INK_SOFT = '#cfcbc4'
 
-export function themeFrom(accent: string): Theme {
-  const { chroma, hue } = toOklch(accent)
-  const tone = (lightness: number, maxChroma: number) => toHex(lightness, Math.min(chroma, maxChroma), hue)
+/** A dark room with a trace of the colour of the museum. The artworks give the light. */
+export function groundTheme(accent: string): Theme {
+  const { hue } = toOklch(accent)
+  const tone = (lightness: number) => toHex(lightness, 0.006, hue)
+  return { wall: tone(0.19), wallDeep: tone(0.14), wallLit: tone(0.29), wallEdge: tone(0.6), ink: INK, inkSoft: INK_SOFT }
+}
+
+/** A room with its walls painted in the colour of its collection. */
+export function paintedTheme(colour: string): Theme {
+  const { chroma, hue } = toOklch(colour)
+  const tone = (lightness: number, maxChroma: number) => toHex(lightness, Math.min(chroma * 0.6, maxChroma), hue)
   return {
-    wall: tone(0.28, 0.1),
-    wallDeep: tone(0.21, 0.075),
-    wallLit: tone(0.36, 0.115),
-    wallEdge: tone(0.63, 0.11),
-    passage: tone(0.45, 0.115),
-    gallery: tone(0.7, 0.11),
-    ink: tone(0.975, 0.006),
-    inkSoft: tone(0.87, 0.03),
-    signal: toHex(0.86, 0.13, hue + SIGNAL_TURN),
+    wall: tone(0.3, 0.075),
+    wallDeep: tone(0.21, 0.05),
+    wallLit: tone(0.39, 0.085),
+    wallEdge: tone(0.66, 0.08),
+    ink: INK,
+    inkSoft: tone(0.88, 0.03),
   }
+}
+
+/** The rooms of a collection on the plan. */
+export interface PlanTones {
+  /** A room with a guide. */
+  lit: string
+  /** A room of the same collection without a guide. */
+  dim: string
+  /** The name of the collection, on the dark ground. */
+  name: string
+}
+
+export function planTones(colour: string | undefined): PlanTones {
+  if (!colour) return { lit: '#8d8a85', dim: '#45433f', name: INK_SOFT }
+  const { lightness, chroma, hue } = toOklch(colour)
+  const lit = toHex(Math.max(lightness, 0.68), chroma, hue)
+  return { lit, dim: toHex(0.42, Math.min(chroma, 0.07), hue), name: lit }
 }
 
 type Rgb = [number, number, number]
@@ -53,14 +72,15 @@ function toLinear(hex: string): Rgb {
 }
 
 // OKLab matrices by Björn Ottosson: https://bottosson.github.io/posts/oklab/
-function toOklch(hex: string): { chroma: number; hue: number } {
+function toOklch(hex: string): { lightness: number; chroma: number; hue: number } {
   const [r, g, b] = toLinear(hex)
   const l = Math.cbrt(0.4122214708 * r + 0.5363325363 * g + 0.0514459929 * b)
   const m = Math.cbrt(0.2119034982 * r + 0.6806995451 * g + 0.1073969566 * b)
   const s = Math.cbrt(0.0883024619 * r + 0.2817188376 * g + 0.6299787005 * b)
   const a = 1.9779984951 * l - 2.428592205 * m + 0.4505937099 * s
   const bb = 0.0259040371 * l + 0.7827717662 * m - 0.808675766 * s
-  return { chroma: Math.hypot(a, bb), hue: Math.atan2(bb, a) }
+  const lightness = 0.2104542553 * l + 0.793617785 * m - 0.0040720468 * s
+  return { lightness, chroma: Math.hypot(a, bb), hue: Math.atan2(bb, a) }
 }
 
 /** Lowers the chroma until the colour exists in sRGB. */

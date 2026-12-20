@@ -1,0 +1,252 @@
+/* The cover of a museum. An artwork fills the screen and gives the light. The choices stand in the dark under it. */
+
+.welcome {
+  position: relative;
+  display: grid;
+  align-content: end;
+  min-height: 100svh;
+  /* The header lies over the picture. */
+  margin-top: -3.5rem;
+  background: var(--wall-deep);
+  overflow: hidden;
+}
+
+.cover {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 62svh;
+  overflow: hidden;
+  mask-image: linear-gradient(#000 62%, transparent);
+}
+
+.cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 40%;
+  transform-origin: 50% 62%;
+  animation: step-back 3.6s var(--ease);
+}
+
+/* The light goes on close to the picture, and the visitor steps back to see all of it. */
+@keyframes step-back {
+  from {
+    opacity: 0;
+    filter: brightness(0.2);
+    transform: scale(1.5);
+  }
+  30% {
+    opacity: 1;
+  }
+}
+
+.cover figcaption {
+  position: absolute;
+  inset: 0 0 auto;
+  padding: 1.0625rem 4rem 2.5rem 5.75rem;
+  background: linear-gradient(rgb(0 0 0 / 0.75), transparent);
+  font-size: 0.8125rem;
+  line-height: 1.3;
+}
+
+.cover figcaption b {
+  display: block;
+}
+
+.welcome-panel {
+  position: relative;
+  display: grid;
+  gap: 0.75rem;
+  min-width: 0;
+  padding: 0 var(--gap) calc(0.75rem + env(safe-area-inset-bottom));
+}
+
+.welcome h1 {
+  font-size: clamp(2.5rem, 12.4vw, 5.5rem);
+  letter-spacing: -0.035em;
+  line-height: 0.92;
+  text-shadow: 0 2px 24px rgb(0 0 0 / 0.7);
+}
+
+.welcome-tagline {
+  line-height: 1.3;
+}
+
+.welcome-wait {
+  min-height: 19.5rem;
+  color: var(--ink-soft);
+}
+
+.welcome-actions {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.5rem;
+}
+
+.welcome-note {
+  font-size: 0.8125rem;
+  line-height: 1.3;
+  color: var(--ink-soft);
+}
+
+/* The artworks of the route, in order. */
+
+.strip {
+  min-width: 0;
+}
+
+.strip ol {
+  display: flex;
+  gap: 4px;
+  margin-inline: calc(-1 * var(--gap));
+  padding: 3px var(--gap);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.strip li {
+  flex: none;
+}
+
+.strip button {
+  display: block;
+  height: 3.5rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  opacity: 0.72;
+  transition: opacity 160ms;
+}
+
+.strip button[aria-pressed='true'],
+.strip button:hover {
+  opacity: 1;
+}
+
+.strip button[aria-pressed='true'] {
+  outline: 2px solid var(--ink);
+  outline-offset: 1px;
+}
+
+.strip img {
+  width: auto;
+  min-width: 2.75rem;
+  max-width: none;
+  height: 100%;
+  object-fit: cover;
+}
+
+.strip p {
+  margin-top: 0.25rem;
+  font-size: 0.875rem;
+}
+
+.start-room select {
+  max-width: 11rem;
+  min-height: 1.5rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-overflow: ellipsis;
+  field-sizing: content;
+}
+
+.start-room option,
+.start-room optgroup {
+  background: var(--wall);
+}
+
+@media (min-width: 60rem) {
+  .welcome {
+    grid-template-columns: minmax(27rem, 5fr) 8fr;
+    align-content: center;
+  }
+  .welcome-panel {
+    grid-column: 1;
+    gap: 1.25rem;
+    padding: 5rem 0 2rem max(1.5rem, calc((100vw - 77rem) / 2));
+  }
+  .cover {
+    inset: 0 0 0 auto;
+    width: 66%;
+    height: auto;
+    mask-image: linear-gradient(to left, #000 68%, transparent);
+  }
+  .cover figcaption {
+    inset: auto 0 0;
+    padding: 4rem 1.5rem 1.25rem;
+    background: linear-gradient(transparent, rgb(0 0 0 / 0.75));
+    font-size: 0.9375rem;
+    text-align: right;
+  }
+  .welcome-panel {
+    z-index: 1;
+  }
+  .strip ol {
+    margin-inline: 0;
+    padding-inline: 3px;
+  }
+  .strip button {
+    height: 4rem;
+  }
+}
+
+/* A choice between a few values: time and interest. */
+
+.choice {
+  min-width: 0;
+}
+
+.choice legend {
+  padding: 0;
+  margin-bottom: 0.25rem;
+  font-size: 0.875rem;
+  color: var(--ink-soft);
+}
+
+.choice > div {
+  display: grid;
+  grid-auto-columns: 1fr;
+  grid-auto-flow: column;
+  border: 1px solid var(--wall-edge);
+  border-radius: 3px;
+  background: var(--wall-deep);
+}
+
+.choice label {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 2.75rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.choice label + label {
+  border-left: 1px solid var(--wall-lit);
+}
+
+.choice b {
+  font-size: 1.25rem;
+}
+
+.choice input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.choice label:has(:checked) {
+  background: var(--ink);
+  color: var(--wall-deep);
+}
+
+.choice label:has(:focus-visible) {
+  outline: 3px solid var(--ink);
+  outline-offset: 2px;
+  z-index: 1;
+}

@@ -16,8 +16,14 @@
 }
 
 :root {
-  /* The lobby: an unpainted wall and the paper of the labels. Each museum adds its own walls. */
-  --plaster: #e3e5e6;
+  /* A dark room. Each museum and each collection changes the walls (src/ui/theme.ts). */
+  --wall: #141312;
+  --wall-deep: #0b0a0a;
+  --wall-lit: #2c2a28;
+  --wall-edge: #827e78;
+  --ink: #f8f6f2;
+  --ink-soft: #cfcbc4;
+  /* The paper of the labels. */
   --paper: #fbfcfc;
   --print: #1b1e20;
   --print-soft: #4b5256;
@@ -27,8 +33,9 @@
   font-family: Commissioner, system-ui, sans-serif;
   font-size: 100%;
   line-height: 1.5;
-  color: var(--print);
-  background: var(--plaster);
+  color: var(--ink);
+  background: var(--wall);
+  color-scheme: dark;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
 }
@@ -126,13 +133,13 @@ a {
 }
 
 :focus-visible {
-  outline: 3px solid var(--signal, var(--print));
+  outline: 3px solid var(--ink);
   outline-offset: 3px;
 }
 
 ::selection {
-  background: var(--signal, var(--print));
-  color: var(--wall-deep, var(--paper));
+  background: var(--ink);
+  color: var(--wall-deep);
 }
 
 .icon {
@@ -162,19 +169,19 @@ a {
   gap: 0.5rem;
   min-height: 3rem;
   padding: 0.5rem 1.25rem;
-  border: 1px solid var(--wall-edge, var(--print));
+  border: 1px solid var(--wall-edge);
   border-radius: 2px;
   background: transparent;
-  color: var(--ink, var(--print));
+  color: var(--ink);
   font-weight: 600;
   text-decoration: none;
   transition: background-color 160ms, color 160ms;
 }
 
 .button-main {
-  border-color: var(--ink, var(--print));
-  background: var(--ink, var(--print));
-  color: var(--wall-deep, var(--paper));
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--wall-deep);
 }
 
 .button-wide {
@@ -198,13 +205,13 @@ a {
 
 @media (hover: hover) {
   .button:hover {
-    background: var(--wall-lit, var(--paper));
+    background: var(--wall-lit);
   }
   .button-main:hover {
-    background: var(--signal, var(--print-soft));
+    background: var(--ink-soft);
   }
   .icon-button:hover {
-    background: var(--wall-lit, var(--paper));
+    background: var(--wall-lit);
   }
 }
 

@@ -1,57 +1,84 @@
-import { useMemo, useState } from 'react'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { Plan } from '../plan/Plan.tsx'
 import { RoomList } from '../plan/RoomList.tsx'
 import { planRoute } from '../route/planRoute.ts'
-import { ActiveRoute, RouteChooser, type RouteChoice } from '../route/RoutePanel.tsx'
+import { ActiveRoute, RoutePreview } from '../route/RoutePanel.tsx'
 import { useScreen } from '../ui/useScreen.ts'
 import { useMuseumScreen } from './MuseumLayout.tsx'
+import { Welcome } from './Welcome.tsx'
+
+const FIRST_MINUTES = 60
 
 export function MuseumScreen() {
-  const { guide, visit, route, progress, start, end } = useMuseumScreen()
+  const { guide, visit, route, progress, like, start, end } = useMuseumScreen()
   const { museum } = guide
-  const firstRoomId = visit.currentRoomId ?? museum.entranceRoomId
-  const [floorId, setFloorId] = useState(() => guide.room(firstRoomId)!.floorId)
-  const [choice, setChoice] = useState<RouteChoice>({ minutes: undefined, startRoomId: firstRoomId })
+  const { interest } = visit
+  const hereId = visit.currentRoomId ?? museum.entranceRoomId
+  const [floorId, setFloorId] = useState(() => guide.room(hereId)!.floorId)
+  const [minutes, setMinutes] = useState(FIRST_MINUTES)
+  const [startRoomId, setStartRoomId] = useState(hereId)
   const preview = useMemo(
-    () => (choice.minutes && !route ? planRoute(museum, choice.startRoomId, choice.minutes, guide.graph) : undefined),
-    [choice, route, museum, guide],
+    () => planRoute(museum, startRoomId, minutes, interest, guide.graph),
+    [museum, guide, startRoomId, minutes, interest],
   )
   useScreen(museum.name)
 
-  return (
-    <main className="museum-main">
-      <header className="museum-title">
-        <h1 tabIndex={-1}>{museum.name}</h1>
-        <p>{museum.tagline}</p>
-      </header>
-      <Plan guide={guide} floorId={floorId} onFloorChange={setFloorId} visit={visit} route={route ?? preview} progress={progress} />
-      {route && progress ? (
+  // The button that starts or ends the route goes away with its part of the screen, so the title takes the focus.
+  const hasRoute = route !== undefined
+  const hadRoute = useRef(hasRoute)
+  useEffect(() => {
+    if (hadRoute.current === hasRoute) return
+    hadRoute.current = hasRoute
+    document.querySelector<HTMLElement>('h1')?.focus({ preventScroll: true })
+  }, [hasRoute])
+
+  const begin = () => {
+    start(minutes, startRoomId, interest)
+    setFloorId(guide.room(startRoomId)!.floorId)
+    window.scrollTo({ top: 0 })
+  }
+  const plan = (
+    <Plan guide={guide} floorId={floorId} onFloorChange={setFloorId} visit={visit} route={route ?? preview} progress={progress} />
+  )
+
+  if (route && progress) {
+    return (
+      <main className="museum-main">
+        <header className="museum-title">
+          <h1 tabIndex={-1}>{museum.name}</h1>
+        </header>
+        {plan}
         <ActiveRoute
           guide={guide}
           visit={visit}
           route={route}
           progress={progress}
           onEnd={() => {
-            setChoice({ minutes: undefined, startRoomId: firstRoomId })
+            setStartRoomId(hereId)
             end()
-          }}
-        />
-      ) : (
-        <RouteChooser
-          guide={guide}
-          choice={choice}
-          route={preview}
-          onChoose={setChoice}
-          onStart={() => {
-            start(choice.minutes!, choice.startRoomId)
-            setFloorId(guide.room(choice.startRoomId)!.floorId)
-            // The button disappears. The plan now shows the way, so the title gets the focus.
-            document.querySelector<HTMLElement>('h1')?.focus()
             window.scrollTo({ top: 0 })
           }}
         />
-      )}
-      <RoomList guide={guide} visit={visit} progress={progress} />
+        <RoomList guide={guide} visit={visit} progress={progress} />
+      </main>
+    )
+  }
+  return (
+    <main>
+      <Welcome
+        guide={guide}
+        trip={{ minutes, startRoomId, interest }}
+        route={preview}
+        onMinutes={setMinutes}
+        onInterest={like}
+        onStartRoom={setStartRoomId}
+        onStart={begin}
+      />
+      <div className="museum-main museum-free">
+        {plan}
+        <RoutePreview guide={guide} minutes={minutes} interest={interest} route={preview} onStart={begin} />
+        <RoomList guide={guide} visit={visit} progress={progress} />
+      </div>
     </main>
   )
 }

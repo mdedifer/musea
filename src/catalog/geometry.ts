@@ -72,6 +72,27 @@ export function boundsOf(points: Outline) {
   return { minX: Math.min(...xs), minY: Math.min(...ys), maxX: Math.max(...xs), maxY: Math.max(...ys) }
 }
 
+/** The outline moved inwards, for the inner side of a wall. */
+export function insetOutline(outline: Outline, distance: number): Point[] {
+  const corners = outline.filter(([x, y], index) => {
+    const [nextX, nextY] = outline[(index + 1) % outline.length]
+    return x !== nextX || y !== nextY
+  })
+  const area = edgesOf(corners).reduce((sum, [[x1, y1], [x2, y2]]) => sum + x1 * y2 - x2 * y1, 0)
+  const side = Math.sign(area) * distance
+  return corners.map(([x, y], index) => {
+    const [beforeX, beforeY] = corners.at(index - 1)!
+    const [afterX, afterY] = corners[(index + 1) % corners.length]
+    const inLength = Math.hypot(x - beforeX, y - beforeY)
+    const outLength = Math.hypot(afterX - x, afterY - y)
+    const [inX, inY] = [(x - beforeX) / inLength, (y - beforeY) / inLength]
+    const [outX, outY] = [(afterX - x) / outLength, (afterY - y) / outLength]
+    // Along the line that halves the corner. A very sharp corner would go too far.
+    const stretch = 1 / Math.max(0.4, 1 + inX * outX + inY * outY)
+    return [x - side * (inY + outY) * stretch, y + side * (inX + outX) * stretch]
+  })
+}
+
 function edgesOf(outline: Outline): [Point, Point][] {
   return outline.map((point, index) => [point, outline[(index + 1) % outline.length]])
 }

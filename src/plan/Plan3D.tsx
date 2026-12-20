@@ -1,35 +1,38 @@
 import { Line, OrbitControls } from '@react-three/drei'
 import { Canvas, useFrame, useThree, type ThreeEvent } from '@react-three/fiber'
-import { useCallback, useEffect, useImperativeHandle, useMemo, useRef, useState, type ComponentRef, type Ref } from 'react'
-import { Color, EdgesGeometry, ExtrudeGeometry, MathUtils, PerspectiveCamera, Shape, Vector2, Vector3 } from 'three'
-import { boundsOf, type Point } from '../catalog/geometry.ts'
+import { useCallback, useEffect, useImperativeHandle, useMemo, useRef, useState, type ComponentRef, type Ref, type RefObject } from 'react'
+import { Color, type DirectionalLight, ExtrudeGeometry, MathUtils, Path, PerspectiveCamera, Shape, ShapeUtils, Vector2, Vector3 } from 'three'
+import { boundsOf, insetOutline, type Point } from '../catalog/geometry.ts'
 import { Icon } from '../ui/Icon.tsx'
-import type { Theme } from '../ui/theme.ts'
-import { centreSeenFrom, fitDistance } from './camera.ts'
-import { labelTexture, useLabelFont } from './labelTexture.ts'
-import { labelHeight, type PlanRoom, type PlanScene } from './planScene.ts'
+import { planTones, type Theme } from '../ui/theme.ts'
+import { frameView } from './camera.ts'
+import { PlanLabels, useLabelLayout } from './PlanLabels.tsx'
+import type { PlanRoom, PlanScene } from './planScene.ts'
 
-// Not real heights. The state of a room also changes its height, because colour alone
-// is not enough to tell the rooms apart.
-// Metres for a plan of 200 m. A smaller plan has lower blocks.
-const BASE_HEIGHT = { passage: 3, gallery: 9 }
-const EXTRA_HEIGHT = { open: 0, visited: -2, next: 4, current: 6 }
+// A model of the building without its roof. The heights are not real: a room with a guide has taller walls.
+// Metres for a plan of 200 m. A smaller plan has lower walls.
+const FLOOR_HEIGHT = 0.8
+const WALL_HEIGHT = { guide: 4.5, collection: 2.6, none: 1.4 }
+const WALL_WIDTH = 0.55
+const ROUTE_HEIGHT = 2
 const FULL_SIZE = 200
-const FIELD_OF_VIEW = 35
-/** A long plan fits better along a tall screen, so the first view can come from two sides. */
-const FIRST_DIRECTIONS = [24, -66].map((turn) =>
-  new Vector3().setFromSphericalCoords(1, MathUtils.degToRad(36), MathUtils.degToRad(turn)),
+const FIELD_OF_VIEW = 30
+/** A long building fits better along a tall screen, so the first view can come from two sides. */
+const FIRST_DIRECTIONS = [9, -81].map((turn) =>
+  new Vector3().setFromSphericalCoords(1, MathUtils.degToRad(33), MathUtils.degToRad(turn)),
 )
+/** Free pixels at the sides and at the top and bottom, for the names outside the building. */
+const MARGIN = { tall: { x: 72, y: 26 }, wide: { x: 20, y: 34 } }
 /** A finger moves a little during a tap. More than this is a turn of the plan. */
 const TAP_PIXELS = 8
-/** Below this scale the numbers of the passages are noise. */
-const PASSAGE_LABEL_PIXELS_PER_METRE = 3.4
 
 interface Props {
   scene: PlanScene
   floorId: string
   theme: Theme
-  onOpen: (roomId: string) => void
+  imageUrl: (file: string) => string
+  onOpenRoom: (roomId: string) => void
+  onOpenArtwork: (artworkId: string) => void
 }
 
 interface PlanCamera {
@@ -39,26 +42,48 @@ interface PlanCamera {
   showRoom(middle: Point): void
 }
 
-export default function Plan3D({ scene, floorId, theme, onOpen }: Props) {
+export default function Plan3D({ scene, floorId, theme, imageUrl, onOpenRoom, onOpenArtwork }: Props) {
   const camera = useRef<PlanCamera>(null)
+  const labels = useRef<HTMLDivElement>(null)
+  const press = useRef({ x: 0, y: 0 })
   const here = scene.rooms.find(({ state }) => state === 'current')
   return (
     <>
-      <Canvas
-        className="plan-canvas"
+      <div
+        className="plan-stage"
         aria-hidden="true"
-        flat
-        frameloop="demand"
-        dpr={[1, 2]}
-        camera={{ fov: FIELD_OF_VIEW, near: 1, far: 2000 }}
+        onPointerDownCapture={({ clientX, clientY }) => (press.current = { x: clientX, y: clientY })}
+        // The pictures float over the plan and let the fingers through, so a drag on one also turns the plan.
+        onClickCapture={(event) => {
+          const { clientX: x, clientY: y } = event
+          if (Math.hypot(x - press.current.x, y - press.current.y) > TAP_PIXELS) return
+          const picture = [...labels.current!.querySelectorAll<HTMLElement>('[data-shown="full"] [data-artwork]')].find(
+            (element) => {
+              const box = element.getBoundingClientRect()
+              return x >= box.left && x <= box.right && y >= box.top && y <= box.bottom
+            },
+          )
+          if (!picture) return
+          event.stopPropagation()
+          onOpenArtwork(picture.dataset.artwork!)
+        }}
       >
-        <ambientLight intensity={1.9} />
-        <directionalLight position={[-60, 120, 80]} intensity={1.7} />
-        <Floor scene={scene} floorId={floorId} theme={theme} onOpen={onOpen} camera={camera} />
-      </Canvas>
+        <Canvas
+          className="plan-canvas"
+          flat
+          shadows="percentage"
+          frameloop="demand"
+          dpr={[1, 2]}
+          camera={{ fov: FIELD_OF_VIEW, near: 5, far: 2500 }}
+        >
+          <ambientLight intensity={1.75} />
+          <Floor scene={scene} floorId={floorId} theme={theme} onOpenRoom={onOpenRoom} camera={camera} labels={labels} />
+        </Canvas>
+        <PlanLabels key={floorId} ref={labels} scene={scene} imageUrl={imageUrl} />
+      </div>
       <div className="plan-tools">
-        <PlanTool label="Zoom in" icon="plus" onClick={() => camera.current?.zoom(1 / 1.5)} />
-        <PlanTool label="Zoom out" icon="minus" onClick={() => camera.current?.zoom(1.5)} />
+        <PlanTool label="Zoom in" icon="plus" onClick={() => camera.current?.zoom(1 / 1.6)} />
+        <PlanTool label="Zoom out" icon="minus" onClick={() => camera.current?.zoom(1.6)} />
         <PlanTool label="Turn left" icon="turnLeft" onClick={() => camera.current?.turn(-30)} />
         <PlanTool label="Turn right" icon="turnRight" onClick={() => camera.current?.turn(30)} />
         <PlanTool label="Whole plan" icon="whole" onClick={() => camera.current?.showWhole()} />
@@ -79,75 +104,133 @@ function PlanTool({ label, icon, onClick }: { label: string; icon: Parameters<ty
 /** The plan has x to the right and y up, seen from above. In the scene, up is the height. */
 const at = ([x, y]: Point, height: number): [number, number, number] => [x, height, -y]
 
-function Floor({ scene, floorId, theme, onOpen, camera }: Props & { camera: Ref<PlanCamera> }) {
-  const hasFont = useLabelFont()
-  const [isNear, setIsNear] = useState(false)
-  const outline = useMemo(() => scene.rooms.flatMap(({ room }) => room.polygon), [floorId])
-  const size = useMemo(() => {
-    const { minX, minY, maxX, maxY } = boundsOf(outline)
-    return Math.min(1, Math.max(maxX - minX, maxY - minY) / FULL_SIZE)
-  }, [outline])
+interface FloorProps extends Pick<Props, 'scene' | 'floorId' | 'theme' | 'onOpenRoom'> {
+  camera: Ref<PlanCamera>
+  labels: RefObject<HTMLDivElement | null>
+}
+
+function Floor({ scene, floorId, theme, onOpenRoom, camera, labels }: FloorProps) {
+  const bounds = useMemo(() => boundsOf(scene.rooms.flatMap(({ room }) => room.polygon)), [floorId])
+  // The first view shows the rooms that have something to see. A far hall can stay out of it.
+  const outline = useMemo(() => {
+    const worth = scene.rooms.filter(({ collection, artwork }) => collection || artwork)
+    return (worth.length > 0 ? worth : scene.rooms).flatMap(({ room }) => room.polygon)
+  }, [floorId])
+  const size = Math.min(1, Math.max(bounds.maxX - bounds.minX, bounds.maxY - bounds.minY) / FULL_SIZE)
   return (
     <>
+      <Sun bounds={bounds} size={size} />
       {scene.rooms.map((room) => (
-        <RoomBlock
-          key={room.room.id}
-          planRoom={room}
-          theme={theme}
-          size={size}
-          hasLabel={hasFont && (isNear || room.room.kind === 'gallery' || room.state !== 'open')}
-          onOpen={onOpen}
-        />
+        <RoomModel key={room.room.id} planRoom={room} theme={theme} size={size} onOpen={onOpenRoom} />
       ))}
       {scene.routeLines.map((line, index) => (
-        <RouteLine key={`route-${index}`} line={line} height={BASE_HEIGHT.gallery * size} colour={theme.ink} width={1.5} />
+        <RouteLine key={`route-${index}`} line={line} height={ROUTE_HEIGHT * size} colour={theme.ink} width={2} isDashed />
       ))}
       {scene.nextLines.map((line, index) => (
-        <RouteLine key={`next-${index}`} line={line} height={BASE_HEIGHT.gallery * size} colour={theme.signal} width={4} />
+        <RouteLine key={`next-${index}`} line={line} height={ROUTE_HEIGHT * size} colour={theme.ink} width={5} />
       ))}
-      <CameraControls scene={scene} outline={outline} size={size} ref={camera} onNearChange={setIsNear} />
+      <CameraControls scene={scene} outline={outline} bounds={bounds} size={size} ref={camera} labels={labels} />
     </>
   )
 }
 
-function RouteLine({ line, height, colour, width }: { line: Point[]; height: number; colour: string; width: number }) {
-  const points = line.map((point) => at(point, height))
-  return <Line points={points} color={colour} lineWidth={width} depthTest={false} renderOrder={1} raycast={() => null} />
+/** The light comes from a side, so the walls have shadow and the rooms look like rooms. */
+function Sun({ bounds, size }: { bounds: ReturnType<typeof boundsOf>; size: number }) {
+  const light = useRef<DirectionalLight>(null)
+  const invalidate = useThree((state) => state.invalidate)
+  const [x, z] = [(bounds.minX + bounds.maxX) / 2, -(bounds.minY + bounds.maxY) / 2]
+  const reach = Math.hypot(bounds.maxX - bounds.minX, bounds.maxY - bounds.minY) / 2 + 5
+  useEffect(() => {
+    light.current!.target.position.set(x, 0, z)
+    light.current!.target.updateMatrixWorld()
+    light.current!.shadow.camera.updateProjectionMatrix()
+    invalidate()
+  }, [x, z, reach, invalidate])
+  return (
+    <directionalLight
+      ref={light}
+      castShadow
+      intensity={1.9}
+      position={[x - reach * 0.7, reach * 1.4, z - reach * 0.5]}
+      shadow-mapSize={[2048, 2048]}
+      shadow-camera-left={-reach}
+      shadow-camera-right={reach}
+      shadow-camera-top={reach}
+      shadow-camera-bottom={-reach}
+      shadow-camera-near={1}
+      shadow-camera-far={reach * 4}
+      shadow-normalBias={0.3 * size}
+    />
+  )
 }
 
-interface RoomBlockProps {
+interface RouteLineProps {
+  line: Point[]
+  height: number
+  colour: string
+  width: number
+  isDashed?: boolean
+}
+
+function RouteLine({ line, height, colour, width, isDashed = false }: RouteLineProps) {
+  const points = line.map((point) => at(point, height))
+  return (
+    <Line
+      points={points}
+      color={colour}
+      lineWidth={width}
+      dashed={isDashed}
+      dashSize={1.6}
+      gapSize={1.2}
+      depthTest={false}
+      renderOrder={1}
+      raycast={() => null}
+    />
+  )
+}
+
+interface RoomModelProps {
   planRoom: PlanRoom
   theme: Theme
   /** 1 for a large museum, less for a small one. */
   size: number
-  hasLabel: boolean
   onOpen: (roomId: string) => void
 }
 
-function RoomBlock({ planRoom, theme, size, hasLabel, onOpen }: RoomBlockProps) {
-  const { room, state, middle } = planRoom
+function RoomModel({ planRoom, theme, size, onOpen }: RoomModelProps) {
+  const { room, state, collection, artwork } = planRoom
   const [isHovered, setIsHovered] = useState(false)
-  const height = (BASE_HEIGHT[room.kind] + EXTRA_HEIGHT[state]) * size
-  const [block, edges] = useMemo(() => {
-    const geometry = new ExtrudeGeometry(new Shape(room.polygon.map(([x, y]) => new Vector2(x, y))), {
-      depth: height,
-      bevelEnabled: false,
-    }).rotateX(-Math.PI / 2)
-    return [geometry, new EdgesGeometry(geometry, 30)]
-  }, [room, height])
+  const wallHeight = WALL_HEIGHT[artwork ? 'guide' : collection ? 'collection' : 'none'] * size
+  const [floor, walls] = useMemo(() => {
+    const toPoints = (points: Point[]) => {
+      const turned = points.map(([x, y]) => new Vector2(x, y))
+      // three.js only turns the inner side of a wall to the inside when the outline goes against the clock.
+      return ShapeUtils.isClockWise(turned) ? turned.reverse() : turned
+    }
+    const inside = insetOutline(room.polygon, WALL_WIDTH * size)
+    const ring = new Shape(toPoints(room.polygon))
+    ring.holes.push(new Path(toPoints(inside)))
+    const raise = (shape: Shape, depth: number) =>
+      new ExtrudeGeometry(shape, { depth, bevelEnabled: false }).rotateX(-Math.PI / 2)
+    return [raise(new Shape(toPoints(inside)), FLOOR_HEIGHT * size), raise(ring, FLOOR_HEIGHT * size + wallHeight)]
+  }, [room, wallHeight, size])
   useEffect(
     () => () => {
-      block.dispose()
-      edges.dispose()
+      floor.dispose()
+      walls.dispose()
     },
-    [block, edges],
+    [floor, walls],
   )
 
-  const { fill, text } = coloursOf(room.kind, state, theme)
-  const colour = useMemo(() => new Color(fill).lerp(new Color(theme.ink), isHovered ? 0.25 : 0), [fill, theme, isHovered])
-  const label = state === 'visited' ? `✓ ${room.number}` : room.number
-  const isMarked = state === 'current' || state === 'next'
-  const labelSize = isMarked ? 9 * size : labelHeight(planRoom, 5.5)
+  const colours = useMemo(() => {
+    const tones = planTones(collection?.color)
+    const ink = new Color(theme.ink)
+    const fill = new Color(artwork ? tones.lit : tones.dim)
+    if (state === 'current') fill.lerp(ink, 0.35)
+    if (state === 'visited') fill.lerp(new Color(tones.dim), 0.6)
+    if (isHovered) fill.lerp(ink, 0.25)
+    return { floor: fill, walls: fill.clone().lerp(ink, state === 'next' || state === 'current' ? 1 : 0.28) }
+  }, [collection, artwork, state, theme, isHovered])
 
   const open = (event: ThreeEvent<MouseEvent>) => {
     event.stopPropagation()
@@ -155,75 +238,23 @@ function RoomBlock({ planRoom, theme, size, hasLabel, onOpen }: RoomBlockProps) 
   }
 
   return (
-    <group>
-      <mesh
-        geometry={block}
-        onClick={open}
-        onPointerOver={(event) => {
-          event.stopPropagation()
-          if (event.pointerType === 'mouse') setIsHovered(true)
-          document.body.style.cursor = 'pointer'
-        }}
-        onPointerOut={() => {
-          setIsHovered(false)
-          document.body.style.cursor = ''
-        }}
-      >
-        <meshLambertMaterial color={colour} />
+    <group
+      onClick={open}
+      onPointerOver={(event) => {
+        event.stopPropagation()
+        if (event.pointerType === 'mouse') setIsHovered(true)
+        document.body.style.cursor = 'pointer'
+      }}
+      onPointerOut={() => {
+        setIsHovered(false)
+        document.body.style.cursor = ''
+      }}
+    >
+      <mesh geometry={floor} receiveShadow>
+        <meshLambertMaterial color={colours.floor} />
       </mesh>
-      <lineSegments geometry={edges} raycast={() => null}>
-        <lineBasicMaterial color={theme.wallDeep} />
-      </lineSegments>
-      {hasLabel && (
-        <Label
-          text={label}
-          colour={text}
-          // It stands on the roof, so a taller room in front hides it.
-          position={at(middle, height + labelSize / 2)}
-          size={labelSize}
-          isOnTop={isMarked}
-        />
-      )}
-      {state === 'current' && <Pin position={at(middle, height + 9 * size)} size={size} colour={theme.ink} />}
-    </group>
-  )
-}
-
-function coloursOf(kind: PlanRoom['room']['kind'], state: PlanRoom['state'], theme: Theme) {
-  if (state === 'current') return { fill: theme.ink, text: theme.wallDeep }
-  if (state === 'next') return { fill: theme.signal, text: theme.wallDeep }
-  if (state === 'visited') return { fill: theme.wall, text: theme.ink }
-  return kind === 'gallery' ? { fill: theme.gallery, text: theme.wallDeep } : { fill: theme.passage, text: theme.ink }
-}
-
-interface LabelProps {
-  text: string
-  colour: string
-  position: [number, number, number]
-  size: number
-  isOnTop: boolean
-}
-
-function Label({ text, colour, position, size, isOnTop }: LabelProps) {
-  const { texture, aspect } = useMemo(() => labelTexture(text, colour), [text, colour])
-  useEffect(() => () => texture.dispose(), [texture])
-  return (
-    <sprite position={position} scale={[size * aspect, size, 1]} renderOrder={2} raycast={() => null}>
-      <spriteMaterial map={texture} depthTest={!isOnTop} depthWrite={false} transparent />
-    </sprite>
-  )
-}
-
-function Pin({ position, size, colour }: { position: [number, number, number]; size: number; colour: string }) {
-  return (
-    <group position={position} scale={size}>
-      <mesh position={[0, 6, 0]} rotation={[Math.PI, 0, 0]} raycast={() => null}>
-        <coneGeometry args={[3, 9, 24]} />
-        <meshLambertMaterial color={colour} />
-      </mesh>
-      <mesh position={[0, 12, 0]} raycast={() => null}>
-        <sphereGeometry args={[4, 24, 16]} />
-        <meshLambertMaterial color={colour} />
+      <mesh geometry={walls} castShadow receiveShadow>
+        <meshLambertMaterial color={colours.walls} />
       </mesh>
     </group>
   )
@@ -232,30 +263,33 @@ function Pin({ position, size, colour }: { position: [number, number, number]; s
 interface CameraControlsProps {
   scene: PlanScene
   outline: Point[]
+  bounds: ReturnType<typeof boundsOf>
   size: number
   ref: Ref<PlanCamera>
-  onNearChange: (isNear: boolean) => void
+  labels: RefObject<HTMLDivElement | null>
 }
 
 type CameraView = { position: Vector3; target: Vector3 }
 
-function CameraControls({ scene, outline, size: planSize, ref, onNearChange }: CameraControlsProps) {
+function CameraControls({ scene, outline, bounds, size: planSize, ref, labels }: CameraControlsProps) {
   const controls = useRef<ComponentRef<typeof OrbitControls>>(null)
   const goal = useRef<CameraView>(undefined)
   const camera = useThree((state) => state.camera) as PerspectiveCamera
   const size = useThree((state) => state.size)
   const invalidate = useThree((state) => state.invalidate)
-  const bounds = useMemo(() => boundsOf(outline), [outline])
+  const layOutLabels = useLabelLayout(scene, labels, at)
   const here = scene.rooms.find(({ state }) => state === 'current')?.middle
 
   const wholeView = useCallback(
     (direction: Vector3): CameraView => {
-      const floor = outline.map((point) => new Vector3(...at(point, 0)))
-      const target = centreSeenFrom(floor, direction)
-      const roofs = outline.map((point) => new Vector3(...at(point, BASE_HEIGHT.gallery * planSize)))
-      const points = [...floor, ...roofs].map((point) => point.sub(target))
-      const distance = fitDistance(points, direction, FIELD_OF_VIEW, size.width / size.height)
-      return { target, position: direction.clone().multiplyScalar(distance * 1.06).add(target) }
+      const points = outline.flatMap((point) =>
+        [0, WALL_HEIGHT.guide * planSize].map((height) => new Vector3(...at(point, height))),
+      )
+      const margin = MARGIN[size.width > size.height ? 'wide' : 'tall']
+      const [width, height] = [size.width - 2 * margin.x, size.height - 2 * margin.y]
+      // The margin makes the angle that the plan can use smaller.
+      const angle = 2 * Math.atan(Math.tan(MathUtils.degToRad(FIELD_OF_VIEW / 2)) * (height / size.height))
+      return frameView(points, direction, MathUtils.radToDeg(angle), width / height)
     },
     [outline, planSize, size.width, size.height],
   )
@@ -272,7 +306,7 @@ function CameraControls({ scene, outline, size: planSize, ref, onNearChange }: C
     (direction: Vector3, [x, y]: Point): CameraView => {
       const whole = wholeView(direction)
       const target = new Vector3(x, 0, -y)
-      return { target, position: whole.position.sub(whole.target).multiplyScalar(0.45).add(target) }
+      return { target, position: whole.position.sub(whole.target).multiplyScalar(0.42).add(target) }
     },
     [wholeView],
   )
@@ -318,6 +352,7 @@ function CameraControls({ scene, outline, size: planSize, ref, onNearChange }: C
   }, [wholeView, roomView, firstDirection, here?.[0], here?.[1]])
 
   useFrame((_, delta) => {
+    layOutLabels(camera, size)
     if (!goal.current) return
     const { position, target } = goal.current
     // Frames on demand: the first one can come after a long pause.
@@ -350,8 +385,6 @@ function CameraControls({ scene, outline, size: planSize, ref, onNearChange }: C
         const { target } = controls.current!
         target.x = MathUtils.clamp(target.x, bounds.minX, bounds.maxX)
         target.z = MathUtils.clamp(target.z, -bounds.maxY, -bounds.minY)
-        const metresOnScreen = 2 * camera.position.distanceTo(target) * Math.tan(MathUtils.degToRad(FIELD_OF_VIEW / 2))
-        onNearChange(size.height / metresOnScreen >= PASSAGE_LABEL_PIXELS_PER_METRE)
       }}
     />
   )

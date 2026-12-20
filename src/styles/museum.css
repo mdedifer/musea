@@ -14,18 +14,13 @@
 .museum-title {
   display: grid;
   gap: 0.5rem;
-  padding-top: 0.75rem;
-  margin-bottom: -1.25rem;
+  margin-bottom: -1.5rem;
 }
 
 .museum-title h1 {
-  font-size: clamp(2.5rem, 12vw, 4.5rem);
+  font-size: clamp(2rem, 9vw, 3.25rem);
   letter-spacing: -0.025em;
-  line-height: 0.95;
-}
-
-.museum-title p {
-  color: var(--ink-soft);
+  line-height: 1;
 }
 
 /* Route */
@@ -33,64 +28,6 @@
 .route {
   display: grid;
   gap: 1.25rem;
-}
-
-.times {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 0.5rem;
-}
-
-.times legend {
-  padding: 0;
-  margin-bottom: 1rem;
-}
-
-.times label {
-  display: grid;
-  justify-items: center;
-  align-content: center;
-  min-height: 5.5rem;
-  border: 1px solid var(--wall-edge);
-  border-radius: 2px;
-  transition: background-color 160ms, color 160ms;
-}
-
-.times b {
-  font-size: 2.5rem;
-  font-variation-settings: 'FLAR' 100;
-  font-weight: 500;
-  line-height: 1;
-}
-
-.times input {
-  position: absolute;
-  opacity: 0;
-}
-
-.times label:has(:checked) {
-  background: var(--ink);
-  border-color: var(--ink);
-  color: var(--wall-deep);
-}
-
-.times label:has(:focus-visible) {
-  outline: 3px solid var(--signal);
-  outline-offset: 3px;
-}
-
-.start-room {
-  display: grid;
-  gap: 0.375rem;
-}
-
-.start-room select {
-  width: 100%;
-  min-height: 3rem;
-  padding: 0 0.75rem;
-  border: 1px solid var(--wall-edge);
-  border-radius: 2px;
-  background: var(--wall-deep);
 }
 
 .stops a,
@@ -128,7 +65,7 @@
 }
 
 .stops [data-state='next'] a {
-  color: var(--signal);
+  color: var(--ink);
 }
 
 .stops [data-state='visited'] b {
@@ -193,7 +130,14 @@
     grid-column: 2;
     padding-inline: 0;
   }
+  .museum-free {
+    grid-template-rows: auto 1fr;
+    padding-top: 2rem;
+  }
+  .museum-main.museum-free > .plan {
+    grid-row: 1 / 3;
+  }
   .plan-view {
-    height: min(54svh, 44rem);
+    height: min(62svh, 46rem);
   }
 }

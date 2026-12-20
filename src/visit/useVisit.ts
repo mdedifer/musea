@@ -1,7 +1,8 @@
 import { useMemo, useSyncExternalStore } from 'react'
 import type { Guide } from '../catalog/guide.ts'
 import { planRoute, type Route } from '../route/planRoute.ts'
-import { cleanVisit, emptyVisit, enterRoom, progressOf, startRoute, type Progress, type Visit } from './visit.ts'
+import type { Interest } from '../catalog/schema.ts'
+import { cleanVisit, endVisit, enterRoom, progressOf, startRoute, type Progress, type Visit } from './visit.ts'
 import { VisitStore } from './visitStore.ts'
 
 // localStorage itself can throw when the browser blocks site data.
@@ -21,7 +22,9 @@ export interface VisitControls {
   route: Route | undefined
   progress: Progress | undefined
   enter(roomId: string): void
-  start(minutes: number, startRoomId: string): void
+  /** Only without an active route: the route comes from it. */
+  like(interest: Interest): void
+  start(minutes: number, startRoomId: string, interest: Interest): void
   end(): void
 }
 
@@ -30,14 +33,15 @@ export function useVisit(guide: Guide): VisitControls {
   const saved = useSyncExternalStore(store.subscribe, () => store.get(museumId))
   return useMemo(() => {
     const visit = cleanVisit(saved, (roomId) => guide.room(roomId) !== undefined)
-    const route = visit.plan ? planRoute(guide.museum, visit.plan.startRoomId, visit.plan.minutes, guide.graph) : undefined
+    const route = visit.plan ? planRoute(guide.museum, visit.plan.startRoomId, visit.plan.minutes, visit.interest, guide.graph) : undefined
     return {
       visit,
       route,
       progress: route && progressOf(route, visit, guide.graph),
       enter: (roomId) => store.set(museumId, enterRoom(visit, roomId)),
-      start: (minutes, startRoomId) => store.set(museumId, startRoute(minutes, startRoomId)),
-      end: () => store.set(museumId, emptyVisit),
+      like: (interest) => store.set(museumId, { ...visit, interest }),
+      start: (minutes, startRoomId, interest) => store.set(museumId, startRoute(minutes, startRoomId, interest)),
+      end: () => store.set(museumId, endVisit(visit)),
     }
   }, [saved, guide, museumId])
 }

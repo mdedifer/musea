@@ -2,7 +2,7 @@ import { describe, expect, it, vi } from 'vitest'
 import type { Museum } from '../src/catalog/schema.ts'
 import { WalkingGraph } from '../src/route/graph.ts'
 import type { Route } from '../src/route/planRoute.ts'
-import { cleanVisit, emptyVisit, enterRoom, progressOf, roomStateOf, startRoute, type Visit } from '../src/visit/visit.ts'
+import { cleanVisit, emptyVisit, endVisit, enterRoom, progressOf, roomStateOf, startRoute, visitSchema, type Visit } from '../src/visit/visit.ts'
 import { VisitStore } from '../src/visit/visitStore.ts'
 
 const square = (id: string, x: number) => ({ id, polygon: [[x, 0], [x + 10, 0], [x + 10, 10], [x, 10]] })
@@ -12,7 +12,11 @@ const graph = new WalkingGraph({
 } as unknown as Museum)
 const stop = (roomId: string) => ({ roomId, artworkIds: [], lookMinutes: 1, walkMinutes: 1, path: [] })
 const route: Route = { startRoomId: 'a', stops: [stop('b'), stop('c'), stop('d')], lookMinutes: 3, walkMinutes: 3 }
-const visitOf = (currentRoomId: string | null, ...visitedRoomIds: string[]): Visit => ({ currentRoomId, visitedRoomIds, plan: null })
+const visitOf = (currentRoomId: string | null, ...visitedRoomIds: string[]): Visit => ({
+  ...emptyVisit,
+  currentRoomId,
+  visitedRoomIds,
+})
 
 describe('visit', () => {
   it('marks the room that the visitor leaves as visited', () => {
@@ -29,11 +33,11 @@ describe('visit', () => {
   })
 
   it('a new route starts from zero', () => {
-    expect(startRoute(30, 'a')).toEqual({ currentRoomId: 'a', visitedRoomIds: [], plan: { minutes: 30, startRoomId: 'a' } })
+    expect(startRoute(30, 'a', 'history')).toEqual({ interest: 'history', currentRoomId: 'a', visitedRoomIds: [], plan: { minutes: 30, startRoomId: 'a' } })
   })
 
   it('forgets rooms that the museum no longer has', () => {
-    const visit = { currentRoomId: 'x', visitedRoomIds: ['a', 'y'], plan: { minutes: 30, startRoomId: 'z' } }
+    const visit = { ...emptyVisit, currentRoomId: 'x', visitedRoomIds: ['a', 'y'], plan: { minutes: 30, startRoomId: 'z' } }
     expect(cleanVisit(visit, (id) => id === 'a')).toEqual(visitOf(null, 'a'))
   })
 
@@ -50,6 +54,15 @@ describe('visit', () => {
   it('a room between two stops does not send the visitor back', () => {
     const longer = { ...route, stops: [stop('b'), stop('c'), stop('e')] }
     expect(progressOf(longer, visitOf('d', 'a', 'c'), graph).next?.stop.roomId).toBe('e')
+  })
+
+  it('keeps the interest when the visit ends', () => {
+    expect(endVisit(startRoute(30, 'a', 'history'))).toEqual({ ...emptyVisit, interest: 'history' })
+  })
+
+  it('reads a visit from before the interests', () => {
+    const { interest, ...old } = visitOf('a')
+    expect(visitSchema.parse(old)).toEqual({ ...old, interest })
   })
 
   it('there is no next stop at the end', () => {

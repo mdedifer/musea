@@ -20,6 +20,13 @@
   padding: 0.25rem 0.5rem 0.25rem var(--gap);
 }
 
+.signature {
+  font-variation-settings: 'FLAR' 100;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 3rem;
+}
+
 .museum-back {
   display: flex;
   align-items: center;
@@ -89,7 +96,7 @@
 .visit-next {
   flex: 1;
   justify-content: space-between;
-  background: var(--signal);
+  background: var(--ink);
   color: var(--wall-deep);
 }
 

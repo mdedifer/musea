@@ -1,5 +1,6 @@
 import { WalkingGraph } from '../route/graph.ts'
-import type { Artist, Artwork, Museum, Room } from './schema.ts'
+import { priorityFor, type Interest } from '../interest/interest.ts'
+import type { Artist, Artwork, Collection, Museum, Room } from './schema.ts'
 
 /** A museum with the lookups that the screens share. */
 export class Guide {
@@ -8,6 +9,7 @@ export class Guide {
   private readonly rooms: Map<string, Room>
   private readonly artworks: Map<string, Artwork>
   private readonly artists: Map<string, Artist>
+  private readonly collections: Map<string, Collection>
 
   constructor(museum: Museum) {
     this.museum = museum
@@ -15,6 +17,7 @@ export class Guide {
     this.rooms = new Map(museum.rooms.map((room) => [room.id, room]))
     this.artworks = new Map(museum.artworks.map((artwork) => [artwork.id, artwork]))
     this.artists = new Map(museum.artists.map((artist) => [artist.id, artist]))
+    this.collections = new Map(museum.collections.map((collection) => [collection.id, collection]))
   }
 
   room(id: string | undefined | null): Room | undefined {
@@ -33,6 +36,18 @@ export class Guide {
     return this.museum.artworks.filter((artwork) => artwork.roomId === roomId)
   }
 
+  collectionOf(room: Room): Collection | undefined {
+    return room.collectionId ? this.collections.get(room.collectionId) : undefined
+  }
+
+  /** How the visitor can change floor from this room. */
+  waysUpFrom(roomId: string): 'stairs' | 'lift' | undefined {
+    const kinds = this.museum.connections
+      .filter(({ from, to }) => from === roomId || to === roomId)
+      .map(({ kind }) => kind)
+    return (['stairs', 'lift'] as const).find((kind) => kinds.includes(kind))
+  }
+
   roomsOn(floorId: string): Room[] {
     return this.museum.rooms.filter((room) => room.floorId === floorId).sort(byNumber)
   }
@@ -41,11 +56,16 @@ export class Guide {
     return this.museum.floors.find((floor) => floor.id === floorId)!.name
   }
 
-  /** The artwork that stands for the museum: the first must-see, from the entrance room if it has one. */
-  get cover(): Artwork {
+  /** The artwork that stands for an interest: a must-see that the general visit does not have, if there is one. */
+  coverFor(interest: Interest): Artwork {
     const { artworks, entranceRoomId } = this.museum
-    const mustSee = artworks.filter((artwork) => artwork.priority === 1)
-    return mustSee.find((artwork) => artwork.roomId === entranceRoomId) ?? mustSee[0] ?? artworks[0]
+    const mustSee = artworks.filter((artwork) => priorityFor(artwork, interest) === 1)
+    return (
+      (interest !== 'general' && mustSee.find((artwork) => artwork.priority !== 1)) ||
+      mustSee.find((artwork) => artwork.roomId === entranceRoomId) ||
+      mustSee[0] ||
+      artworks[0]
+    )
   }
 }
 
