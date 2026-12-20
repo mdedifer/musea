@@ -3,30 +3,48 @@ import type { Room } from './schema.ts'
 export type Point = [number, number]
 type Outline = Room['polygon']
 
-const GRID = 24
-
 /**
  * The point that stands for a room: for labels, for the route line and to measure the walk.
- * It is the centroid, or the innermost point when the centroid is outside, as in an L-shaped corridor.
+ * It is the centroid, or the innermost point when the centroid is outside or too close to a wall,
+ * as in an L-shaped corridor.
  */
 export function middleOf(outline: Outline): Point {
   const centre = centroid(outline)
-  if (contains(outline, centre)) return centre
+  const innermost = innermostPoint(outline)
+  return space(outline, centre) >= space(outline, innermost) / 2 ? centre : innermost
+}
 
+/**
+ * The point furthest from the walls. It divides the area in squares and only looks again inside
+ * the ones that can still hold a better point, as Mapbox polylabel does.
+ */
+function innermostPoint(outline: Outline): Point {
   const { minX, minY, maxX, maxY } = boundsOf(outline)
-  let best: Point = outline[0]
-  let bestDistance = -1
-  for (let i = 1; i < GRID; i++) {
-    for (let j = 1; j < GRID; j++) {
-      const point: Point = [minX + ((maxX - minX) * i) / GRID, minY + ((maxY - minY) * j) / GRID]
-      const distance = distanceToEdge(outline, point)
-      if (distance > bestDistance && contains(outline, point)) {
-        best = point
-        bestDistance = distance
-      }
-    }
+  const squareAt = (x: number, y: number, half: number) => {
+    const room = space(outline, [x, y])
+    return { x, y, half, room, best: room + half * Math.SQRT2 }
   }
-  return best
+  const half = Math.max(maxX - minX, maxY - minY) / 2
+  let winner = squareAt((minX + maxX) / 2, (minY + maxY) / 2, half)
+  const precision = half / 100
+  const pending = [winner]
+  while (pending.length > 0) {
+    const square = pending.pop()!
+    if (square.room > winner.room) winner = square
+    if (square.best - winner.room <= precision) continue
+    const quarter = square.half / 2
+    const parts = [-quarter, quarter].flatMap((dx) =>
+      [-quarter, quarter].map((dy) => squareAt(square.x + dx, square.y + dy, quarter)),
+    )
+    // The most promising square goes last, so it is the next one.
+    pending.push(...parts.sort((a, b) => a.room - b.room))
+  }
+  return [winner.x, winner.y]
+}
+
+/** Distance to the nearest wall, negative outside the room. */
+function space(outline: Outline, point: Point): number {
+  return distanceToEdge(outline, point) * (contains(outline, point) ? 1 : -1)
 }
 
 export function contains(outline: Outline, [x, y]: Point): boolean {
