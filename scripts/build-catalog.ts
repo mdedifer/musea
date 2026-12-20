@@ -38,9 +38,11 @@ export function buildCatalog(dataDir: string, outDir: string, dbPath = ':memory:
 }
 
 function findMissingFiles(museum: Museum, museumDir: string): string[] {
-  const images = museum.artworks
-    .filter((artwork) => !existsSync(join(museumDir, 'images', artwork.image.file)))
-    .map((artwork) => `artwork ${artwork.id} has no image file ${artwork.image.file}`)
+  const images = museum.artworks.flatMap((artwork) =>
+    [artwork.image.file, `small/${artwork.image.file}`]
+      .filter((file) => !existsSync(join(museumDir, 'images', file)))
+      .map((file) => `artwork ${artwork.id} has no image file ${file}`),
+  )
   const audio = museum.audio
     .filter((clip) => !existsSync(join(museumDir, 'audio', clip.file)))
     .map((clip) => `${clip.ownerType} ${clip.ownerId} has no audio file ${clip.file}`)
