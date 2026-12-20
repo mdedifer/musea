@@ -2,10 +2,5 @@ import { readFileSync } from 'node:fs'
 import { Guide } from '../src/catalog/guide.ts'
 import { museumSchema } from '../src/catalog/schema.ts'
 
-const read = (file: string) => JSON.parse(readFileSync(`data/prado/${file}.json`, 'utf8'))
-const lists = ['floors', 'collections', 'rooms', 'connections', 'artists', 'artworks']
-
-/** The museum of the first release, from its package. */
-export const prado = new Guide(
-  museumSchema.parse({ ...read('museum'), ...Object.fromEntries(lists.map((file) => [file, read(file)])) }),
-)
+/** The museum of the first release, as the browser receives it: the file that `npm run catalog` exports. */
+export const prado = new Guide(museumSchema.parse(JSON.parse(readFileSync('public/museums/prado/museum.json', 'utf8'))))
