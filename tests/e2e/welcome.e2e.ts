@@ -27,10 +27,10 @@ test.describe('direct entry', () => {
     await expect(page).toHaveURL(/\?tour=time$/)
     await expect(page.getByRole('heading', { level: 1, name: 'How much time do you have?' })).toBeFocused()
     await page.getByRole('button', { name: '30 min' }).click()
-    await expect(page).toHaveURL(/\?tour=interest$/)
+    await expect(page).toHaveURL(/\?tour=interest&minutes=30$/)
     await expect(page.getByRole('button', { name: /^Curiosities/ })).toContainText('Hidden details')
     await page.getByRole('button', { name: /^Curiosities/ }).click()
-    await expect(page).toHaveURL(/\?tour=route$/)
+    await expect(page).toHaveURL(/\?tour=route&minutes=30$/)
     await expect(page.getByRole('heading', { level: 1, name: '30 minutes: Curiosities' })).toBeVisible()
     await expect(page.locator('.tour-summary')).toHaveText(/^\d+ stops?, \d+ artworks?, about \d+ min$/)
 
@@ -43,9 +43,25 @@ test.describe('direct entry', () => {
   })
 
   test('a step opened from outside goes back to the step before it, inside the guide', async ({ page }) => {
-    await page.goto('/prado?tour=interest')
+    await page.goto('/prado?tour=interest&minutes=30')
     await page.getByRole('button', { name: 'Back', exact: true }).click()
     await expect(page).toHaveURL(/\/prado\?tour=time$/)
+    await expect(page.getByRole('button', { name: '30 min' })).toHaveAttribute('aria-pressed', 'true')
+  })
+
+  test('a reload keeps the time chosen, and a later step without it starts again from the time', async ({ page }) => {
+    await openWelcome(page)
+    await page.getByRole('button', { name: 'Start a guided tour' }).click()
+    await page.getByRole('button', { name: '30 min' }).click()
+    await page.reload()
+    await page.getByRole('button', { name: /^Highlights/ }).click()
+    await expect(page.getByRole('heading', { level: 1, name: '30 minutes: Highlights' })).toBeVisible()
+    await page.reload()
+    await expect(page.getByRole('heading', { level: 1, name: '30 minutes: Highlights' })).toBeVisible()
+
+    await page.goto('/prado?tour=route')
+    await expect(page).toHaveURL(/\/prado\?tour=time$/)
+    await expect(page.getByRole('heading', { level: 1, name: 'How much time do you have?' })).toBeVisible()
   })
 
   test('time and interest change the route of the summary', async ({ page }) => {

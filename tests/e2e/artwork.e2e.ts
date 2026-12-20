@@ -70,9 +70,9 @@ test.describe('interest on an artwork', () => {
   })
 
   test('the interest of the guided tour is the first text of the artwork', async ({ page }) => {
-    await page.goto('/prado?tour=interest')
+    await page.goto('/prado?tour=interest&minutes=60')
     await page.getByRole('button', { name: /^History/ }).click()
-    await expect(page).toHaveURL(/\?tour=route$/)
+    await expect(page).toHaveURL(/\?tour=route&minutes=60$/)
     await page.goto('/prado/work/P001174')
     await expect(page.getByRole('group', { name: 'Tell me about' }).getByRole('radio', { name: 'History' })).toBeChecked()
     await expect(page.locator('.story .prose')).toHaveText(textFor(meninas, 'history'))

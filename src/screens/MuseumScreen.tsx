@@ -1,8 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { useLocation, useNavigate, useSearchParams } from 'react-router'
+import { Navigate, useLocation, useNavigate, useSearchParams } from 'react-router'
 import { Plan } from '../plan/Plan.tsx'
 import { RoomList } from '../plan/RoomList.tsx'
-import { planRoute } from '../route/planRoute.ts'
+import { planRoute, ROUTE_MINUTES } from '../route/planRoute.ts'
 import { ActiveRoute } from '../route/RoutePanel.tsx'
 import { Scanner } from '../scan/Scanner.tsx'
 import { useScreen } from '../ui/useScreen.ts'
@@ -18,7 +18,11 @@ export function MuseumScreen() {
   const { interest } = visit
   const hereId = visit.currentRoomId ?? museum.entranceRoomId
   const [floorId, setFloorId] = useState(() => guide.room(hereId)!.floorId)
-  const [minutes, setMinutes] = useState(FIRST_MINUTES)
+  // The time chosen in the tour is in its address, so a reload or a shared step keeps it.
+  const [params] = useSearchParams()
+  const minutesInAddress = ROUTE_MINUTES.find((option) => String(option) === params.get('minutes'))
+  const [chosenMinutes, setMinutes] = useState<number>(minutesInAddress ?? FIRST_MINUTES)
+  const minutes = minutesInAddress ?? chosenMinutes
   const [startRoomId, setStartRoomId] = useState(hereId)
   const preview = useMemo(
     () => planRoute(museum, startRoomId, minutes, interest, guide.graph),
@@ -46,14 +50,15 @@ export function MuseumScreen() {
 
   // Each question of the tour is a step in the history, so the back button of the browser goes one step back.
   const navigate = useNavigate()
-  const [params] = useSearchParams()
   const step = TOUR_STEPS.find((name) => name === params.get('tour'))
-  const goTo = (next: TourStep) => void navigate({ search: `?tour=${next}` })
+  // The first question shows the last time chosen; the later ones carry it.
+  const searchOf = (next: TourStep, time: number = minutes) => (next === 'time' ? '?tour=time' : `?tour=${next}&minutes=${time}`)
+  const goTo = (next: TourStep, time: number = minutes) => void navigate({ search: searchOf(next, time) })
   const goBack = () => {
     // An address that someone opened at a step has no step before it in the history.
     if (key !== 'default') return void navigate(-1)
     const index = TOUR_STEPS.indexOf(step!)
-    void navigate({ search: index > 0 ? `?tour=${TOUR_STEPS[index - 1]}` : '' }, { replace: true })
+    void navigate({ search: index > 0 ? searchOf(TOUR_STEPS[index - 1]) : '' }, { replace: true })
   }
   const [scanning, setScanning] = useState(false)
 
@@ -61,6 +66,11 @@ export function MuseumScreen() {
     start(minutes, startRoomId, interest)
     setFloorId(guide.room(startRoomId)!.floorId)
     void navigate({ search: '', hash: '#plan' }, { replace: true })
+  }
+
+  // Without the time, the later questions would show a route that the visitor did not choose.
+  if ((step === 'interest' || step === 'route') && minutesInAddress === undefined) {
+    return <Navigate to={{ search: '?tour=time' }} replace />
   }
 
   if (step) {
@@ -73,7 +83,7 @@ export function MuseumScreen() {
           route={preview}
           onMinutes={(chosen) => {
             setMinutes(chosen)
-            goTo('interest')
+            goTo('interest', chosen)
           }}
           onInterest={(chosen) => {
             like(chosen)
