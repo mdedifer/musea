@@ -22,6 +22,20 @@ export async function qrReader(): Promise<ReadQr | undefined> {
   return libraryReader()
 }
 
+/** jsQR reads the pixels of a frame, so the frame goes through a small canvas first. */
 async function libraryReader(): Promise<ReadQr | undefined> {
-  return undefined
+  const { default: jsQR } = await import('jsqr')
+  const canvas = document.createElement('canvas')
+  const context = canvas.getContext('2d', { willReadFrequently: true })
+  if (!context) return undefined
+  return async (video) => {
+    // A smaller frame reads faster, and a QR code at arm's length is still large in it.
+    const scale = Math.min(1, 640 / Math.max(video.videoWidth, video.videoHeight))
+    canvas.width = Math.round(video.videoWidth * scale)
+    canvas.height = Math.round(video.videoHeight * scale)
+    if (canvas.width === 0 || canvas.height === 0) return undefined
+    context.drawImage(video, 0, 0, canvas.width, canvas.height)
+    const { data, width, height } = context.getImageData(0, 0, canvas.width, canvas.height)
+    return jsQR(data, width, height, { inversionAttempts: 'dontInvert' })?.data
+  }
 }
