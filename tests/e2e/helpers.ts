@@ -68,18 +68,25 @@ export async function playingClips(page: Page): Promise<string[]> {
   )
 }
 
-/** The welcome of the museum, with its choices ready. */
+/** The welcome of the museum, with its ways in ready. */
 export async function openWelcome(page: Page, museumId = 'prado') {
   await page.goto(`/${museumId}`)
-  await expect(page.locator('.welcome-actions').getByRole('button', { name: 'Start my route' })).toBeEnabled()
+  await expect(page.locator('.welcome-actions').getByRole('button', { name: 'Start a guided tour' })).toBeEnabled()
 }
 
-/** Chooses the time and starts the route from the welcome. */
-export async function startRoute(page: Page, minutes: 30 | 60 | 90, interest = 'Highlights') {
+/** Answers the questions of the guided tour, up to its summary. */
+export async function tourTo(page: Page, minutes: 30 | 60 | 90, interest = 'Highlights') {
   await openWelcome(page)
-  await page.getByRole('radio', { name: `${minutes} min` }).check()
-  await page.getByRole('radio', { name: interest }).check()
-  await page.locator('.welcome-actions').getByRole('button', { name: 'Start my route' }).click()
+  await page.getByRole('button', { name: 'Start a guided tour' }).click()
+  await page.getByRole('button', { name: `${minutes} min` }).click()
+  await page.getByRole('button', { name: new RegExp(`^${interest}`) }).click()
+  await expect(page.getByRole('heading', { level: 1, name: `${minutes} minutes: ${interest}` })).toBeVisible()
+}
+
+/** Chooses the time and the interest in the guided tour, and starts the route. */
+export async function startRoute(page: Page, minutes: 30 | 60 | 90, interest = 'Highlights') {
+  await tourTo(page, minutes, interest)
+  await page.getByRole('button', { name: 'Start my route' }).click()
   await expect(page.getByRole('navigation', { name: 'Your visit' })).toBeVisible()
 }
 

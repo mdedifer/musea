@@ -71,7 +71,7 @@ test('the text of the welcome does not wait for the code of the 3D plan', async 
   })
   await page.goto('/prado')
   await expect(page.getByRole('heading', { level: 1, name: 'Museo del Prado' })).toBeVisible()
-  await expect(page.locator('.welcome-actions').getByRole('button', { name: 'Start my route' })).toBeEnabled()
+  await expect(page.locator('.welcome-actions').getByRole('button', { name: 'Start a guided tour' })).toBeEnabled()
   await expect.poll(() => asked).toBe(true)
   await expect(page.locator('.plan-canvas')).toHaveCount(0)
   release()
