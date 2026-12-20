@@ -1,0 +1,42 @@
+[
+  {
+    "id": "spanish",
+    "name": "Spanish",
+    "color": "#f5a623"
+  },
+  {
+    "id": "goya",
+    "name": "Goya",
+    "color": "#ef5b4c"
+  },
+  {
+    "id": "nineteenth-century",
+    "name": "19th century",
+    "color": "#f78fc4"
+  },
+  {
+    "id": "flemish-dutch",
+    "name": "Flemish & Dutch",
+    "color": "#3fb97f"
+  },
+  {
+    "id": "italian",
+    "name": "Italian",
+    "color": "#4ea3f0"
+  },
+  {
+    "id": "french",
+    "name": "French",
+    "color": "#b184f7"
+  },
+  {
+    "id": "german",
+    "name": "German",
+    "color": "#c3ea55"
+  },
+  {
+    "id": "sculpture-decorative",
+    "name": "Sculpture & objects",
+    "color": "#a3abb8"
+  }
+]
