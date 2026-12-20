@@ -1,12 +1,897 @@
 [
   {
-    "from": "12",
+    "from": "71",
+    "to": "72",
+    "kind": "door"
+  },
+  {
+    "from": "72",
+    "to": "73",
+    "kind": "door"
+  },
+  {
+    "from": "72",
+    "to": "corridor-0a",
+    "kind": "door"
+  },
+  {
+    "from": "74",
+    "to": "corridor-0a",
+    "kind": "door"
+  },
+  {
+    "from": "74",
+    "to": "corridor-0b",
+    "kind": "door"
+  },
+  {
+    "from": "74",
+    "to": "corridor-0c",
+    "kind": "door"
+  },
+  {
+    "from": "47",
+    "to": "muses",
+    "kind": "door"
+  },
+  {
+    "from": "47",
+    "to": "corridor-0d",
+    "kind": "door"
+  },
+  {
+    "from": "47",
+    "to": "corridor-0e",
+    "kind": "door"
+  },
+  {
+    "from": "51",
+    "to": "50",
+    "kind": "door"
+  },
+  {
+    "from": "51",
+    "to": "52B",
+    "kind": "door"
+  },
+  {
+    "from": "51",
+    "to": "51B",
+    "kind": "door"
+  },
+  {
+    "from": "51",
+    "to": "stairs-0a",
+    "kind": "door"
+  },
+  {
+    "from": "51",
+    "to": "stairs-0b",
+    "kind": "door"
+  },
+  {
+    "from": "67",
+    "to": "66",
+    "kind": "door"
+  },
+  {
+    "from": "66",
+    "to": "65",
+    "kind": "door"
+  },
+  {
+    "from": "66",
+    "to": "corridor-0b",
+    "kind": "door"
+  },
+  {
+    "from": "65",
+    "to": "64",
+    "kind": "door"
+  },
+  {
+    "from": "64",
+    "to": "63",
+    "kind": "door"
+  },
+  {
+    "from": "75",
+    "to": "61B",
+    "kind": "door"
+  },
+  {
+    "from": "75",
+    "to": "corridor-0c",
+    "kind": "door"
+  },
+  {
+    "from": "49",
+    "to": "55B",
+    "kind": "door"
+  },
+  {
+    "from": "49",
+    "to": "56B",
+    "kind": "door"
+  },
+  {
+    "from": "49",
+    "to": "57B",
+    "kind": "door"
+  },
+  {
+    "from": "49",
+    "to": "corridor-0e",
+    "kind": "door"
+  },
+  {
+    "from": "49",
+    "to": "corridor-0f",
+    "kind": "door"
+  },
+  {
+    "from": "50",
+    "to": "corridor-0f",
+    "kind": "door"
+  },
+  {
+    "from": "50",
+    "to": "stairs-0b",
+    "kind": "door"
+  },
+  {
+    "from": "63B",
+    "to": "62B",
+    "kind": "door"
+  },
+  {
+    "from": "63B",
+    "to": "corridor-0c",
+    "kind": "door"
+  },
+  {
+    "from": "62B",
+    "to": "61B",
+    "kind": "door"
+  },
+  {
+    "from": "61B",
+    "to": "61",
+    "kind": "door"
+  },
+  {
+    "from": "55B",
+    "to": "56B",
+    "kind": "door"
+  },
+  {
+    "from": "55B",
+    "to": "55",
+    "kind": "door"
+  },
+  {
+    "from": "56B",
+    "to": "57B",
+    "kind": "door"
+  },
+  {
+    "from": "57B",
+    "to": "57",
+    "kind": "door"
+  },
+  {
+    "from": "63",
+    "to": "62",
+    "kind": "door"
+  },
+  {
+    "from": "63",
+    "to": "63A",
+    "kind": "door"
+  },
+  {
+    "from": "62",
+    "to": "61",
+    "kind": "door"
+  },
+  {
+    "from": "61",
+    "to": "60",
+    "kind": "door"
+  },
+  {
+    "from": "60",
+    "to": "60A",
+    "kind": "door"
+  },
+  {
+    "from": "60",
+    "to": "muses",
+    "kind": "door"
+  },
+  {
+    "from": "55",
+    "to": "56",
+    "kind": "door"
+  },
+  {
+    "from": "55",
+    "to": "55A",
+    "kind": "door"
+  },
+  {
+    "from": "55",
+    "to": "muses",
+    "kind": "door"
+  },
+  {
+    "from": "56",
+    "to": "57",
+    "kind": "door"
+  },
+  {
+    "from": "57",
+    "to": "58",
+    "kind": "door"
+  },
+  {
+    "from": "58",
+    "to": "58A",
+    "kind": "door"
+  },
+  {
+    "from": "63A",
+    "to": "62A",
+    "kind": "door"
+  },
+  {
+    "from": "62A",
+    "to": "61A",
+    "kind": "door"
+  },
+  {
+    "from": "61A",
+    "to": "60A",
+    "kind": "door"
+  },
+  {
+    "from": "55A",
+    "to": "56A",
+    "kind": "door"
+  },
+  {
+    "from": "56A",
+    "to": "57A",
+    "kind": "door"
+  },
+  {
+    "from": "57A",
+    "to": "58A",
+    "kind": "door"
+  },
+  {
+    "from": "52C",
+    "to": "52B",
+    "kind": "door"
+  },
+  {
+    "from": "52B",
+    "to": "52A",
+    "kind": "door"
+  },
+  {
+    "from": "51C",
+    "to": "51B",
+    "kind": "door"
+  },
+  {
+    "from": "51C",
+    "to": "stairs-0b",
+    "kind": "door"
+  },
+  {
+    "from": "51B",
+    "to": "51A",
+    "kind": "door"
+  },
+  {
+    "from": "muses",
+    "to": "jeronimos",
+    "kind": "door"
+  },
+  {
+    "from": "muses",
+    "to": "corridor-0d",
+    "kind": "door"
+  },
+  {
+    "from": "muses",
+    "to": "corridor-0e",
+    "kind": "door"
+  },
+  {
+    "from": "corridor-0c",
+    "to": "corridor-0d",
+    "kind": "door"
+  },
+  {
+    "from": "corridor-0e",
+    "to": "corridor-0f",
+    "kind": "door"
+  },
+  {
+    "from": "corridor-0f",
+    "to": "stairs-0b",
+    "kind": "door"
+  },
+  {
+    "from": "38",
+    "to": "37",
+    "kind": "door"
+  },
+  {
+    "from": "37",
+    "to": "36",
+    "kind": "door"
+  },
+  {
+    "from": "37",
+    "to": "corridor-1a",
+    "kind": "door"
+  },
+  {
+    "from": "36",
+    "to": "35",
+    "kind": "door"
+  },
+  {
+    "from": "35",
+    "to": "34",
+    "kind": "door"
+  },
+  {
+    "from": "35",
+    "to": "corridor-1a",
+    "kind": "door"
+  },
+  {
+    "from": "44",
+    "to": "43",
+    "kind": "door"
+  },
+  {
+    "from": "43",
+    "to": "42",
+    "kind": "door"
+  },
+  {
+    "from": "42",
+    "to": "41",
+    "kind": "door"
+  },
+  {
+    "from": "42",
+    "to": "1",
+    "kind": "door"
+  },
+  {
+    "from": "41",
+    "to": "40",
+    "kind": "door"
+  },
+  {
+    "from": "23",
+    "to": "22",
+    "kind": "door"
+  },
+  {
+    "from": "22",
+    "to": "21",
+    "kind": "door"
+  },
+  {
+    "from": "22",
+    "to": "corridor-1a",
+    "kind": "door"
+  },
+  {
+    "from": "21",
+    "to": "20",
+    "kind": "door"
+  },
+  {
+    "from": "20",
+    "to": "19",
+    "kind": "door"
+  },
+  {
+    "from": "19",
+    "to": "18",
+    "kind": "door"
+  },
+  {
+    "from": "6",
+    "to": "5",
+    "kind": "door"
+  },
+  {
+    "from": "6",
+    "to": "7",
+    "kind": "door"
+  },
+  {
+    "from": "5",
+    "to": "4",
+    "kind": "door"
+  },
+  {
+    "from": "4",
+    "to": "3",
+    "kind": "door"
+  },
+  {
+    "from": "4",
+    "to": "1",
+    "kind": "door"
+  },
+  {
+    "from": "3",
+    "to": "2",
+    "kind": "door"
+  },
+  {
+    "from": "39",
+    "to": "corridor-1a",
+    "kind": "door"
+  },
+  {
+    "from": "32",
     "to": "29",
     "kind": "door"
   },
   {
-    "from": "12",
-    "to": "56A",
+    "from": "32",
+    "to": "corridor-1a",
+    "kind": "door"
+  },
+  {
+    "from": "1",
+    "to": "24",
+    "kind": "door"
+  },
+  {
+    "from": "1",
+    "to": "stairs-1a",
+    "kind": "door"
+  },
+  {
+    "from": "1",
+    "to": "stairs-1b",
+    "kind": "door"
+  },
+  {
+    "from": "29",
+    "to": "28",
+    "kind": "door"
+  },
+  {
+    "from": "29",
+    "to": "16B",
+    "kind": "door"
+  },
+  {
+    "from": "29",
+    "to": "corridor-1a",
+    "kind": "door"
+  },
+  {
+    "from": "29",
+    "to": "corridor-1b",
+    "kind": "door"
+  },
+  {
+    "from": "28",
+    "to": "27",
+    "kind": "door"
+  },
+  {
+    "from": "28",
+    "to": "16B",
+    "kind": "door"
+  },
+  {
+    "from": "28",
+    "to": "corridor-1b",
+    "kind": "door"
+  },
+  {
+    "from": "28",
+    "to": "corridor-1d",
+    "kind": "door"
+  },
+  {
+    "from": "27",
+    "to": "26",
+    "kind": "door"
+  },
+  {
+    "from": "27",
+    "to": "12",
+    "kind": "door"
+  },
+  {
+    "from": "27",
+    "to": "corridor-1b",
+    "kind": "door"
+  },
+  {
+    "from": "27",
+    "to": "corridor-1c",
+    "kind": "door"
+  },
+  {
+    "from": "27",
+    "to": "corridor-1d",
+    "kind": "door"
+  },
+  {
+    "from": "27",
+    "to": "corridor-1e",
+    "kind": "door"
+  },
+  {
+    "from": "26",
+    "to": "25",
+    "kind": "door"
+  },
+  {
+    "from": "26",
+    "to": "9B",
+    "kind": "door"
+  },
+  {
+    "from": "26",
+    "to": "corridor-1c",
+    "kind": "door"
+  },
+  {
+    "from": "26",
+    "to": "corridor-1e",
+    "kind": "door"
+  },
+  {
+    "from": "25",
+    "to": "24",
+    "kind": "door"
+  },
+  {
+    "from": "25",
+    "to": "9B",
+    "kind": "door"
+  },
+  {
+    "from": "25",
+    "to": "corridor-1c",
+    "kind": "door"
+  },
+  {
+    "from": "16B",
+    "to": "18",
+    "kind": "door"
+  },
+  {
+    "from": "10B",
+    "to": "9B",
+    "kind": "door"
+  },
+  {
+    "from": "10B",
+    "to": "10",
+    "kind": "door"
+  },
+  {
+    "from": "9B",
+    "to": "8B",
+    "kind": "door"
+  },
+  {
+    "from": "8B",
+    "to": "8",
+    "kind": "door"
+  },
+  {
+    "from": "18",
+    "to": "17",
+    "kind": "door"
+  },
+  {
+    "from": "18",
+    "to": "18A",
+    "kind": "door"
+  },
+  {
+    "from": "17",
+    "to": "16",
+    "kind": "door"
+  },
+  {
+    "from": "16",
+    "to": "15",
+    "kind": "door"
+  },
+  {
+    "from": "15",
+    "to": "14",
+    "kind": "door"
+  },
+  {
+    "from": "15",
+    "to": "15A",
+    "kind": "door"
+  },
+  {
+    "from": "14",
+    "to": "12",
+    "kind": "door"
+  },
+  {
+    "from": "14",
+    "to": "corridor-1d",
+    "kind": "door"
+  },
+  {
+    "from": "11",
+    "to": "10",
+    "kind": "door"
+  },
+  {
+    "from": "11",
+    "to": "12",
+    "kind": "door"
+  },
+  {
+    "from": "11",
+    "to": "corridor-1e",
+    "kind": "door"
+  },
+  {
+    "from": "10",
+    "to": "9",
+    "kind": "door"
+  },
+  {
+    "from": "10",
+    "to": "10A",
+    "kind": "door"
+  },
+  {
+    "from": "9",
+    "to": "8",
+    "kind": "door"
+  },
+  {
+    "from": "8",
+    "to": "7",
+    "kind": "door"
+  },
+  {
+    "from": "7",
+    "to": "7A",
+    "kind": "door"
+  },
+  {
+    "from": "18A",
+    "to": "17A",
+    "kind": "door"
+  },
+  {
+    "from": "17A",
+    "to": "16A",
+    "kind": "door"
+  },
+  {
+    "from": "16A",
+    "to": "15A",
+    "kind": "door"
+  },
+  {
+    "from": "10A",
+    "to": "9A",
+    "kind": "door"
+  },
+  {
+    "from": "9A",
+    "to": "8A",
+    "kind": "door"
+  },
+  {
+    "from": "8A",
+    "to": "7A",
+    "kind": "door"
+  },
+  {
+    "from": "86",
+    "to": "87",
+    "kind": "door"
+  },
+  {
+    "from": "87",
+    "to": "88",
+    "kind": "door"
+  },
+  {
+    "from": "87",
+    "to": "corridor-2a",
+    "kind": "door"
+  },
+  {
+    "from": "88",
+    "to": "89",
+    "kind": "door"
+  },
+  {
+    "from": "79",
+    "to": "78",
+    "kind": "door"
+  },
+  {
+    "from": "79",
+    "to": "stairs-2b",
+    "kind": "door"
+  },
+  {
+    "from": "78",
+    "to": "77",
+    "kind": "door"
+  },
+  {
+    "from": "77",
+    "to": "76",
+    "kind": "door"
+  },
+  {
+    "from": "76",
+    "to": "corridor-2b",
+    "kind": "door"
+  },
+  {
+    "from": "90",
+    "to": "91",
+    "kind": "door"
+  },
+  {
+    "from": "91",
+    "to": "92",
+    "kind": "door"
+  },
+  {
+    "from": "91",
+    "to": "corridor-2a",
+    "kind": "door"
+  },
+  {
+    "from": "92",
+    "to": "93",
+    "kind": "door"
+  },
+  {
+    "from": "93",
+    "to": "94",
+    "kind": "door"
+  },
+  {
+    "from": "80",
+    "to": "81",
+    "kind": "door"
+  },
+  {
+    "from": "81",
+    "to": "82",
+    "kind": "door"
+  },
+  {
+    "from": "82",
+    "to": "83",
+    "kind": "door"
+  },
+  {
+    "from": "83",
+    "to": "corridor-2b",
+    "kind": "door"
+  },
+  {
+    "from": "85",
+    "to": "corridor-2a",
+    "kind": "door"
+  },
+  {
+    "from": "85",
+    "to": "stairs-2a",
+    "kind": "door"
+  },
+  {
+    "from": "79B",
+    "to": "stairs-2b",
+    "kind": "door"
+  },
+  {
+    "from": "C",
+    "to": "D",
+    "kind": "door"
+  },
+  {
+    "from": "79B",
+    "to": "80",
+    "kind": "door"
+  },
+  {
+    "from": "stairs-0a",
+    "to": "stairs-1a",
+    "kind": "stairs"
+  },
+  {
+    "from": "stairs-1a",
+    "to": "stairs-2b",
+    "kind": "stairs"
+  },
+  {
+    "from": "stairs-0b",
+    "to": "stairs-1b",
+    "kind": "stairs"
+  },
+  {
+    "from": "corridor-0d",
+    "to": "corridor-1d",
+    "kind": "stairs"
+  },
+  {
+    "from": "corridor-0e",
+    "to": "corridor-1e",
+    "kind": "lift"
+  },
+  {
+    "from": "corridor-0a",
+    "to": "corridor-1a",
+    "kind": "lift"
+  },
+  {
+    "from": "corridor-1a",
+    "to": "corridor-2a",
+    "kind": "lift"
+  },
+  {
+    "from": "corridor-1a",
+    "to": "stairs-2a",
+    "kind": "stairs"
+  },
+  {
+    "from": "51",
+    "to": "1",
+    "kind": "lift"
+  },
+  {
+    "from": "1",
+    "to": "corridor-2b",
+    "kind": "lift"
+  },
+  {
+    "from": "jeronimos",
+    "to": "C",
+    "kind": "lift"
+  },
+  {
+    "from": "jeronimos",
+    "to": "C",
+    "kind": "stairs"
+  },
+  {
+    "from": "C",
+    "to": "cloister",
+    "kind": "lift"
+  },
+  {
+    "from": "C",
+    "to": "cloister",
     "kind": "stairs"
   }
 ]
