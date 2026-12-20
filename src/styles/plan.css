@@ -1,0 +1,188 @@
+/* Plan */
+
+.plan {
+  min-width: 0;
+}
+
+.plan > p {
+  padding: 1rem var(--gap) 0;
+}
+
+.plan-view {
+  position: relative;
+  height: min(52svh, 34rem);
+  background: var(--wall-deep);
+}
+
+.plan-canvas {
+  position: absolute !important;
+  inset: 0 0 3rem;
+  width: auto !important;
+  height: auto !important;
+}
+
+/* One finger turns the plan sideways. Up and down still scroll the page.
+   The controls of the plan write "none" inline, so this needs the priority. */
+.plan-canvas,
+.plan-canvas * {
+  touch-action: pan-y !important;
+}
+
+/* The tools have their own row, so they never cover a room. */
+.plan-tools {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  display: flex;
+}
+
+.plan-mode {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  min-height: 3rem;
+  padding: 0 0.25rem 0 var(--gap);
+  border: 0;
+  background: none;
+  font-size: 0.9375rem;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.floors {
+  display: flex;
+  overflow-x: auto;
+  background: var(--wall-deep);
+}
+
+.floors button {
+  flex: 1 0 auto;
+  min-height: 3.5rem;
+  padding: 0.25rem 0.75rem;
+  border: 0;
+  border-top: 3px solid var(--wall-lit);
+  background: none;
+  line-height: 1.2;
+}
+
+.floors button[aria-pressed='true'] {
+  border-color: var(--ink);
+  background: var(--wall-lit);
+  font-weight: 600;
+}
+
+.floors button:focus-visible {
+  outline-offset: -3px;
+}
+
+.floors small {
+  display: block;
+  font-weight: 400;
+  color: var(--signal);
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  padding: 0.75rem var(--gap) 0;
+  font-size: 0.9375rem;
+  color: var(--ink-soft);
+}
+
+.legend li {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.legend i {
+  width: 0.875rem;
+  height: 0.875rem;
+  border: 1px solid var(--wall-edge);
+}
+
+[data-swatch='current'] {
+  background: var(--ink);
+}
+[data-swatch='next'] {
+  background: var(--signal);
+}
+[data-swatch='visited'] {
+  background: linear-gradient(135deg, var(--wall-deep) 50%, var(--ink) 50% 62%, var(--wall-deep) 62%);
+}
+[data-swatch='gallery'] {
+  background: var(--gallery);
+}
+[data-swatch='passage'] {
+  background: var(--passage);
+}
+
+.flat-plan {
+  height: 100%;
+  overflow: auto;
+}
+
+.plan-view:has(.plan-mode) .flat-plan {
+  height: calc(100% - 3rem);
+}
+
+@media (max-width: 24rem) {
+  .plan-tools .icon-button {
+    width: 2.75rem;
+  }
+}
+
+.flat-plan svg {
+  width: max(100%, 56rem);
+  max-width: none;
+}
+
+.flat-room {
+  fill: var(--passage);
+  stroke: var(--wall-deep);
+  stroke-width: 0.5;
+  cursor: pointer;
+}
+.flat-room[data-kind='gallery'] {
+  fill: var(--gallery);
+}
+.flat-room[data-state='visited'] {
+  fill: var(--wall);
+  stroke: var(--wall-edge);
+}
+.flat-room[data-state='next'] {
+  fill: var(--signal);
+}
+.flat-room[data-state='current'] {
+  fill: var(--ink);
+}
+
+.flat-plan text {
+  fill: var(--ink);
+  font-weight: 600;
+  text-anchor: middle;
+  dominant-baseline: central;
+  pointer-events: none;
+}
+.flat-plan text[data-kind='gallery'],
+.flat-plan text:is([data-state='current'], [data-state='next']) {
+  fill: var(--wall-deep);
+}
+.flat-plan text[data-state='visited'] {
+  fill: var(--ink);
+}
+
+.flat-route,
+.flat-next {
+  fill: none;
+  stroke: var(--ink);
+  stroke-width: 0.6;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.flat-next {
+  stroke: var(--signal);
+  stroke-width: 1.4;
+}

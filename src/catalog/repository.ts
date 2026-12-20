@@ -12,24 +12,36 @@ export interface CatalogRepository {
 
 export class JsonCatalogRepository implements CatalogRepository {
   private readonly baseUrl: string
+  private index: Promise<MuseumInfo[]> | undefined
 
   constructor(baseUrl = '/museums') {
     this.baseUrl = baseUrl
   }
 
   async listMuseums(): Promise<MuseumInfo[]> {
-    const museums = museumIndexSchema.parse(await this.read('index.json'))
+    const museums = await this.readIndex()
     return museums.filter((museum) => museum.status === 'available')
   }
 
   async getMuseum(museumId: string): Promise<Museum | null> {
-    const index = museumIndexSchema.parse(await this.read('index.json'))
+    const index = await this.readIndex()
     if (!index.some((museum) => museum.id === museumId)) return null
     return museumSchema.parse(await this.read(`${museumId}/museum.json`))
   }
 
   imageUrl(museumId: string, file: string): string {
     return `${this.baseUrl}/${museumId}/images/${file}`
+  }
+
+  /** Every screen needs the index, so it loads once. A failure is not kept: the visitor can try again. */
+  private readIndex(): Promise<MuseumInfo[]> {
+    this.index ??= this.read('index.json')
+      .then((index) => museumIndexSchema.parse(index))
+      .catch((error: unknown) => {
+        this.index = undefined
+        throw error
+      })
+    return this.index
   }
 
   private async read(path: string): Promise<unknown> {
