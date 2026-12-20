@@ -1,22 +1,13 @@
-import { readFileSync } from 'node:fs'
 import { renderToStaticMarkup } from 'react-dom/server'
 import { MemoryRouter, Route as Screen, Routes } from 'react-router'
 import { describe, expect, it } from 'vitest'
-import { Guide } from '../src/catalog/guide.ts'
-import { museumSchema } from '../src/catalog/schema.ts'
 import { INTERESTS } from '../src/interest/interest.ts'
 import { planRoute } from '../src/route/planRoute.ts'
 import { doorName } from '../src/ui/roomText.ts'
 import { endRoute, enterRoom, progressOf, startRoute, type Visit } from '../src/visit/visit.ts'
 import { VisitBar } from '../src/visit/VisitBar.tsx'
+import { prado as guide } from './prado.ts'
 
-const read = (file: string) => JSON.parse(readFileSync(`data/prado/${file}.json`, 'utf8'))
-const guide = new Guide(
-  museumSchema.parse({
-    ...read('museum'),
-    ...Object.fromEntries(['floors', 'collections', 'rooms', 'connections', 'artists', 'artworks'].map((file) => [file, read(file)])),
-  }),
-)
 const { museum } = guide
 
 const progressIn = (visit: Visit) =>

@@ -1,4 +1,5 @@
 import { useState, type ReactNode } from 'react'
+import { Link } from 'react-router'
 import { useCatalog } from '../catalog/CatalogContext.tsx'
 import type { Guide } from '../catalog/guide.ts'
 import type { Artwork, MuseumInfo } from '../catalog/schema.ts'
@@ -36,9 +37,10 @@ export function Welcome({ guide, trip, route, onMinutes, onInterest, onStartRoom
         <button type="button" className="button button-main" onClick={onStart} disabled={artworks.length === 0}>
           Start my route
         </button>
-        <a className="button" href="#plan">
+        {/* Through the router, which also keeps the scroll of each screen. */}
+        <Link className="button" to="#plan">
           Just the plan
-        </a>
+        </Link>
       </div>
     </WelcomeFrame>
   )

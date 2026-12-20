@@ -42,6 +42,7 @@ The web app that a visitor uses in the museum. It covers FR-01 to FR-11, FR-13 a
 - The artworks have the size of the data, to scale with each other. An artwork without a size is 1 m high.
 - Their place on the wall is not real, because the sources do not give it. `hang.ts` spreads them in order, and the screen says that the place is approximate.
 - One finger turns the view. The arrows walk to each artwork, and a tap opens it.
+- The walls use the small photos. Only the artwork in front of the visitor has the large one, and each photo leaves the memory with its picture (`photo.ts`).
 - "On the walls" lists the same artworks in 2D. It is always there: for the keyboard, for screen readers and for a device without WebGL 2.
 
 ## Interest

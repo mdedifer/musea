@@ -1,11 +1,11 @@
-import { useTexture } from '@react-three/drei'
 import { Canvas, useFrame, useThree, type ThreeEvent } from '@react-three/fiber'
-import { Suspense, useEffect, useMemo, useRef } from 'react'
-import { CanvasTexture, DoubleSide, MathUtils, Shape, SRGBColorSpace, Vector3, type PerspectiveCamera } from 'three'
+import { useEffect, useMemo, useRef, useState } from 'react'
+import { CanvasTexture, DoubleSide, MathUtils, Shape, SRGBColorSpace, TextureLoader, Vector3, type PerspectiveCamera, type Texture } from 'three'
 import { contains, middleOf, type Point } from '../catalog/geometry.ts'
-import { resetCursor, SceneBoundary } from '../ui/scene3d.tsx'
+import { resetCursor } from '../ui/scene3d.tsx'
 import type { Theme } from '../ui/theme.ts'
 import type { Hung } from './hang.ts'
+import { openPhoto, type LoadTexture } from './photo.ts'
 
 const FIELD_OF_VIEW = 52
 const EYES = 1.6
@@ -129,19 +129,21 @@ interface PhotoProps {
 }
 
 /** A photo that does not load leaves its frame empty, or the small one in sight. The room stays. */
-function Photo(props: PhotoProps) {
-  return (
-    <SceneBoundary fallback={null}>
-      <Suspense fallback={null}>
-        <Painting {...props} />
-      </Suspense>
-    </SceneBoundary>
-  )
-}
-
-function Painting({ url, width, height, lift = 0 }: PhotoProps) {
-  const texture = useTexture(url)
-  texture.colorSpace = SRGBColorSpace
+function Photo({ url, width, height, lift = 0 }: PhotoProps) {
+  const invalidate = useThree((state) => state.invalidate)
+  const [texture, setTexture] = useState<Texture>()
+  useEffect(() => {
+    const close = openPhoto(loadTexture, url, (loaded) => {
+      loaded.colorSpace = SRGBColorSpace
+      setTexture(loaded)
+      invalidate()
+    })
+    return () => {
+      setTexture(undefined)
+      close()
+    }
+  }, [url, invalidate])
+  if (!texture) return null
   return (
     <mesh position-z={0.065 + lift}>
       <planeGeometry args={[width, height]} />
@@ -149,6 +151,8 @@ function Painting({ url, width, height, lift = 0 }: PhotoProps) {
     </mesh>
   )
 }
+
+const loadTexture: LoadTexture = (url, onLoad, onError) => new TextureLoader().load(url, onLoad, undefined, onError)
 
 function glowTexture(): CanvasTexture {
   const canvas = document.createElement('canvas')
