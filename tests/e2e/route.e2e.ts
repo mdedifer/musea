@@ -46,6 +46,8 @@ test.describe('route', () => {
     const origin = new URL(baseURL!).origin
     expect(requests.filter(({ url }) => new URL(url).origin !== origin)).toEqual([])
     expect(requests.filter(({ method }) => method !== 'GET')).toEqual([])
+    // Static files only: no address carries data of the visit.
+    expect(requests.filter(({ url }) => new URL(url).search !== '')).toEqual([])
     expect(await context.cookies()).toEqual([])
   })
 
