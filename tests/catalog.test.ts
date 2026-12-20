@@ -32,6 +32,10 @@ describe('build catalogue', () => {
     const exported = JSON.parse(readFileSync(join(out, 'demo', 'museum.json'), 'utf8'))
     expect(exported.rooms).toHaveLength(2)
     expect(exported.artworks[0].roomId).toBe('1')
+    expect(exported.artworks[0].stories.technique).toEqual({ text: 'A fictional technique text.', priority: 2 })
+    expect(exported.artworks[1].stories).toBeNull()
+    expect(exported.rooms[0].collectionId).toBe('fiction')
+    expect(exported.audio).toEqual([])
   })
 
   it('rejects an artwork in a room that does not exist', () => {
@@ -42,6 +46,17 @@ describe('build catalogue', () => {
   it('rejects a room without a way in', () => {
     change('connections', (rows) => rows.pop())
     expect(() => buildCatalog(data, out)).toThrow(/room 2 cannot be reached/)
+  })
+
+  it('rejects a room in a collection that does not exist', () => {
+    change('rooms', (rows) => (rows[0].collectionId = 'missing'))
+    expect(() => buildCatalog(data, out)).toThrow(/room 1 \/ 0: FOREIGN KEY/)
+  })
+
+  it('rejects audio without its file or its owner', () => {
+    const clip = { ownerType: 'artwork', ownerId: 'DEMO-9', interest: 'general', file: 'none.mp3', seconds: 3 }
+    writeFileSync(join(data, 'demo', 'audio.json'), JSON.stringify([clip]))
+    expect(() => buildCatalog(data, out)).toThrow(/unknown artwork DEMO-9[^]*no audio file none.mp3/)
   })
 
   it('rejects an artwork without its image file', () => {

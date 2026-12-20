@@ -23,7 +23,7 @@ export function buildCatalog(dataDir: string, outDir: string, dbPath = ':memory:
     const index = museumIds.map((museumId) => {
       insertMuseum(db, readPackage(join(dataDir, museumId), museumId))
       const museum = exportMuseum(db, museumId)
-      const problems = [...findProblems(museum), ...findMissingImages(museum, join(outDir, museumId, 'images'))]
+      const problems = [...findProblems(museum), ...findMissingFiles(museum, join(outDir, museumId))]
       if (problems.length > 0) throw new Error(`Museum "${museumId}":\n- ${problems.join('\n- ')}`)
       mkdirSync(join(outDir, museumId), { recursive: true })
       writeFileSync(join(outDir, museumId, 'museum.json'), JSON.stringify(museum))
@@ -37,21 +37,28 @@ export function buildCatalog(dataDir: string, outDir: string, dbPath = ':memory:
   }
 }
 
-function findMissingImages(museum: Museum, imagesDir: string): string[] {
-  return museum.artworks
-    .filter((artwork) => !existsSync(join(imagesDir, artwork.image.file)))
+function findMissingFiles(museum: Museum, museumDir: string): string[] {
+  const images = museum.artworks
+    .filter((artwork) => !existsSync(join(museumDir, 'images', artwork.image.file)))
     .map((artwork) => `artwork ${artwork.id} has no image file ${artwork.image.file}`)
+  const audio = museum.audio
+    .filter((clip) => !existsSync(join(museumDir, 'audio', clip.file)))
+    .map((clip) => `${clip.ownerType} ${clip.ownerId} has no audio file ${clip.file}`)
+  return [...images, ...audio]
 }
 
 function readPackage(dir: string, museumId: string): Museum {
   const read = (name: string) => JSON.parse(readFileSync(join(dir, `${name}.json`), 'utf8'))
+  const readOptional = (name: string) => (existsSync(join(dir, `${name}.json`)) ? read(name) : undefined)
   const parsed = museumSchema.safeParse({
     ...read('museum'),
     floors: read('floors'),
+    collections: readOptional('collections'),
     rooms: read('rooms'),
     connections: read('connections'),
     artists: read('artists'),
     artworks: read('artworks'),
+    audio: readOptional('audio'),
   })
   if (!parsed.success) {
     const issues = parsed.error.issues.map((issue) => `${issue.path.join('.')}: ${issue.message}`)
@@ -77,8 +84,9 @@ function insertMuseum(db: DatabaseSync, museum: Museum): void {
   }
   insert('museum', [[m, json(museumInfoSchema.parse(museum))]])
   insert('floor', museum.floors.map((f) => [m, f.id, f.level, f.name]))
+  insert('collection', museum.collections.map((c) => [m, c.id, c.name, c.color]))
   insert('room', museum.rooms.map((r) => [
-    m, r.id, r.floorId, r.number, r.kind, r.title, r.intro, json(r.polygon), json(r.sources),
+    m, r.id, r.floorId, r.number, r.kind, r.title, r.collectionId, r.intro, json(r.polygon), json(r.sources),
   ]))
   insert('connection', museum.connections.map((c) => [m, c.from, c.to, c.kind]))
   insert('artist', museum.artists.map((a) => [m, a.id, a.name, a.born, a.died]))
@@ -86,15 +94,27 @@ function insertMuseum(db: DatabaseSync, museum: Museum): void {
     m, a.id, a.roomId, a.artistId, a.title, a.originalTitle, a.kind, a.date, a.medium, a.dimensions,
     a.priority, a.minutes, a.summary, a.description, json(a.image), json(a.sources),
   ]))
+  insert('story', museum.artworks.flatMap((a) =>
+    Object.entries(a.stories ?? {}).map(([interest, story]) => [m, a.id, interest, story.text, story.priority]),
+  ))
+  insert('audio_clip', museum.audio.map((c) => [m, c.ownerType, c.ownerId, c.interest, c.file, c.seconds]))
 }
 
 function exportMuseum(db: DatabaseSync, museumId: string): Museum {
   const all = (sql: string) => db.prepare(sql).all(museumId) as Row[]
   const parse = (value: unknown) => JSON.parse(value as string)
+  const stories = new Map<unknown, Record<string, unknown>>()
+  for (const row of all('SELECT artwork_id, interest, text, priority FROM story WHERE museum_id = ?')) {
+    stories.set(row.artwork_id, {
+      ...stories.get(row.artwork_id),
+      [row.interest as string]: { text: row.text, priority: row.priority },
+    })
+  }
   return museumSchema.parse({
     ...parse(all('SELECT info FROM museum WHERE id = ?')[0].info),
     floors: all('SELECT id, level, name FROM floor WHERE museum_id = ? ORDER BY level'),
-    rooms: all(`SELECT id, floor_id AS floorId, number, kind, title, intro, polygon, sources
+    collections: all('SELECT id, name, color FROM collection WHERE museum_id = ? ORDER BY id'),
+    rooms: all(`SELECT id, floor_id AS floorId, number, kind, title, collection_id AS collectionId, intro, polygon, sources
       FROM room WHERE museum_id = ? ORDER BY id`)
       .map((row) => ({ ...row, polygon: parse(row.polygon), sources: parse(row.sources) })),
     connections: all(`SELECT from_room AS "from", to_room AS "to", kind
@@ -103,7 +123,14 @@ function exportMuseum(db: DatabaseSync, museumId: string): Museum {
     artworks: all(`SELECT id, room_id AS roomId, artist_id AS artistId, title, original_title AS originalTitle,
         kind, date, medium, dimensions, priority, minutes, summary, description, image, sources
       FROM artwork WHERE museum_id = ? ORDER BY room_id, priority, id`)
-      .map((row) => ({ ...row, image: parse(row.image), sources: parse(row.sources) })),
+      .map((row) => ({
+        ...row,
+        stories: stories.get(row.id) ?? null,
+        image: parse(row.image),
+        sources: parse(row.sources),
+      })),
+    audio: all(`SELECT owner_type AS ownerType, owner_id AS ownerId, interest, file, seconds
+      FROM audio_clip WHERE museum_id = ? ORDER BY owner_type, owner_id, interest`),
   })
 }
 

@@ -16,6 +16,15 @@ export function findProblems(museum: Museum): string[] {
     if (!roomsWithArtworks.has(room.id)) problems.push(`gallery ${room.id} has no artworks`)
   }
 
+  const artworkIds = new Set(museum.artworks.map((artwork) => artwork.id))
+  for (const clip of museum.audio) {
+    const owners = clip.ownerType === 'room' ? roomIds : artworkIds
+    if (!owners.has(clip.ownerId)) problems.push(`audio ${clip.file} belongs to unknown ${clip.ownerType} ${clip.ownerId}`)
+    if (clip.ownerType === 'room' && clip.interest !== 'general') {
+      problems.push(`audio ${clip.file} of a room must have the general interest`)
+    }
+  }
+
   const reached = new Set([museum.entranceRoomId])
   const pending = [museum.entranceRoomId]
   while (pending.length > 0) {
