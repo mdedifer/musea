@@ -1,9 +1,7 @@
-import { readFileSync } from 'node:fs'
 import { expect, it } from 'vitest'
+import { FIRST_COVER } from '../src/preloadCover.ts'
 import { prado } from './prado.ts'
 
 it('preloads the cover that the welcome shows to a new visitor', () => {
-  const page = readFileSync('index.html', 'utf8')
-  const { file } = prado.coverFor('general').image
-  expect(page).toContain(`link.href = '/museums/${prado.museum.id}/images/${file}'`)
+  expect(FIRST_COVER).toBe(`/museums/${prado.museum.id}/images/${prado.coverFor('general').image.file}`)
 })

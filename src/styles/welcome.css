@@ -30,13 +30,10 @@
 
 /* The light goes on close to the picture, and the visitor steps back to see all of it. */
 @keyframes step-back {
+  /* Dark, and not transparent: a browser counts the picture as painted from its first frame. */
   from {
-    opacity: 0;
-    filter: brightness(0.2);
+    filter: brightness(0.05);
     transform: scale(1.5);
-  }
-  30% {
-    opacity: 1;
   }
 }
 

@@ -9,23 +9,6 @@
     <!-- Every screen starts with this file. CatalogRepository asks for it when the code arrives. -->
     <link rel="preload" href="/museums/index.json" as="fetch" crossorigin="anonymous" />
     <link rel="icon" href="/icon.svg" type="image/svg+xml" />
-    <!-- The cover of the welcome waits for the code and two JSON files. On the welcome without a chosen interest,
-         its picture starts now. tests/cover.test.ts checks that it is the cover of the default interest. -->
-    <script>
-      ;(function () {
-        if (!/^\/(prado\/?)?$/.test(location.pathname)) return
-        try {
-          var visit = JSON.parse(localStorage.getItem('musea:visit:prado') || '{}')
-          if (visit.interest && visit.interest !== 'general') return
-        } catch (error) {}
-        var link = document.createElement('link')
-        link.rel = 'preload'
-        link.as = 'image'
-        link.href = '/museums/prado/images/P001174.jpg'
-        link.fetchPriority = 'high'
-        document.head.appendChild(link)
-      })()
-    </script>
   </head>
   <body>
     <div id="root"></div>
