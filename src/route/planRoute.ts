@@ -25,6 +25,7 @@ type Draft = { order: string[]; artworks: Map<string, Artwork[]>; look: number; 
 /**
  * Plans an open walk from the start room that never takes more than the given minutes.
  * Must-see artworks go in first; the next priorities only use the time that is left.
+ * It can walk through a passage, but it only stops in galleries.
  * The same input always gives the same route.
  */
 export function planRoute(museum: Museum, startRoomId: string, minutes: number, graph = new WalkingGraph(museum)): Route {
@@ -40,8 +41,9 @@ export function planRoute(museum: Museum, startRoomId: string, minutes: number, 
     return total
   }
 
+  const galleries = new Set(museum.rooms.filter((room) => room.kind === 'gallery').map((room) => room.id))
   for (const priority of [1, 2, 3]) {
-    const pending = museum.artworks.filter((artwork) => artwork.priority === priority)
+    const pending = museum.artworks.filter((artwork) => artwork.priority === priority && galleries.has(artwork.roomId))
     while (pending.length > 0) {
       let best: { index: number; order: string[]; walk: number; cost: number } | undefined
       pending.forEach((artwork, index) => {

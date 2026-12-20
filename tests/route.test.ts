@@ -4,8 +4,8 @@ import { WalkingGraph } from '../src/route/graph.ts'
 import { planRoute, type Route } from '../src/route/planRoute.ts'
 
 // Rooms are 10 m squares in a row, so one door is 10 m: 0.2 minutes.
-const room = (id: string, x: number, floorId = '0') =>
-  ({ id, floorId, polygon: [[x, 0], [x + 10, 0], [x + 10, 10], [x, 10]] }) as unknown as Room
+const room = (id: string, x: number, floorId = '0', kind: Room['kind'] = 'gallery') =>
+  ({ id, floorId, kind, polygon: [[x, 0], [x + 10, 0], [x + 10, 10], [x, 10]] }) as unknown as Room
 const work = (id: string, roomId: string, priority: 1 | 2 | 3, minutes: number) =>
   ({ id, roomId, priority, minutes }) as Artwork
 const door = (from: string, to: string, kind: Connection['kind'] = 'door'): Connection => ({ from, to, kind })
@@ -76,8 +76,10 @@ describe('route', () => {
     expect(seen(planRoute(data, 'a', 30))).toEqual(['B'])
   })
 
-  it('starts at and walks through rooms without artworks, but does not stop there', () => {
-    const route = planRoute(museum(row, rowDoors, [work('C', 'c', 1, 2)]), 'a', 30)
+  it('starts at and walks through passages, but does not stop there', () => {
+    const rooms = [room('a', 0, '0', 'passage'), room('b', 10, '0', 'passage'), room('c', 20)]
+    const works = [work('B', 'b', 1, 2), work('C', 'c', 1, 2)]
+    const route = planRoute(museum(rooms, rowDoors.slice(0, 2), works), 'a', 30)
     expect(order(route)).toEqual(['c'])
     expect(route.stops[0].path).toEqual(['a', 'b', 'c'])
   })
@@ -99,7 +101,7 @@ describe('route', () => {
     const doors: Connection[] = []
     for (let i = 0; i < 100; i++) {
       const [x, y] = [(i % 10) * 10, Math.floor(i / 10) * 10]
-      rooms.push({ id: `${i}`, floorId: '0', polygon: [[x, y], [x + 10, y], [x + 10, y + 10], [x, y + 10]] } as unknown as Room)
+      rooms.push({ id: `${i}`, floorId: '0', kind: 'gallery', polygon: [[x, y], [x + 10, y], [x + 10, y + 10], [x, y + 10]] } as unknown as Room)
       if (i % 10 < 9) doors.push(door(`${i}`, `${i + 1}`))
       if (i < 90) doors.push(door(`${i}`, `${i + 10}`))
     }
@@ -115,6 +117,19 @@ describe('route', () => {
         expect(walk + look).toBeLessThanOrEqual(minutes + 1e-9)
         expect(total(route)).toBeCloseTo(walk + look)
         expect(new Set(order(route)).size).toBe(route.stops.length)
+      }
+    })
+
+    it.each(rooms.filter((_, i) => i % 9 === 0).map(({ id }) => id))('has no detour that a turn removes, from room %s', (start) => {
+      const graph = new WalkingGraph(data)
+      const walk = (stops: string[]) =>
+        stops.reduce((sum, roomId, i) => sum + graph.leg(i === 0 ? start : stops[i - 1], roomId)!.minutes, 0)
+      const stops = order(planRoute(data, start, 90))
+      for (let from = 0; from < stops.length - 1; from++) {
+        for (let to = from + 2; to <= stops.length; to++) {
+          const other = [...stops.slice(0, from), ...stops.slice(from, to).reverse(), ...stops.slice(to)]
+          expect(walk(other)).toBeGreaterThanOrEqual(walk(stops) - 1e-9)
+        }
       }
     })
 
