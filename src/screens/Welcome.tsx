@@ -61,7 +61,6 @@ export function WelcomeFrame(props: { museum: MuseumInfo; cover?: ReactNode; has
         </h1>
         <p className="welcome-tagline">Audio guide by Musea</p>
         {children ?? <div className="welcome-wait" role="status">Opening the museum…</div>}
-        <p className="welcome-note">Student project, not affiliated with the museum.</p>
       </div>
     </section>
   )
