@@ -7,7 +7,7 @@ test.describe('direct entry', () => {
     await page.goto('/')
     await expect(page).toHaveURL(/\/prado$/)
     await expect(page.getByRole('heading', { level: 1, name: 'Museo del Prado' })).toBeVisible()
-    await expect(page.getByText('Student project, not affiliated with the museum.')).toBeVisible()
+    await expect(page.getByText(/student project|affiliated/i)).toHaveCount(0)
   })
 
   test('the address of the museum opens its welcome with no step between, and three ways in', async ({ page }) => {

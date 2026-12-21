@@ -72,6 +72,8 @@ export async function playingClips(page: Page): Promise<string[]> {
 export async function openWelcome(page: Page, museumId = 'prado') {
   await page.goto(`/${museumId}`)
   await expect(page.locator('.welcome-actions').getByRole('button', { name: 'Start a guided tour' })).toBeEnabled()
+  // The actions come with the index; the cover says that the museum itself has arrived.
+  await expect(page.locator('.welcome .cover img')).toBeAttached()
 }
 
 /** Answers the questions of the guided tour, up to its summary. */

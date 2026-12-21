@@ -122,7 +122,7 @@ test.describe('every artwork of the catalogue', () => {
       for (const href of await sources.evaluateAll((links) => links.map((link) => link.getAttribute('href')))) {
         expect(href).toMatch(/^https:\/\//)
       }
-      await expect(page.locator('.museum-foot')).toContainText('not affiliated with the museum')
+      await expect(page.locator('.museum-foot')).not.toContainText(/student project|affiliated/i)
     })
   }
 })
