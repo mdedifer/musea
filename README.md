@@ -19,7 +19,13 @@ Node 24 or later.
 
 To add a museum, add its data folder and its images in `public/museums/<museum>/images/`. The code does not change: `data/demo` is a fictional museum that proves it in the tests.
 
-The documentation of the app is in [docs/INDEX.md](docs/INDEX.md).
+## Documentation
+
+- [docs/INDEX.md](docs/INDEX.md): architecture, data, deployment, the app and its design.
+- [docs/plan.md](docs/plan.md): the milestones of the plan and the work that closed each one.
+- [docs/adr/](docs/adr/INDEX.md): the decisions that are hard to reverse.
+- [CHANGELOG.md](CHANGELOG.md): what changed in each version.
+- [AGENTS.md](AGENTS.md): the rules for people and agents who change the code.
 
 ## URLs
 
