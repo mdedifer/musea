@@ -5,6 +5,20 @@ estado: vivo
 
 Musea is a static web app. A build step turns each museum package into JSON files; the browser downloads them and does everything else on the phone: the plan, the route, the visit and the audio. There is no server code and no database at run time.
 
+## Map of the repository
+
+| Path | What is there |
+|---|---|
+| `data/<museum>/` | One museum package in JSON. `data/demo` is a fictional museum for the tests |
+| `scripts/build-catalog.ts` | Loads the packages into SQLite, checks them and exports `public/museums/` |
+| `scripts/prado/` | Python tools of the Prado data: plan, small images, audio recordings |
+| `src/catalog/` | The contract (`schema.ts`), the checks (`rules.ts`), `CatalogRepository` and the `Guide` |
+| `src/screens/` | The screens and their frame: welcome, guided tour, room, artwork |
+| `src/plan/`, `src/room/` | The 2D and 3D plan, and the 3D view of a room |
+| `src/route/`, `src/visit/` | The route planner and the visit kept on the device |
+| `src/scan/` | The QR scanner inside the guide |
+| `tests/` | Unit and integration tests (Vitest); `tests/e2e/` has the browser tests (Playwright) |
+
 ## Components
 
 ```mermaid
