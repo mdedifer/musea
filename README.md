@@ -2,7 +2,12 @@
 
 Museum guides in the browser. The visitor opens a link or scans a QR code, follows a route on a 3D plan and gets the story of each room and artwork. No installation, no account.
 
-The software works with any museum. The first one is the Museo del Prado in Madrid. Musea is a student project and is not affiliated with the museum.
+The software works with any museum. The first one is the Museo del Prado in Madrid.
+
+## Links
+
+- Repository: https://github.com/mdedifer/musea
+- Live guide: https://musea-guide.vercel.app/prado
 
 ## Start
 
