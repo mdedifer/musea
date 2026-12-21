@@ -1,0 +1,2700 @@
+{
+  "$schema": "http://cyclonedx.org/schema/bom-1.5.schema.json",
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.5",
+  "serialNumber": "urn:uuid:37353f42-18ed-48f1-83d7-6e747976bfec",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-12-21T12:49:57.965Z",
+    "lifecycles": [
+      {
+        "phase": "build"
+      }
+    ],
+    "tools": [
+      {
+        "vendor": "npm",
+        "name": "cli",
+        "version": "11.19.1"
+      }
+    ],
+    "component": {
+      "bom-ref": "musea@0.1.0",
+      "type": "application",
+      "name": "musea",
+      "version": "0.1.0",
+      "scope": "required",
+      "purl": "pkg:npm/musea@0.1.0",
+      "properties": [
+        {
+          "name": "cdx:npm:package:private",
+          "value": "true"
+        }
+      ],
+      "externalReferences": [],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    }
+  },
+  "components": [
+    {
+      "bom-ref": "@babel/runtime@7.29.20",
+      "type": "library",
+      "name": "@babel/runtime",
+      "version": "7.29.20",
+      "scope": "required",
+      "author": "The Babel Team (https://babel.dev/team)",
+      "description": "babel's modular runtime helpers",
+      "purl": "pkg:npm/%40babel/runtime@7.29.20",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@babel/runtime/-/runtime-7.29.20.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/babel/babel.git"
+        },
+        {
+          "type": "website",
+          "url": "https://babel.dev/docs/en/next/babel-runtime"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "43bb907974765dfbaf12b559a643d047bd500c8b90ee33420e01110fc2562d6c9111c363dcc1879edf0332cb493e50a7c31e52c0d703b20ed907fe46a9c5be2d"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@mediapipe/tasks-vision@0.10.17",
+      "type": "library",
+      "name": "@mediapipe/tasks-vision",
+      "version": "0.10.17",
+      "scope": "required",
+      "author": "mediapipe@google.com",
+      "description": "MediaPipe Vision Tasks",
+      "purl": "pkg:npm/%40mediapipe/tasks-vision@0.10.17",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@mediapipe/tasks-vision/-/tasks-vision-0.10.17.tgz"
+        },
+        {
+          "type": "website",
+          "url": "http://mediapipe.dev"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "099595feae934def2d6bad5c6578df9e71ec7d621d1619acd3733d4fb0a7779cb699da72949334ac5d6a46afb0b1055130bcf53983d510153da61d81c7c731ae"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@monogrid/gainmap-js@3.7.5",
+      "type": "library",
+      "name": "@monogrid/gainmap-js",
+      "version": "3.7.5",
+      "scope": "required",
+      "author": "MONOGRID <gainmap@monogrid.com>",
+      "description": "A Javascript (TypeScript) Port of Adobe Gainmap Technology for storing HDR Images using an SDR Image + a gain map",
+      "purl": "pkg:npm/%40monogrid/gainmap-js@3.7.5",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@monogrid/gainmap-js/-/gainmap-js-3.7.5.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+ssh://git@github.com/MONOGRID/gainmap-js.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/MONOGRID/gainmap-js#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/MONOGRID/gainmap-js/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2d7d102b7fef1d28430eaeb48360f15aad887866ba9b675804e9696c31c9ededf93ca294bf13529d49e815ecca35ecc6c4a67e1d41273ca6a9139b31de71bdde"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@react-three/drei@10.7.9",
+      "type": "library",
+      "name": "@react-three/drei",
+      "version": "10.7.9",
+      "scope": "required",
+      "description": "useful add-ons for react-three-fiber",
+      "purl": "pkg:npm/%40react-three/drei@10.7.9",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@react-three/drei/-/drei-10.7.9.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/pmndrs/drei.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pmndrs/drei"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/pmndrs/drei/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c0fe18ea8e7c2858be853d7309f8c96ab46d3c24fa596fe5a39dd632203f682391b94bc1cd6f75e97b02b5a767201d4a07edc840d70353925e561fe061bf0c63"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@react-three/fiber@9.8.2",
+      "type": "library",
+      "name": "@react-three/fiber",
+      "version": "9.8.2",
+      "scope": "required",
+      "author": "Paul Henschel (https://github.com/drcmda)",
+      "description": "A React renderer for Threejs",
+      "purl": "pkg:npm/%40react-three/fiber@9.8.2",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@react-three/fiber/-/fiber-9.8.2.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/pmndrs/react-three-fiber.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pmndrs/react-three-fiber#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/pmndrs/react-three-fiber/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "eacd1e8f0d1b4f59b243f68b2ee81c8a5f3fcc198d9e71f0fc0212585d727c32cec5f5f7c986934bed089292484c49e6fd248c2edc637ba0890edd22e56bb54b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@remix-run/route-pattern@0.22.1",
+      "type": "library",
+      "name": "@remix-run/route-pattern",
+      "version": "0.22.1",
+      "scope": "required",
+      "description": "Match and generate URLs with strong typing",
+      "purl": "pkg:npm/%40remix-run/route-pattern@0.22.1",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@remix-run/route-pattern/-/route-pattern-0.22.1.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/remix-run/remix.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/remix-run/remix/tree/main/packages/route-pattern#readme"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "733746256874f4b6a9bdcaaded56f4f4a96b5363e1449f3141a23e008b53b83f5a0c9e4c020c674b7f259f2b3a2e5fba44912a3e2694a93c0842154bc05beffb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@types/draco3d@1.4.10",
+      "type": "library",
+      "name": "@types/draco3d",
+      "version": "1.4.10",
+      "scope": "required",
+      "description": "TypeScript definitions for draco3d",
+      "purl": "pkg:npm/%40types/draco3d@1.4.10",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/draco3d/-/draco3d-1.4.10.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/draco3d"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "017db68e9f18ef0c1a060022c5a4af9281b833ff8f940726dd0b38396f324fd0cce3152958a78584bb9e4c0c99177f69be201d70375e2680026a988071ea8d73"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@types/offscreencanvas@2019.7.3",
+      "type": "library",
+      "name": "@types/offscreencanvas",
+      "version": "2019.7.3",
+      "scope": "required",
+      "description": "TypeScript definitions for offscreencanvas",
+      "purl": "pkg:npm/%40types/offscreencanvas@2019.7.3",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/offscreencanvas/-/offscreencanvas-2019.7.3.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/offscreencanvas"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "89e5e262681245750378e9ed135227c635b2bc47a56463fadccf9c1aeaaeb912ee20a293d68b279178f17aff41eddd675d2ba0e6fa6e9f1fa03656d5c4c942f4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@types/react-reconciler@0.28.9",
+      "type": "library",
+      "name": "@types/react-reconciler",
+      "version": "0.28.9",
+      "scope": "required",
+      "description": "TypeScript definitions for react-reconciler",
+      "purl": "pkg:npm/%40types/react-reconciler@0.28.9",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@types/react-reconciler/-/react-reconciler-0.28.9.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/DefinitelyTyped/DefinitelyTyped/tree/master/types/react-reconciler"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1c73379f1c94677cc0ca55fc644cab0cd7765d93a74340f95dfba7245e452d09d96c71d8ab8516bd6d507de950357bf5202364c1885fc63c1f9ea8af601e9b16"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@use-gesture/core@10.3.1",
+      "type": "library",
+      "name": "@use-gesture/core",
+      "version": "10.3.1",
+      "scope": "required",
+      "author": "Paul Henschel",
+      "description": "Core engine for receiving gestures",
+      "purl": "pkg:npm/%40use-gesture/core@10.3.1",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@use-gesture/core/-/core-10.3.1.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/pmndrs/use-gesture.git"
+        },
+        {
+          "type": "website",
+          "url": "https://use-gesture.netlify.app"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/pmndrs/use-gesture/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "59c20d883b7c5a3a817545f27b6e5a9c788dc4f73454eae54fc17a2cb914e9cc9cace1940f263fcb2166b20de4f22e4e2efbf6e6595cd100b8e46851fc2f2597"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "@use-gesture/react@10.3.1",
+      "type": "library",
+      "name": "@use-gesture/react",
+      "version": "10.3.1",
+      "scope": "required",
+      "author": "Paul Henschel",
+      "description": "React target for @use-gesture",
+      "purl": "pkg:npm/%40use-gesture/react@10.3.1",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/@use-gesture/react/-/react-10.3.1.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/pmndrs/use-gesture.git"
+        },
+        {
+          "type": "website",
+          "url": "https://use-gesture.netlify.app"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/pmndrs/use-gesture/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "632d7dcba3b6189abc7fb0877fb2f49f12fc6dfe0f6423da54e0a026bbac39e1476352ef1e06179e69d783a3798b00276e06d90838e8eb44a233a20f262f42e6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "base64-js@1.5.1",
+      "type": "library",
+      "name": "base64-js",
+      "version": "1.5.1",
+      "scope": "required",
+      "author": "T. Jameson Little <t.jameson.little@gmail.com>",
+      "description": "Base64 encoding/decoding in pure JS",
+      "purl": "pkg:npm/base64-js@1.5.1",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/base64-js/-/base64-js-1.5.1.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/beatgammit/base64-js.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/beatgammit/base64-js"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/beatgammit/base64-js/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "00aa5a6251e7f2de1255b3870b2f9be7e28a82f478bebb03f2f6efadb890269b3b7ca0d3923903af2ea38b4ad42630b49336cd78f2f0cf1abc8b2a68e35a9e58"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "bidi-js@1.1.0",
+      "type": "library",
+      "name": "bidi-js",
+      "version": "1.1.0",
+      "scope": "required",
+      "author": "Jason Johnston",
+      "description": "A JavaScript implementation of the Unicode Bidirectional Algorithm",
+      "purl": "pkg:npm/bidi-js@1.1.0",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/bidi-js/-/bidi-js-1.1.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/lojjic/bidi-js.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7d7d4e9e4d2d7553c2ee86cf581e446c9d73ecd5612eae26db164bab6617064c7331720646934c53cf27d043e05ac78a975d89ef35eceeaac3c4f2b8b11b367e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "buffer@6.0.3",
+      "type": "library",
+      "name": "buffer",
+      "version": "6.0.3",
+      "scope": "required",
+      "author": "Feross Aboukhadijeh",
+      "description": "Node.js Buffer API, for the browser",
+      "purl": "pkg:npm/buffer@6.0.3",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/buffer/-/buffer-6.0.3.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/feross/buffer.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/feross/buffer"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/feross/buffer/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "153882a4dc6dc226591c465b71b4c87198c44552029fdcaafe90c591397de7f031cc3d6768172d37b60eebcae233f80b48363bb1dacc6f2f21a1f00362ebaa38"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "camera-controls@3.1.2",
+      "type": "library",
+      "name": "camera-controls",
+      "version": "3.1.2",
+      "scope": "required",
+      "author": "Yomotsu",
+      "purl": "pkg:npm/camera-controls@3.1.2",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/camera-controls/-/camera-controls-3.1.2.tgz"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "c64c5fa46d84099e96c39ffdfa47f899f835544600a1ef5a0d263e230174504b3ba84cf0cb469545fb3682b2262040acfcfa01b5616b87b457b109301bddb624"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "cookie-es@3.1.1",
+      "type": "library",
+      "name": "cookie-es",
+      "version": "3.1.1",
+      "scope": "required",
+      "purl": "pkg:npm/cookie-es@3.1.1",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/cookie-es/-/cookie-es-3.1.1.tgz"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "51a5f1c0849824f4ebf61c10c4c15867b90d8525dba0c5cff99dd3457e9fd7f3726863dfb8d5193963f5a5411bef90761e37e494860b5517d6885649c82e8da6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "cross-env@7.0.3",
+      "type": "library",
+      "name": "cross-env",
+      "version": "7.0.3",
+      "scope": "required",
+      "author": "Kent C. Dodds <me@kentcdodds.com> (https://kentcdodds.com)",
+      "description": "Run scripts that set and use environment variables across platforms",
+      "purl": "pkg:npm/cross-env@7.0.3",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/cross-env/-/cross-env-7.0.3.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/kentcdodds/cross-env.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/kentcdodds/cross-env#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/kentcdodds/cross-env/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fbf1ca77a1207100891a1d8f4a366e522b50050ca72a8af8c2b15b460e03b40812d5a58efa0539db1a47eccf52706817498980552f5b209f04cee686c34a0d03"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "cross-spawn@7.1.2",
+      "type": "library",
+      "name": "cross-spawn",
+      "version": "7.1.2",
+      "scope": "required",
+      "author": "André Cruz <andre@moxy.studio>",
+      "description": "Cross platform child_process#spawn and child_process#spawnSync",
+      "purl": "pkg:npm/cross-spawn@7.1.2",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/cross-spawn/-/cross-spawn-7.1.2.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git@github.com:moxystudio/node-cross-spawn.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/moxystudio/node-cross-spawn"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f013cadabfac2960bcb038a74702f0ac532ada55d3041c33618101f4b882ce77ccbab3a2e053af41f96add738b186f873dd3125697be93fb3debe02d0c43a03e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "detect-gpu@5.0.70",
+      "type": "library",
+      "name": "detect-gpu",
+      "version": "5.0.70",
+      "scope": "required",
+      "author": "Tim van Scherpenzeel",
+      "description": "Classify GPU's based on their benchmark score in order to provide an adaptive experience.",
+      "purl": "pkg:npm/detect-gpu@5.0.70",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/detect-gpu/-/detect-gpu-5.0.70.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/pmndrs/detect-gpu.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pmndrs/detect-gpu#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/pmndrs/detect-gpu/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6ea7ab10fd44b1eea7b77ac59303e719bb1417d6b8abe80c9a94d554e133a02c9e09cfb2eff46f267419271d49c2181023936d8342a06adf14bbb5e906a9f3d7"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "draco3d@1.5.9",
+      "type": "library",
+      "name": "draco3d",
+      "version": "1.5.9",
+      "scope": "required",
+      "author": "Google Draco Team",
+      "description": "Draco is a library for compressing and decompressing 3D geometric meshes and point clouds. It is intended to improve the storage and transmission of 3D graphics.",
+      "purl": "pkg:npm/draco3d@1.5.9",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/draco3d/-/draco3d-1.5.9.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/google/draco.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "32a0b47807d6e603c04c6637180048c855a91f0743180c9ec1375e93947f7be9a123d64350c29bda64c39133145b4f959bb6a7f93844314a29dfeb2f4bbd94ba"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "glsl-noise@0.0.0",
+      "type": "library",
+      "name": "glsl-noise",
+      "version": "0.0.0",
+      "scope": "required",
+      "author": "Ian McEwan, Ashima Arts, Stefan Gustavson",
+      "description": "webgl-noise shaders ported to work with glslify",
+      "purl": "pkg:npm/glsl-noise@0.0.0",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/glsl-noise/-/glsl-noise-0.0.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/hughsk/glsl-noise.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/hughsk/glsl-noise/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6ff64217a6a67c051bedd24cfccc51b3b01eb5011a858cc9f0fb607eb98476dc3abb218eafe6521ad823166ea67ec064c49e1dd96ee483e365ab3aaf9f705cd3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "hls.js@1.7.5",
+      "type": "library",
+      "name": "hls.js",
+      "version": "1.7.5",
+      "scope": "required",
+      "description": "JavaScript HLS client using MediaSourceExtension",
+      "purl": "pkg:npm/hls.js@1.7.5",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/hls.js/-/hls.js-1.7.5.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/video-dev/hls.js"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/video-dev/hls.js"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/video-dev/hls.js/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "41e13bf9e0b87d0e4ba1e51b7e0f3ab5fe8ce4dafd2cc3ccb51091378d92b0a33b0002868cd50b1459567ca94d643b416c5066c10f1533fa4a21cc7b4ef344e6"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "ieee754@1.2.1",
+      "type": "library",
+      "name": "ieee754",
+      "version": "1.2.1",
+      "scope": "required",
+      "author": "Feross Aboukhadijeh",
+      "description": "Read/write IEEE754 floating point numbers from/to a Buffer or array-like object",
+      "purl": "pkg:npm/ieee754@1.2.1",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/ieee754/-/ieee754-1.2.1.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/feross/ieee754.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "75ccaa843bd7d42e3a95765c56a0a92be16d31141574830debf0dfe63b36ce8b94b2a1bb23ab05c62b480beeca60adbd29d5ce2c776ef732f8b059e85509ea68"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "immediate@3.0.6",
+      "type": "library",
+      "name": "immediate",
+      "version": "3.0.6",
+      "scope": "required",
+      "description": "A cross browser microtask library",
+      "purl": "pkg:npm/immediate@3.0.6",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/immediate/-/immediate-3.0.6.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/calvinmetcalf/immediate.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5d7385b72a838cd0c043155f631b85ee0f4897f21b5a69a5420d8c60a387f04c484f5aa0eb1738cf24b71da10401382cd5bb5fcf1ab5e5c894898ee08d25d119"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "is-promise@2.2.2",
+      "type": "library",
+      "name": "is-promise",
+      "version": "2.2.2",
+      "scope": "required",
+      "author": "ForbesLindesay",
+      "description": "Test whether an object looks like a promises-a+ promise",
+      "purl": "pkg:npm/is-promise@2.2.2",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/is-promise/-/is-promise-2.2.2.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/then/is-promise.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fa53f8ffa94a5017d08d9da97714e166f2d401a7e665bf0e03115bf175ed890992df920d82bf3985d386a04b35db87b3d450a7649b7a8dabbf4fe6a5879f1015"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "isexe@2.0.0",
+      "type": "library",
+      "name": "isexe",
+      "version": "2.0.0",
+      "scope": "required",
+      "author": "Isaac Z. Schlueter <i@izs.me> (http://blog.izs.me/)",
+      "description": "Minimal module to check if a file is executable.",
+      "purl": "pkg:npm/isexe@2.0.0",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/isexe/-/isexe-2.0.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/isaacs/isexe.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/isaacs/isexe#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/isaacs/isexe/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "447c4c2e9f659ca1c61d19e0f5016144231b600715a67ebdb2648672addfdfac638155564e18f8aaa2db4cb96aed2b23f01f9f210d44b8210623694ab3241e23"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "its-fine@2.1.1",
+      "type": "library",
+      "name": "its-fine",
+      "version": "2.1.1",
+      "scope": "required",
+      "author": "Cody Bennett (https://github.com/codyjasonbennett)",
+      "description": "A collection of escape hatches for React.",
+      "purl": "pkg:npm/its-fine@2.1.1",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/its-fine/-/its-fine-2.1.1.tgz"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pmndrs/its-fine"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "0b96685647aa4add008ded2dcc448efa24ff110a4d14d2f7f4690fee60800ada195050fa19cc9eac50abea4a7466d8882385bd1e8624638f12a32e7113fb872b"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "jsqr@1.4.0",
+      "type": "library",
+      "name": "jsqr",
+      "version": "1.4.0",
+      "scope": "required",
+      "description": "A pure javascript QR code reading library that takes in raw images and will locate, extract and parse any QR code found within.",
+      "purl": "pkg:npm/jsqr@1.4.0",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/jsqr/-/jsqr-1.4.0.tgz"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "7712e86fbabae578360efb2d624469918b662a6dac3c9f68161ae19ae753d5d66f34515396ba1a8b70164a92decbfc39bcc70b057460389b1b5e974df47cd4fc"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "lie@3.3.0",
+      "type": "library",
+      "name": "lie",
+      "version": "3.3.0",
+      "scope": "required",
+      "description": "A basic but performant promise implementation",
+      "purl": "pkg:npm/lie@3.3.0",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/lie/-/lie-3.3.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/calvinmetcalf/lie.git"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/calvinmetcalf/lie/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "51a88c27379646512e8f302ec392e8918d4be5e70d41864a7e6c99f4bef00c76ffa797ad29ac5786884172bc341186f2f86fcd039daf452378377f5dc47008c1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "maath@0.10.8",
+      "type": "library",
+      "name": "maath",
+      "version": "0.10.8",
+      "scope": "required",
+      "purl": "pkg:npm/maath@0.10.8",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/maath/-/maath-0.10.8.tgz"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "b51bdb0c5d0f82acfef5751ae238df80043cfda3ca9907565e2945bb6b4ccb81968f834eb31f7d1e550b3b821e4447db3b76b4b00d78e43658caf5cf9326e6d2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "meshline@3.3.1",
+      "type": "library",
+      "name": "meshline",
+      "version": "3.3.1",
+      "scope": "required",
+      "author": "Jaume Sanchez <the.spite@gmail.com> (https://www.clicktorelease.com)",
+      "purl": "pkg:npm/meshline@3.3.1",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/meshline/-/meshline-3.3.1.tgz"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pmndrs/meshline#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/pmndrs/meshline/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "fd3423f8975991e4943a5e4c93627b78b7184cb8909b6203ce6952bd89bba2fd796a711c0c9f76187aaa6b3c534ab79e3607e762edb892212fbefd1695b09d15"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "path-key@3.1.1",
+      "type": "library",
+      "name": "path-key",
+      "version": "3.1.1",
+      "scope": "required",
+      "author": "Sindre Sorhus",
+      "description": "Get the PATH environment variable key cross-platform",
+      "purl": "pkg:npm/path-key@3.1.1",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/path-key/-/path-key-3.1.1.tgz"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "a2399e374a9dfb2d23b3312da18e3caf43deab97703049089423aee90e5fe3595f92cc17b8ab58ae18284e92e7c887079b6e1486ac7ee53aa6d889d2c0b844e9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "potpack@1.0.2",
+      "type": "library",
+      "name": "potpack",
+      "version": "1.0.2",
+      "scope": "required",
+      "author": "Vladimir Agafonkin",
+      "description": "A tiny library for packing 2D rectangles (for sprite layouts)",
+      "purl": "pkg:npm/potpack@1.0.2",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/potpack/-/potpack-1.0.2.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/mapbox/potpack.git"
+        },
+        {
+          "type": "website",
+          "url": "https://mapbox.github.io/potpack/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/mapbox/potpack/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "721a1cb5104857d10c4fd5860191e7dd5eedd19da9310ca5d04644ea915cffa9a5decb30ec395ffe800ebc5c239b51d5b2a7d037c19f785c89f9df2d473aae79"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "promise-worker-transferable@1.0.4",
+      "type": "library",
+      "name": "promise-worker-transferable",
+      "version": "1.0.4",
+      "scope": "required",
+      "author": "Roman Viskin <npm@terikon.com>",
+      "description": "Communicate with a Web Worker using Promises, allowing transferList",
+      "purl": "pkg:npm/promise-worker-transferable@1.0.4",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/promise-worker-transferable/-/promise-worker-transferable-1.0.4.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/terikon/promise-worker-transferable.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/terikon/promise-worker-transferable#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/terikon/promise-worker-transferable/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6cdfb47a1127ad77f1576650bd4d8f7ad3b49f882a043e2e96adcc23558e3cb82beff320f72450917e7ed2fd6f6a0afbe194ec97b5edce56980e8d84b8279827"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "react@19.3.1",
+      "type": "library",
+      "name": "react",
+      "version": "19.3.1",
+      "scope": "required",
+      "description": "React is a JavaScript library for building user interfaces.",
+      "purl": "pkg:npm/react@19.3.1",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/react/-/react-19.3.1.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/react/react.git"
+        },
+        {
+          "type": "website",
+          "url": "https://react.dev/"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "40d85676dee7ae05565901b9f10b86b004778efdc76dee266f8bf3ef0d9cb271dabdc89926075ad423cd6a5745e9e571bfdd2e7778d45e92a51cbebd80edfccb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "react-dom@19.3.1",
+      "type": "library",
+      "name": "react-dom",
+      "version": "19.3.1",
+      "scope": "required",
+      "description": "React package for working with the DOM.",
+      "purl": "pkg:npm/react-dom@19.3.1",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/react-dom/-/react-dom-19.3.1.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/react/react.git"
+        },
+        {
+          "type": "website",
+          "url": "https://react.dev/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/react/react/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6346c0473e77961102d4d302012b34fe3f9f681ff3aaddd1f21a6f8357bcfbad59549e142f451d0b87016d77d931c22e86b7e07882d32def9978109abd03ed29"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "react-router@8.5.5",
+      "type": "library",
+      "name": "react-router",
+      "version": "8.5.5",
+      "scope": "required",
+      "author": "Remix Software <hello@remix.run>",
+      "description": "Declarative routing for React",
+      "purl": "pkg:npm/react-router@8.5.5",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/react-router/-/react-router-8.5.5.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/remix-run/react-router"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "df6bae60cfd873ae3bc36279c7f9db4fe58d65b768a867547a01f43e0e759d710676bb79569a4743343557870009c14ca5d7f4d28850c35e9e086670a49bc04e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "react-use-measure@2.1.7",
+      "type": "library",
+      "name": "react-use-measure",
+      "version": "2.1.7",
+      "scope": "required",
+      "author": "Paul Henschel",
+      "description": "Utility to measure view bounds",
+      "purl": "pkg:npm/react-use-measure@2.1.7",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/react-use-measure/-/react-use-measure-2.1.7.tgz"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pmndrs/react-use-measure"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2abbdc028d7723feb41e9c063b98e95bb13d0dfbac2b22cf2efb87954c8fe73aa79803e135ceaa4d18d442b7530039749693e90d5536fc6839d5494e1875db76"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "require-from-string@2.0.2",
+      "type": "library",
+      "name": "require-from-string",
+      "version": "2.0.2",
+      "scope": "required",
+      "author": "Vsevolod Strukchinsky",
+      "description": "Require module from string",
+      "purl": "pkg:npm/require-from-string@2.0.2",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/require-from-string/-/require-from-string-2.0.2.tgz"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5dfd2759ee91b1ece214cbbe029f5b8a251b9a996ae92f7fa7eef0ed85cffc904786b5030d48706bebc0372b9bbaa7d9593bde53ffc36151ac0c6ed128bfef13"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "scheduler@0.28.0",
+      "type": "library",
+      "name": "scheduler",
+      "version": "0.28.0",
+      "scope": "required",
+      "description": "Cooperative scheduler for the browser environment.",
+      "purl": "pkg:npm/scheduler@0.28.0",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/scheduler/-/scheduler-0.28.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/react/react.git"
+        },
+        {
+          "type": "website",
+          "url": "https://react.dev/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/react/react/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8eea2b7c2988908c3cb53fa9e415d29ba3c98d017fc9c11898acb3511088b7f45a64884bf8fba56d0f58bb6cf51dd3890dda834e5c40d7ec4a0661d726c73303"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "shebang-command@2.0.0",
+      "type": "library",
+      "name": "shebang-command",
+      "version": "2.0.0",
+      "scope": "required",
+      "author": "Kevin Mårtensson",
+      "description": "Get the command from a shebang",
+      "purl": "pkg:npm/shebang-command@2.0.0",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/shebang-command/-/shebang-command-2.0.0.tgz"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "907c6bdb366962d766acdd6a0e3aeb5ff675ad1d641bc0f1fa09292b51b87979af5ecc26704d614d6056614ce5ada630d7fc99a7a62e0d8efb62dbdb3747660c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "shebang-regex@3.0.0",
+      "type": "library",
+      "name": "shebang-regex",
+      "version": "3.0.0",
+      "scope": "required",
+      "author": "Sindre Sorhus",
+      "description": "Regular expression for matching a shebang line",
+      "purl": "pkg:npm/shebang-regex@3.0.0",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/shebang-regex/-/shebang-regex-3.0.0.tgz"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "efef9d161b5cc77df9dee05aabc0c347836ec417ad0730bb6503a19934089c711de9b4ab5dd884cb30af1b4ed9e3851874b4a1594c97b7933fca1cfc7a471bd4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "stats-gl@2.4.2",
+      "type": "library",
+      "name": "stats-gl",
+      "version": "2.4.2",
+      "scope": "required",
+      "author": "Renaud ROHLINGER (https://github.com/RenaudRohlinger)",
+      "purl": "pkg:npm/stats-gl@2.4.2",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/stats-gl/-/stats-gl-2.4.2.tgz"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/RenaudRohlinger/stats-gl"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "8393bd074866f42be7337ebebfb485977f53ee198096fe78d6d53cd4c13c61e49bde2d4220fe7f41d0de481dc0d256b46ca347a71a70c4e551a36c054d8128b1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "three@0.170.0",
+      "type": "library",
+      "name": "three",
+      "version": "0.170.0",
+      "scope": "required",
+      "author": "mrdoob",
+      "description": "JavaScript 3D library",
+      "purl": "pkg:npm/three@0.170.0",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/three/-/three-0.170.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/mrdoob/three.js"
+        },
+        {
+          "type": "website",
+          "url": "https://threejs.org/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/mrdoob/three.js/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "1502be2c4a587347c10fe27c83aa12132c8dce3a7e43b2acd42e7af1659aa0c44b5be4e434d5a67a759e1a0263575d3919dfa9ff6aa5d5972362f3623d9061b9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "stats.js@0.17.0",
+      "type": "library",
+      "name": "stats.js",
+      "version": "0.17.0",
+      "scope": "required",
+      "author": "mrdoob",
+      "description": "JavaScript Performance Monitor",
+      "purl": "pkg:npm/stats.js@0.17.0",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/stats.js/-/stats.js-0.17.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/mrdoob/stats.js.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/mrdoob/stats.js"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/mrdoob/stats.js/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "84d2b3f2986f60b3c471191e1b5aec1a65790a132328301653bfce24974312b3c13428505f10a8dd666eac6a6759cea066103310f15a775695832380347d6c33"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "suspend-react@0.1.3",
+      "type": "library",
+      "name": "suspend-react",
+      "version": "0.1.3",
+      "scope": "required",
+      "author": "Paul Henschel",
+      "description": "Integrate React Suspense into your apps",
+      "purl": "pkg:npm/suspend-react@0.1.3",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/suspend-react/-/suspend-react-0.1.3.tgz"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pmndrs/suspend-react#readme"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "6aa95d2a05fd699aa9a03a777bcfc167c0e6ef1d69265faa23764ac433748bf2104d6530071fcc6a79a5549df0a30a9b9e8e9cd9b9a221fb3e526e8b6ec8c9c9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "three@0.187.0",
+      "type": "library",
+      "name": "three",
+      "version": "0.187.0",
+      "scope": "required",
+      "author": "mrdoob",
+      "description": "JavaScript 3D library",
+      "purl": "pkg:npm/three@0.187.0",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/three/-/three-0.187.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/mrdoob/three.js"
+        },
+        {
+          "type": "website",
+          "url": "https://threejs.org/"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/mrdoob/three.js/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "422bbb47e0a687c0acb59b18d6e24e4969d595fa3b66d34b57b985f0996d9372c1dc0b43bbd71166572744a90093c638cfa28ac37e73ed8ed4addee3598f1eb4"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "three-mesh-bvh@0.8.3",
+      "type": "library",
+      "name": "three-mesh-bvh",
+      "version": "0.8.3",
+      "scope": "required",
+      "author": "Garrett Johnson <garrett.kjohnson@gmail.com>",
+      "description": "A BVH implementation to speed up raycasting against three.js meshes.",
+      "purl": "pkg:npm/three-mesh-bvh@0.8.3",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/three-mesh-bvh/-/three-mesh-bvh-0.8.3.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/gkjohnson/three-mesh-bvh.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/gkjohnson/three-mesh-bvh#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/gkjohnson/three-mesh-bvh/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e06e6505a17e8366ae297dcfd32ab1f8c242ea856deac07993e09c852e8e6f4aaf1f460886e524d5e62bee4b6c22963e6a56c2a84f34fc5550195d7dd0f9a202"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "three-stdlib@2.36.1",
+      "type": "library",
+      "name": "three-stdlib",
+      "version": "2.36.1",
+      "scope": "required",
+      "author": "Paul Henschel (https://github.com/drcmda)",
+      "description": "stand-alone library of threejs examples",
+      "purl": "pkg:npm/three-stdlib@2.36.1",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/three-stdlib/-/three-stdlib-2.36.1.tgz"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pmndrs/three-stdlib"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5f2190ac598d4393bf2282a6e79e9fb702ac060d754c86f7d35301e5d58d89cce240112cda0de0b4e6087fba4588b6b4cc8da053086d0a3bfd7e68e7c4a6750a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "fflate@0.6.11",
+      "type": "library",
+      "name": "fflate",
+      "version": "0.6.11",
+      "scope": "required",
+      "author": "Arjun Barrett <arjunbarrett@gmail.com>",
+      "description": "High performance (de)compression in an 8kB package",
+      "purl": "pkg:npm/fflate@0.6.11",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/fflate/-/fflate-0.6.11.tgz"
+        },
+        {
+          "type": "website",
+          "url": "https://101arrowz.github.io/fflate"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/101arrowz/fflate/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "dc9c841561a3167ef31e6a1af7ecc6d41996ed7da891c98007ed029eef5415b56cfe30819e5d80f28d3ae599578b0d78e4adde04cdee2eeceb6170b444aede0e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "troika-three-text@0.52.5",
+      "type": "library",
+      "name": "troika-three-text",
+      "version": "0.52.5",
+      "scope": "required",
+      "author": "Jason Johnston <jason.johnston@protectwise.com>",
+      "description": "SDF-based text rendering for Three.js",
+      "purl": "pkg:npm/troika-three-text@0.52.5",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/troika-three-text/-/troika-three-text-0.52.5.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/protectwise/troika.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "472de346189cf69cdc63825db92bd14720e654e4aa116d7d813e2fb4af9a0a23cd55c0e59a4c6f186d186c5777e914c3ab5c04c4eba95e7bcd17f8f5a221c70c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "troika-three-utils@0.52.5",
+      "type": "library",
+      "name": "troika-three-utils",
+      "version": "0.52.5",
+      "scope": "required",
+      "author": "Jason Johnston <jason.johnston@protectwise.com>",
+      "description": "Various utilities related to Three.js",
+      "purl": "pkg:npm/troika-three-utils@0.52.5",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/troika-three-utils/-/troika-three-utils-0.52.5.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/protectwise/troika.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5ac78f6dc5fc46d7e27517ecc4ad5e0990a317cd590f300a1c7fdebcbb3485d576c29a026f4bc0ac664777374e26b492de4e337ddb5b28368187cfa9864ad89f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "troika-worker-utils@0.52.0",
+      "type": "library",
+      "name": "troika-worker-utils",
+      "version": "0.52.0",
+      "scope": "required",
+      "author": "Jason Johnston <jason.johnston@protectwise.com>",
+      "description": "Utilities for executing code in Web Workers",
+      "purl": "pkg:npm/troika-worker-utils@0.52.0",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/troika-worker-utils/-/troika-worker-utils-0.52.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/protectwise/troika.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "5b50a9bd31f291a3c7e5baefe551cb7d0a3d0f5398ba8d1c481114405153fe7054cccf220fa2eadbfb601bf7f539e95b012d56b5a4cf433139b8ce3d7a09e783"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "tunnel-rat@0.1.2",
+      "type": "library",
+      "name": "tunnel-rat",
+      "version": "0.1.2",
+      "scope": "required",
+      "author": "Paul Henschel",
+      "description": "non gratum anus rodentum",
+      "purl": "pkg:npm/tunnel-rat@0.1.2",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/tunnel-rat/-/tunnel-rat-0.1.2.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/pmndrs/tunnel-rat.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pmndrs/tunnel-rat#readme"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/pmndrs/tunnel-rat/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "951e551e690f873761accd3dda52369c00ac2cee10b9b174ff2a0e8735fb73ec08a5b3751a31cdcc273dd50969c418be727c7cbd527e52beaf2f9704a103c5a5"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "zustand@4.5.7",
+      "type": "library",
+      "name": "zustand",
+      "version": "4.5.7",
+      "scope": "required",
+      "author": "Paul Henschel",
+      "description": "🐻 Bear necessities for state management in React",
+      "purl": "pkg:npm/zustand@4.5.7",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/zustand/-/zustand-4.5.7.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/pmndrs/zustand.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pmndrs/zustand"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/pmndrs/zustand/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "087394cbb9aede56c3ea8e8b24b7e59698e4ce11d7481957f01f7ea8f75d52c21f785e52fd4679ab49260ac9d1a93d541c54197213450c3ccc6d0b2e7ac1d697"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "use-sync-external-store@1.7.0",
+      "type": "library",
+      "name": "use-sync-external-store",
+      "version": "1.7.0",
+      "scope": "required",
+      "description": "Backwards compatible shim for React's useSyncExternalStore. Works with any React that supports hooks.",
+      "purl": "pkg:npm/use-sync-external-store@1.7.0",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/use-sync-external-store/-/use-sync-external-store-1.7.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/react/react.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e8bf847a280731085d6883cd20550ac1f5894b058543c8096c9d832ceb39b0321e813c11f5f471be7337b9c8872a3219845cfe280bf67a6856311bc398c718f0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "utility-types@3.11.0",
+      "type": "library",
+      "name": "utility-types",
+      "version": "3.11.0",
+      "scope": "required",
+      "author": "Piotr Witek <piotrek.witek@gmail.com> (http://piotrwitek.github.io)",
+      "description": "Utility Types Collection for TypeScript",
+      "purl": "pkg:npm/utility-types@3.11.0",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/utility-types/-/utility-types-3.11.0.tgz"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/piotrwitek/utility-types"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "e99ecc6b66951168ac68be93bc10b2ecff2b9b62d0a0fbfa749ede7086888b11dcc1f6c9d31ee659d6dcc2520ce48190c4f6521587aa442aa538e78aa0960c93"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "webgl-constants@1.1.1",
+      "type": "library",
+      "name": "webgl-constants",
+      "version": "1.1.1",
+      "scope": "required",
+      "author": "Tim van Scherpenzeel",
+      "description": "Complete set of constants as specified in the WebGL, WebGL2 and extension spec.",
+      "purl": "pkg:npm/webgl-constants@1.1.1",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/webgl-constants/-/webgl-constants-1.1.1.tgz"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "2e40572a3539afdbc05bb19cbb74f9bbee5cbd2be1e56c0835daf40bef63a73541e357234003f978f02b0ed93f58761d563d0679f0a033bdc103b16522236d76"
+        }
+      ]
+    },
+    {
+      "bom-ref": "webgl-sdf-generator@1.1.1",
+      "type": "library",
+      "name": "webgl-sdf-generator",
+      "version": "1.1.1",
+      "scope": "required",
+      "author": "Jason Johnston",
+      "description": "WebGL-accelerated signed distance field generation for 2D paths",
+      "purl": "pkg:npm/webgl-sdf-generator@1.1.1",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/webgl-sdf-generator/-/webgl-sdf-generator-1.1.1.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "https://github.com/lojjic/webgl-sdf-generator.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "f59d0970c4c5c5e13e6f6c752c94dd9da4fcad3f1a129ecc57190dc28c9c366256c0f773a17ccc87406325287f00414ff8a3d8654962f35e21f1b2591486768c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "which@2.0.2",
+      "type": "library",
+      "name": "which",
+      "version": "2.0.2",
+      "scope": "required",
+      "author": "Isaac Z. Schlueter <i@izs.me> (http://blog.izs.me)",
+      "description": "Like which(1) unix command. Find the first instance of an executable in the PATH.",
+      "purl": "pkg:npm/which@2.0.2",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/which/-/which-2.0.2.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git://github.com/isaacs/node-which.git"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "04b2374e5d535b73ef97bd25df2ab763ae22f9ac29c17aac181616924a8cb676d782b303fb28fbae15b492e103c7325a6171a3116e6881aa4a34c10a34c8e26c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "ISC"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "zod@4.6.7",
+      "type": "library",
+      "name": "zod",
+      "version": "4.6.7",
+      "scope": "required",
+      "author": "Colin McDonnell <zod@colinhacks.com>",
+      "description": "TypeScript-first schema declaration and validation library with static type inference",
+      "purl": "pkg:npm/zod@4.6.7",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/zod/-/zod-4.6.7.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/colinhacks/zod.git"
+        },
+        {
+          "type": "website",
+          "url": "https://zod.dev"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/colinhacks/zod/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "83c5b60f6914e9af2e9ed734e777d7d6e5412b333bcaa0315bfdf3c24f37fba472176f9228eb95f9cd30043854c335753da19aa66647fab99c5333dffb7086c2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    },
+    {
+      "bom-ref": "zustand@5.1.0",
+      "type": "library",
+      "name": "zustand",
+      "version": "5.1.0",
+      "scope": "required",
+      "author": "Paul Henschel",
+      "description": "🐻 Bear necessities for state management in React",
+      "purl": "pkg:npm/zustand@5.1.0",
+      "properties": [],
+      "externalReferences": [
+        {
+          "type": "distribution",
+          "url": "https://registry.npmjs.org/zustand/-/zustand-5.1.0.tgz"
+        },
+        {
+          "type": "vcs",
+          "url": "git+https://github.com/pmndrs/zustand.git"
+        },
+        {
+          "type": "website",
+          "url": "https://github.com/pmndrs/zustand"
+        },
+        {
+          "type": "issue-tracker",
+          "url": "https://github.com/pmndrs/zustand/issues"
+        }
+      ],
+      "hashes": [
+        {
+          "alg": "SHA-512",
+          "content": "72225994fe3c3353d341b550abcd421951711d32e964dac58caab08ed094df8016b974d94ff8eb177a7df9f23ce027f579208c2daa71a81cbf48d4dfc0e06ea8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "musea@0.1.0",
+      "dependsOn": [
+        "@react-three/drei@10.7.9",
+        "@react-three/fiber@9.8.2",
+        "jsqr@1.4.0",
+        "react@19.3.1",
+        "react-dom@19.3.1",
+        "react-router@8.5.5",
+        "three@0.187.0",
+        "zod@4.6.7"
+      ]
+    },
+    {
+      "ref": "@babel/runtime@7.29.20",
+      "dependsOn": []
+    },
+    {
+      "ref": "@mediapipe/tasks-vision@0.10.17",
+      "dependsOn": []
+    },
+    {
+      "ref": "@monogrid/gainmap-js@3.7.5",
+      "dependsOn": [
+        "three@0.187.0",
+        "promise-worker-transferable@1.0.4"
+      ]
+    },
+    {
+      "ref": "@react-three/drei@10.7.9",
+      "dependsOn": [
+        "@react-three/fiber@9.8.2",
+        "react@19.3.1",
+        "three@0.187.0",
+        "react-dom@19.3.1",
+        "@babel/runtime@7.29.20",
+        "@mediapipe/tasks-vision@0.10.17",
+        "@monogrid/gainmap-js@3.7.5",
+        "@use-gesture/react@10.3.1",
+        "camera-controls@3.1.2",
+        "cross-env@7.0.3",
+        "detect-gpu@5.0.70",
+        "glsl-noise@0.0.0",
+        "hls.js@1.7.5",
+        "maath@0.10.8",
+        "meshline@3.3.1",
+        "stats-gl@2.4.2",
+        "stats.js@0.17.0",
+        "suspend-react@0.1.3",
+        "three-mesh-bvh@0.8.3",
+        "three-stdlib@2.36.1",
+        "troika-three-text@0.52.5",
+        "tunnel-rat@0.1.2",
+        "use-sync-external-store@1.7.0",
+        "utility-types@3.11.0",
+        "zustand@5.1.0"
+      ]
+    },
+    {
+      "ref": "@react-three/fiber@9.8.2",
+      "dependsOn": [
+        "react@19.3.1",
+        "three@0.187.0",
+        "react-dom@19.3.1",
+        "@babel/runtime@7.29.20",
+        "base64-js@1.5.1",
+        "buffer@6.0.3",
+        "its-fine@2.1.1",
+        "react-use-measure@2.1.7",
+        "scheduler@0.28.0",
+        "suspend-react@0.1.3",
+        "use-sync-external-store@1.7.0",
+        "zustand@5.1.0"
+      ]
+    },
+    {
+      "ref": "@remix-run/route-pattern@0.22.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "@types/draco3d@1.4.10",
+      "dependsOn": []
+    },
+    {
+      "ref": "@types/offscreencanvas@2019.7.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "@types/react-reconciler@0.28.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "@use-gesture/core@10.3.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "@use-gesture/react@10.3.1",
+      "dependsOn": [
+        "react@19.3.1",
+        "@use-gesture/core@10.3.1"
+      ]
+    },
+    {
+      "ref": "base64-js@1.5.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "bidi-js@1.1.0",
+      "dependsOn": [
+        "require-from-string@2.0.2"
+      ]
+    },
+    {
+      "ref": "buffer@6.0.3",
+      "dependsOn": [
+        "base64-js@1.5.1",
+        "ieee754@1.2.1"
+      ]
+    },
+    {
+      "ref": "camera-controls@3.1.2",
+      "dependsOn": [
+        "three@0.187.0"
+      ]
+    },
+    {
+      "ref": "cookie-es@3.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "cross-env@7.0.3",
+      "dependsOn": [
+        "cross-spawn@7.1.2"
+      ]
+    },
+    {
+      "ref": "cross-spawn@7.1.2",
+      "dependsOn": [
+        "path-key@3.1.1",
+        "shebang-command@2.0.0",
+        "which@2.0.2"
+      ]
+    },
+    {
+      "ref": "detect-gpu@5.0.70",
+      "dependsOn": [
+        "webgl-constants@1.1.1"
+      ]
+    },
+    {
+      "ref": "draco3d@1.5.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "glsl-noise@0.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "hls.js@1.7.5",
+      "dependsOn": []
+    },
+    {
+      "ref": "ieee754@1.2.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "immediate@3.0.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "is-promise@2.2.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "isexe@2.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "its-fine@2.1.1",
+      "dependsOn": [
+        "react@19.3.1",
+        "@types/react-reconciler@0.28.9"
+      ]
+    },
+    {
+      "ref": "jsqr@1.4.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "lie@3.3.0",
+      "dependsOn": [
+        "immediate@3.0.6"
+      ]
+    },
+    {
+      "ref": "maath@0.10.8",
+      "dependsOn": [
+        "three@0.187.0"
+      ]
+    },
+    {
+      "ref": "meshline@3.3.1",
+      "dependsOn": [
+        "three@0.187.0"
+      ]
+    },
+    {
+      "ref": "path-key@3.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "potpack@1.0.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "promise-worker-transferable@1.0.4",
+      "dependsOn": [
+        "is-promise@2.2.2",
+        "lie@3.3.0"
+      ]
+    },
+    {
+      "ref": "react@19.3.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "react-dom@19.3.1",
+      "dependsOn": [
+        "react@19.3.1",
+        "scheduler@0.28.0"
+      ]
+    },
+    {
+      "ref": "react-router@8.5.5",
+      "dependsOn": [
+        "react@19.3.1",
+        "react-dom@19.3.1",
+        "@remix-run/route-pattern@0.22.1",
+        "cookie-es@3.1.1"
+      ]
+    },
+    {
+      "ref": "react-use-measure@2.1.7",
+      "dependsOn": [
+        "react@19.3.1",
+        "react-dom@19.3.1"
+      ]
+    },
+    {
+      "ref": "require-from-string@2.0.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "scheduler@0.28.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "shebang-command@2.0.0",
+      "dependsOn": [
+        "shebang-regex@3.0.0"
+      ]
+    },
+    {
+      "ref": "shebang-regex@3.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "stats-gl@2.4.2",
+      "dependsOn": [
+        "three@0.170.0"
+      ]
+    },
+    {
+      "ref": "three@0.170.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "stats.js@0.17.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "suspend-react@0.1.3",
+      "dependsOn": [
+        "react@19.3.1"
+      ]
+    },
+    {
+      "ref": "three@0.187.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "three-mesh-bvh@0.8.3",
+      "dependsOn": [
+        "three@0.187.0"
+      ]
+    },
+    {
+      "ref": "three-stdlib@2.36.1",
+      "dependsOn": [
+        "three@0.187.0",
+        "@types/draco3d@1.4.10",
+        "@types/offscreencanvas@2019.7.3",
+        "draco3d@1.5.9",
+        "fflate@0.6.11",
+        "potpack@1.0.2"
+      ]
+    },
+    {
+      "ref": "fflate@0.6.11",
+      "dependsOn": []
+    },
+    {
+      "ref": "troika-three-text@0.52.5",
+      "dependsOn": [
+        "three@0.187.0",
+        "bidi-js@1.1.0",
+        "troika-three-utils@0.52.5",
+        "troika-worker-utils@0.52.0",
+        "webgl-sdf-generator@1.1.1"
+      ]
+    },
+    {
+      "ref": "troika-three-utils@0.52.5",
+      "dependsOn": [
+        "three@0.187.0"
+      ]
+    },
+    {
+      "ref": "troika-worker-utils@0.52.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "tunnel-rat@0.1.2",
+      "dependsOn": [
+        "zustand@4.5.7"
+      ]
+    },
+    {
+      "ref": "zustand@4.5.7",
+      "dependsOn": [
+        "react@19.3.1",
+        "use-sync-external-store@1.7.0"
+      ]
+    },
+    {
+      "ref": "use-sync-external-store@1.7.0",
+      "dependsOn": [
+        "react@19.3.1"
+      ]
+    },
+    {
+      "ref": "utility-types@3.11.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "webgl-constants@1.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "webgl-sdf-generator@1.1.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "which@2.0.2",
+      "dependsOn": [
+        "isexe@2.0.0"
+      ]
+    },
+    {
+      "ref": "zod@4.6.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "zustand@5.1.0",
+      "dependsOn": [
+        "react@19.3.1",
+        "use-sync-external-store@1.7.0"
+      ]
+    }
+  ]
+}
